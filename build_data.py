@@ -9,7 +9,7 @@ Output: ./data.js   (const CW = {...})
 
 Run:  python build_data.py      then bump CACHE in sw.js.
 """
-import glob, html, json, os, re, sys
+import datetime, glob, html, json, os, re, sys
 from collections import OrderedDict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +51,7 @@ def esc(s):
 
 
 UNIT = r"(?:°\s?C|°\s?F|kts?|KIAS|ft|feet|nm|NM|km|min(?:utes?)?|sec(?:onds?)?|hours?|hrs?|mm|cm|kg|psi|%\s?N1|%|m|s|h)"
-NUM_RE = re.compile(r"(?<![\w.\-/])([+\-−–]?\s?\d+(?:[.,]\d+)?(?:\s?(?:/|to)\s?[+\-−]?\d+(?:[.,]\d+)?)?\s?" + UNIT + r")(?![\w])")
+NUM_RE = re.compile(r"(?<![\w.\-/])([+\-−]?\d+(?:[.,]\d+)?(?:\s?(?:/|to)\s?[+\-−]?\d+(?:[.,]\d+)?)?\s?" + UNIT + r")(?![\w])")
 
 
 def hl(s):
@@ -185,7 +185,17 @@ def ac_label(ac):
 VERIFY_RE = re.compile(r"verify|garbled|reconstruct|inferred|ambiguous|scrambled|not confirmed|unclear", re.I)
 
 
+def load_overrides():
+    op = os.path.join(SRC, "overrides.json")
+    return json.load(open(op, encoding="utf-8")) if os.path.exists(op) else {}
+
+
 def load_items():
+    ov = load_overrides()
+    ids = lambda k: set(ov.get(k, {}).get("ids", []))
+    lvo_false, lvo_true, drop, gap = ids("lvo_false"), ids("lvo_true"), ids("drop"), ids("gap")
+    ac_ov = {k: v for k, v in ov.get("ac", {}).items() if not k.startswith("_")}
+    text_ov = {k: v for k, v in ov.get("text", {}).items() if not k.startswith("_")}
     items = []
     for f in sorted(glob.glob(os.path.join(SRC, "[A-Z]_*.json"))):
         letter = os.path.basename(f)[0]
@@ -197,12 +207,30 @@ def load_items():
             # the OM-A cold-weather pass re-found some 12.19 items that the LVO pass owns
             if letter == "B" and x["ref"].startswith("OM-A 12.19"):
                 continue
+            if x["id"] in drop:
+                continue
+            if x["id"] in lvo_false:
+                x["lvo"] = False
+            if x["id"] in lvo_true:
+                x["lvo"] = True
+            if x["id"] in gap:
+                x["topic"] = "XREF " + x["topic"]
+            if x["id"] in ac_ov:
+                x["ac_override"] = ac_ov[x["id"]]
+            for f, v in text_ov.get(x["id"], {}).items():
+                x[f] = v
             items.append(x)
     return items
 
 
 def leaf(x):
     ac, note = parse_ac(x.get("note") or "")
+    if x.get("ac_override"):
+        ac = x["ac_override"]
+    # FCTM and QRH (26 MAY 26) predate 9V-TNN / 9V-TNO and never list them: fail open, show the item for those tails
+    if ac and x["ref"].startswith(("FCTM", "QRH", "Referenced from FCTM")) and not {"TNN", "TNO"} & set(ac):
+        ac = [r for r in FLEET if r in set(ac) | {"TNN", "TNO"}] + [r for r in ac if r not in FLEET_SET]
+        note = (note + " " if note else "") + "9V-TNN and 9V-TNO are not listed anywhere in this manual revision, so this item is shown for them unfiltered."
     t = "<b>" + esc(x["topic"].strip().rstrip(".")) + ".</b> " + hl(x["text"])
     flag = bool(VERIFY_RE.search(note))
     if flag:
@@ -216,6 +244,27 @@ def leaf(x):
         n["ac"] = ac
         n["acl"] = ac_label(ac)
     return n, flag
+
+
+def merge_variants(leaves):
+    """Leaves with identical text that differ only by aircraft list (the manuals repeat a block per airframe
+    group) become one leaf carrying the union of the lists."""
+    strip = lambda t: re.sub(r"<span class='xn'>.*?</span>", "", t)
+    out, seen = [], {}
+    for n in leaves:
+        key = (strip(n["t"]), bool(n.get("lvo")))
+        if n.get("ac") and key in seen and seen[key].get("ac"):
+            m = seen[key]
+            union = [r for r in FLEET if r in set(m["ac"]) | set(n["ac"])] + sorted((set(m["ac"]) | set(n["ac"])) - FLEET_SET)
+            if set(FLEET) <= set(union):
+                m.pop("ac", None); m.pop("acl", None)
+            else:
+                m["ac"] = union; m["acl"] = ac_label(union)
+            m.setdefault("alias", []).append(n["id"])
+            continue
+        seen.setdefault(key, n)
+        out.append(n)
+    return out
 
 
 def build():
@@ -243,6 +292,7 @@ def build():
                 leaves.append(n)
                 if flag:
                     flagged.append((x, title))
+            leaves = merge_variants(leaves)
             if len(leaves) == 1:
                 one = leaves[0]
                 one["t"] = "<span class='src'>" + esc(gt) + "</span> " + one["t"]
@@ -281,7 +331,7 @@ def build():
         B.append({"k": str(k), "key": key, "title": title, "kind": kind, "nodes": nodes})
 
     simple_branch("Conflicts surfaced (not smoothed over)", "warn", conflicts, "conf")
-    simple_branch("Cross-references outside the extracted text", "gap", xrefs, "xref")
+    simple_branch("Cross-references and gaps (not in the extracted text)", "gap", xrefs, "xref")
     if flagged:
         k += 1
         nodes = []
@@ -308,17 +358,28 @@ def build():
     tp = os.path.join(SRC, "timeline.json")
     T = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else []
     ids = set()
+    alias = {}
     def walk(ns):
         for n in ns:
             if n.get("id"): ids.add(n["id"])
+            for a in n.pop("alias", []): alias[a] = n["id"]
             if n.get("c"): walk(n["c"])
     for b in B:
         ids.add("b" + b["k"]); walk(b["nodes"])
+    # links to a leaf that was merged into its twin follow the twin
+    def relink(ns):
+        for n in ns:
+            n["t"] = re.sub(r"href='#([A-Z]\d+)'", lambda m: "href='#" + alias.get(m.group(1), m.group(1)) + "'", n["t"])
+            if n.get("c"): relink(n["c"])
+    for b in B:
+        relink(b["nodes"])
     keymap = {b["key"]: "b" + b["k"] for b in B}
     bad = []
     for s in T:
         if s.get("id") in keymap:
             s["id"] = keymap[s["id"]]
+        if s.get("id") in alias:
+            s["id"] = alias[s["id"]]
         if s.get("id") and s["id"] not in ids:
             bad.append(s["id"])
         if s.get("ac"):
@@ -344,6 +405,7 @@ def build():
     for f in ("intro", "thesis", "foot"):
         CW[f] = fix_links(CW[f])
     CW["fleet"] = [{"g": "A320ceo (9V-TRx)", "regs": TR}, {"g": "A320neo (9V-TNx)", "regs": TN}, {"g": "A321neo (9V-NCx)", "regs": NC}]
+    CW["built"] = datetime.datetime.now().strftime("%d %b %Y %H:%M").upper()
     CW["B"] = B
     CW["T"] = T
     out = "// generated by build_data.py - do not edit by hand\nconst CW = " + json.dumps(CW, ensure_ascii=False, separators=(",", ":")) + ";\n"

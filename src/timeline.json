@@ -33,7 +33,7 @@
   "lvo": true
  },
  {
-  "t": "India: for LVTO both Commander and Co-Pilot need 100 hours on type. For CAT II/III approaches the Commander needs 2500 h total including 100 h night, plus command experience on type of 500 h with no previous CAT II/III authorisation (400 h if upgraded from FO on the same type or with command on a different design type, 100 h with command on a similar design type); Co-Pilot 500 h total and 300 h on type (100 h with previous CAT II/III authorisation).",
+  "t": "India: for LVTO both Commander and Co-Pilot need 100 hours on type. For CAT II/III approaches the Commander needs 2500 h total including 100 h night, plus: with no previous CAT II/III authorisation, 500 h command on type; with previous CAT II/III authorisation, 400 h if an FO upgraded to Commander on the same type, 400 h with command experience on a different design type, or 100 h with command experience on a similar design type. Co-Pilot: 500 h total, plus 300 h on type with no previous CAT II/III authorisation, or 100 h (on a different or a similar design type) with previous authorisation.",
   "r": "OM-A 12.20.1.1 §1 a–c (table values to be verified against the PDF)",
   "id": "A103",
   "lvo": true
@@ -60,7 +60,7 @@
   "lvo": false
  },
  {
-  "t": "Read the RCR / SNOWTAM for departure and destination: RWYCC is given per runway third (n/n/n), the first figure being the first third in the direction of takeoff or landing; note % coverage, contaminant type and depth per third, any reduced runway length, snow banks, drifting snow and TWY / APRON POOR reports.",
+  "t": "Read the RCR / SNOWTAM for departure and destination: RWYCC is given per runway third (n/n/n). OM-A: in the RCR the first figure is the first third in the direction of takeoff or landing. In a SNOWTAM the runway is identified by its lower designator (Item C) and the OpRef example counts the thirds from that lower-designator end. Note % coverage, contaminant type and depth per third, any reduced runway length, snow banks, drifting snow and TWY / APRON POOR reports.",
   "r": "OM-A 12.18.6–12.18.7; OpRef Ch 9 Items D–G, I–R",
   "id": "B110",
   "lvo": false
@@ -165,8 +165,8 @@
   "lvo": false
  },
  {
-  "t": "MEL items with a surface-contamination or precipitation condition: STBY PHC inoperative (30-31-01C) and both STBY static port heaters inoperative (30-31-03B) need OAT at the departure airport above 5 °C when the taxiway/runway is contaminated with water or slush; wipers inoperative (30-45-01B) only if not operated in precipitation in the departure and arrival areas and the approach minima do not require them.",
-  "r": "MEL 30-31-01C, 30-31-03B, 30-45-01B",
+  "t": "MEL items with a surface-contamination or precipitation condition: STBY PHC inoperative (30-31-01C) needs OAT at the departure airport above 5 C when the taxiway or the runway is contaminated with water or slush; both STBY static port heaters inoperative (30-31-03B) and one or both CAPT static port heaters inoperative (30-31-03D) need OAT at the departure airport above 5 C when the runway is contaminated with water or slush; wipers inoperative (30-45-01B) only if not operated in precipitation in the departure and arrival areas and the approach minima do not require them.",
+  "r": "MEL 30-31-01C, 30-31-03B, 30-31-03D, 30-45-01B",
   "id": "E168",
   "lvo": false
  },
@@ -191,7 +191,7 @@
  {
   "t": "Captain is PF in adverse weather, on a contaminated or slippery runway and for slippery taxiway operations. An FO may only be given the takeoff with visibility 800 m or better and crosswind 20 kt or less.",
   "r": "OM-A 12.24.2 §5, §6 a iv",
-  "id": "B66",
+  "id": "A128",
   "lvo": false
  },
  {
@@ -207,25 +207,23 @@
   "lvo": true
  },
  {
-  "t": "Alternate planning minima when the chart gives none: plan a CAT II/III runway on CAT I minima (RVR or visibility), a CAT I runway on non-precision minima, a non-precision runway on non-precision plus 200 ft / 1 000 m.",
+  "t": "Alternate planning minima when the chart gives none: plan a CAT II/III runway on CAT I minima (RVR or visibility), a CAT I runway on non-precision minima, a non-precision runway on non-precision plus 200 ft / 1 000 m, circling on circling minima; the non-precision figures are ceiling and RVR/visibility.",
   "r": "OM-A 12.24.2 §4 b",
-  "id": "A126",
-  "lvo": true
+  "id": "A126"
  },
  {
   "t": "Departure weather below landing minima at the departure aerodrome: file a Takeoff / Return Alternate within 409 nm (flights not exceeding the EDTO threshold time) or 798 nm (flights exceeding it), forecast above alternate minima from 1 h before to 1 h after ETA. OpRef: nominate and file it with ATC if the prevailing departure weather is below the applicable approach minima.",
   "r": "OM-A 12.24.2 §2 g; OpRef Ch 8 LVTO fn 3",
-  "id": "A123",
-  "lvo": true
+  "id": "A123"
  },
  {
-  "t": "Takeoff minima: the chart value or 150 m RVR, whichever is higher (JAR-OPS and Worldwide charts not less than 150 m; all other charts not less than 200 m). All relevant RVR reporting points must meet the minimum.",
+  "t": "Takeoff minima: the chart value or 150 m RVR, whichever is higher (JAR-OPS and Worldwide charts not less than 150 m; all other charts not less than 200 m). The required RVR must be achieved at all relevant reporting points (touchdown, mid-point, roll-out), except that the TDZ RVR can be replaced by the flight crew's assessment from the takeoff position; the governing RVR is the lowest.",
   "r": "OM-A 12.19.3 §1 a–b; 12.24.2 §2 c–f; OpRef Ch 8 LVTO",
   "id": "A11",
   "lvo": true
  },
  {
-  "t": "China departures: RVR 500 m by day with no runway lights; 400 m with runway end lights and centre line; 200 m with runway end lights and centre line lights; 150 m with those plus multiple RVR reporting points (the higher paired values 250 / 200 m are for CAT D only). Below 400 m needs LVP in force and centre line lights spaced no more than 15 m; runway end lighting is required at night; CAT C needs TDZ and mid-point RVR reports.",
+  "t": "China departures: RVR 500 m by day with no runway lights; 400 m with runway end lights and centre line (for these two, TDZ RVR is controlling but may be replaced by crew assessment from the take-off position); 200 m with runway end lights and centre line lights; 150 m with those plus multiple RVR reporting points, for which a CAT C aircraft needs TDZ and mid-point RVR reports and the lowest RVR governs (the higher paired values 250 / 200 m are for CAT D only). The 200 m and 150 m minima need LVP in force and centre line lights spaced no more than 15 m; runway end lighting is required for take-off at night in low visibility.",
   "r": "OM-A 12.20.2.1 table and NOTES 1–6 (table to be verified against the PDF)",
   "id": "A110",
   "lvo": true
@@ -395,7 +393,7 @@
   "lvo": false
  },
  {
-  "t": "Walkaround, gear and engines: gear assemblies, lever locks, tires and doors free of frost, ice and snow; engine inlets, inlet lips, fans, spinners, fan exhaust ducts and reverser assemblies clear; fans rotate freely; nacelle anti-ice valve access ports closed.",
+  "t": "Walkaround, gear and engines: gear assemblies, lever locks, tires and doors free of frost, ice and snow; engine inlets, inlet lips, fans, spinners, fan exhaust ducts and reverser assemblies clear; fans rotate freely. NEO aircraft (NC and TN) only: nacelle anti-ice valve access ports closed.",
   "r": "FCOM PRO-NOR-SUP-ADVWXR Ground Ops in Cold Weather, Exterior Walkaround; FCOM1A 2.3",
   "id": "D38",
   "lvo": false
@@ -419,7 +417,7 @@
   "lvo": false
  },
  {
-  "t": "Seat position: set the eye-position indicator (two balls superimposed) and do not sit low; a low seat increases the cockpit cut-off angle and shortens the visual segment.",
+  "t": "Seat position: during LVP it is important that the eyes are positioned correctly to maximise the visual segment. Set the eye-position indicator (two balls superimposed) and do not sit too low; a low seat increases the cockpit cut-off angle and shortens the visual segment.",
   "r": "FCTM PR-NP-SOP-70 Seating Position",
   "id": "F43",
   "lvo": true
@@ -537,7 +535,7 @@
   "id": "G14"
  },
  {
-  "t": "Precipitation column: for snow use the more restrictive of the rate in the ATIS, METAR or SPECI and the snowfall intensity from prevailing visibility (Table 57). For other precipitation use the reported rate.",
+  "t": "Precipitation column: for snow use the more restrictive of the rate in the ATIS, METAR or SPECI and the snowfall intensity from prevailing visibility (Table 57); Table 57 need not be used when the visibility is also being reduced by fog, haze, smoke or other obscuration. For other precipitation use the rate given in the ATIS, METAR or SPECI.",
   "r": "FSI(OPS)-2026-42 §2.4.4, Table 57",
   "id": "G27"
  },
@@ -552,7 +550,7 @@
   "id": "G33"
  },
  {
-  "t": "Before Takeoff Contamination Check: in icing conditions on the ground a qualified flight crew member must make a visual check, from the cabin through the windows overlooking the wings, within five minutes prior to takeoff (Commander makes a PA first). The wing should look glossy, smooth and wet. If surfaces are losing their gloss or turning white, or snowflakes stay on the surface without melting, the fluid has failed: takeoff shall not be attempted.",
+  "t": "Before Takeoff Contamination Check: in icing conditions on the ground a visual check must be accomplished by a qualified flight crew member. It should be done from the cabin through the windows overlooking the wings within five minutes prior to takeoff (a Commander's PA beforehand is appropriate). The wing should look glossy, smooth and wet. If surfaces are losing their gloss or turning white, or snowflakes stay on the surface without melting, the fluid is not providing protection: takeoff shall not be attempted.",
   "r": "FCOM1A 3.3.2 a–c",
   "id": "C114",
   "lvo": false
@@ -575,8 +573,7 @@
  {
   "t": "Single engine taxi out is not permitted in low visibility conditions, including adverse weather.",
   "r": "FCOM1A 1.19 b",
-  "id": "C1",
-  "lvo": true
+  "id": "C1"
  },
  {
   "t": "Engine start limits: crosswind up to 38 kt; minimum oil temperature for starting -40 °C; minimum oil temperature before takeoff 52 °C.",
@@ -671,7 +668,7 @@
   "lvo": false
  },
  {
-  "t": "Warm-up: after a shutdown of more than 2 h run the engine at or near idle for at least 5 min before high power (taxi time at idle counts). Plan the ice shedding run-ups around it.",
+  "t": "Warm-up: after a shutdown of more than 2 h the engine should be run at or near idle for at least 5 min before advancing to high power (taxi time at idle counts).",
   "r": "FCOM1A 2.8.1.1 ENG MODE selector a",
   "id": "C67",
   "lvo": false
@@ -992,7 +989,7 @@
   "lvo": true
  },
  {
-  "t": "Indonesian civil aerodromes: take-off may be commenced with reported visibility or RVR not less than 400 m, provided runway centreline markings are available and either HIRL or runway centreline lights are operative. With both HIRL and centreline lights unavailable, 400 m may still be used in daylight only, if markings and/or lighting let you continuously identify the take-off surface and keep directional control. The Commander may always apply a higher minimum, delay or discontinue. A Voyage Report is required after using these minima (reported visibility or RVR, NOTAMs affecting the visual aids, take-off alternate filed).",
+  "t": "Not an LVTO in OM-A terms (LVO rules start below 400 m RVR). Indonesian civil aerodromes: take-off may be commenced with reported visibility or RVR not less than 400 m, provided runway centreline markings are available and either HIRL or runway centreline lights are operative. With both HIRL and centreline lights unavailable, 400 m may still be used in daylight only, if markings and/or lighting let you continuously identify the take-off surface and keep directional control. The Commander may always apply a higher minimum, delay or discontinue. A Voyage Report is required after using these minima (reported visibility or RVR, NOTAMs affecting the visual aids, take-off alternate filed).",
   "r": "FSI(OPS)-2026-30 (take-off minima, Commander's determination, Voyage Report)",
   "id": "G69",
   "lvo": true
@@ -1039,7 +1036,7 @@
   "ph": "Descent preparation"
  },
  {
-  "t": "Obtain weather and landing information for DESTINATION and ALTERNATE, including runway in use. Cold weather → consider altitude correction. Icing conditions with OAT at +3 °C or below expected at destination or alternate → plan the engine ice shedding procedure for taxi-in.",
+  "t": "Obtain weather and landing information for DESTINATION and ALTERNATE, including runway in use. Cold weather → consider altitude correction. Icing conditions with OAT at +3 °C or below expected at destination or alternate → consider engine ice shedding on the ground during taxi-in.",
   "r": "FCOM 1A 2.13 Weather and Landing Information",
   "id": "C79"
  },
@@ -1049,7 +1046,7 @@
   "id": "F63"
  },
  {
-  "t": "RCAM traps: compacted snow at or below -15 °C OAT = 4 (Good to Medium), above -15 °C = 3 (Medium). WET with a 'SLIPPERY WHEN WET' NOTAM (or rain on the runway) = 3 (Medium). Disregard reported friction values. Treated ice: only the airport may upgrade, to RWYCC 3 at most. The airport should never report RWYCC 0 (runway must be closed).",
+  "t": "RCAM traps: compacted snow at or below -15 °C OAT = 4 (Good to Medium), above -15 °C = 3 (Medium). A wet runway is 5 (Good), but wet / rain on the runway with a 'SLIPPERY WHEN WET' NOTAM (or equivalent airport information) = 3 (Medium). Disregard reported friction values. Treated ice: only the airport may upgrade, to RWYCC 3 at most. The airport should never report RWYCC 0 (runway must be closed).",
   "r": "FCTM PR-NP-SOP-160 RCAM (Use, Reported Friction, Downgraded or Upgraded RWYCC, Examples)",
   "id": "F73"
  },
@@ -1064,8 +1061,8 @@
   "id": "B24"
  },
  {
-  "t": "Compute landing performance in FlySmart (PM computes, PF crosschecks). It is mandatory when LDA is below 2 000 m, the runway is contaminated, MEL/CDL or NOTAM items affect landing, an abnormal procedure requires it, or adverse weather exists; an IFLD is required when the runway is very wet with active moderate or heavy precipitation or ESF / PIREP is below GOOD. Use maximum manual braking for the IFLD and keep the 15 % margin (factored in-flight landing distance) except in an emergency.",
-  "r": "FCOM 1A 1.31.2, 3.1.12 IFLD; FCTM PR-NP-SOP-160 Landing Performance",
+  "t": "Compute landing performance in FlySmart (PM computes, PF crosschecks). It is mandatory when LDA is below 2 000 m (1.31.2; 1.31.12 says IFLD must be performed for LDA 2 000 m or less), the runway is contaminated, MEL/CDL or NOTAM items affect landing, an abnormal procedure requires it, or adverse weather exists; an IFLD is also required when the runway is very wet with active moderate or heavy precipitation, ESF / PIREP is below GOOD, an in-flight system failure affects performance, or a QRH checklist requires it. Use maximum manual braking for the IFLD and keep the 15 % margin (factored in-flight landing distance) except in an emergency.",
+  "r": "FCOM 1A 1.31.2, 3.1.12 IFLD; FCTM PR-NP-SOP-160 Landing Performance; FCOM1A 1.31.12",
   "id": "C105"
  },
  {
@@ -1095,7 +1092,7 @@
  },
  {
   "t": "ROPS RWY COND selector: select DRY or WET from the weather information; for a contaminated runway select WET. ROPS is designed for dry and wet runways only.",
-  "r": "FCOM 1A 2.13 RWY COND selector; FCTM AS-ROWROP Runway Condition Selection, General",
+  "r": "FCOM 1A 2.13 RWY COND selector; FCTM AS-ROWROP Runway Condition Selection, General; FCOM PRO-NOR-TSK Descent Preparation",
   "id": "F78",
   "ac": [
    "NCE",
@@ -1114,7 +1111,9 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
@@ -1143,7 +1142,9 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
@@ -1239,7 +1240,7 @@
   ]
  },
  {
-  "t": "Autoland limits A320ceo: FCOM LIM and OpRef → headwind 30 kt, crosswind 20 kt, tailwind 10 kt. FCOM 1A table → 'A320 Non Sharklet' 30 / 20 / 10 but 'A320 Sharklet' 30 / 15 / 10: use the lower crosswind if in doubt. G/S angle -2.5° to -3.15°; airport elevation at or below 6 500 ft; weight below MLW; CONF 3 or FULL.",
+  "t": "Autoland limits A320ceo: FCOM LIM and OpRef → headwind 30 kt, crosswind 20 kt, tailwind 10 kt. FCOM 1A table → 'A320 Non Sharklet' 30 / 20 / 10 but 'A320 Sharklet' 30 / 15 / 10: the documents disagree for a sharklet aircraft (the manuals do not say which row applies to each 9V-TR* aircraft). G/S angle -2.5° to -3.15°; airport elevation at or below 6 500 ft; weight below MLW; CONF 3 or FULL.",
   "r": "FCOM LIM-AFS-20 Maximum Wind Conditions, Automatic Landing; FCOM 1A 1.31.5; OpRef Ch 8",
   "id": "E19",
   "lvo": true,
@@ -1288,12 +1289,12 @@
   "id": "C87"
  },
  {
-  "t": "1 000 ft gate: do not continue below 1 000 ft above aerodrome elevation unless satisfied that, with the reported runway surface condition, the calculated landing performance shows a safe landing can be made. A report below your minimum acceptable RWYCC → go around.",
+  "t": "1 000 ft gate: do not continue below 1 000 ft above aerodrome elevation unless satisfied that, with the reported runway surface condition, the calculated landing performance shows a safe landing can be made. Use the minimum acceptable RWYCC agreed at descent preparation to decide quickly on a late AIREP or ATC report (OM-A gives it as a decision aid, not as an automatic go-around).",
   "r": "OM-A 12.18.4 §5, §9",
   "id": "B30"
  },
  {
-  "t": "ROW alert on final: RWY TOO SHORT on the PFD → go-around (the extract prints both 'considers' and 'must' for this message; verify in the FCTM). The aural 'RUNWAY TOO SHORT' triggers below 200 ft AGL as a reminder.",
+  "t": "ROW alert on final: RWY TOO SHORT on the PFD -> the flight crew must perform a go-around; the aural 'RUNWAY TOO SHORT' triggers below 200 ft AGL as a reminder. (The FCTM text for these aircraft also prints a first sentence 'considers to perform a go-around' against the same message name: check the FCTM page for which message that sentence belongs to.)",
   "r": "FCTM AS-ROWROP ROW Alerts During Final Approach; FCTM PR-NP-SOP-260",
   "id": "F79",
   "ac": [
@@ -1313,7 +1314,9 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
@@ -1341,14 +1344,12 @@
  {
   "t": "Approach ban: do not commence the approach, continue below 1 000 ft (300 m) above aerodrome elevation or enter the Final Approach Segment unless the reported visibility or controlling RVR is at or above minima. FCOM 1A adds: do not continue beyond the outer marker unless the controlling RVR is 'above' the landing minima; the approach is deemed commenced at the outer marker, else the DME height check, else 1 000 ft AGL. Landing is not authorised with aerodrome visibility below 800 m unless RVR is provided.",
   "r": "OM-A 12.27.1 §1, 12.24.2 §1 d; FCOM 1A 1.30.4",
-  "id": "A131",
-  "lvo": true
+  "id": "A131"
  },
  {
-  "t": "RVR falls below minima after entering the Final Approach Segment or after passing 1 000 ft above aerodrome elevation → the approach may be continued to DA(H). The minima themselves are never infringed: no visual reference at DH means go-around.",
+  "t": "RVR falls below minima after entering the Final Approach Segment or after passing 1 000 ft above aerodrome elevation → the approach may be continued to DA(H) or MDA(H). The minima themselves are never infringed: no visual reference at the minimum means go-around.",
   "r": "OM-A 12.27.1 §2–3; FCOM 1A 1.30.4",
-  "id": "A132",
-  "lvo": true
+  "id": "A132"
  },
  {
   "t": "Automation: approaches and landings in CAT II/III conditions are completed using autoland. Localizer capture no later than the FAF; fully configured for landing by 1 500 ft AAL. Landing lights should not be used in CAT II/III conditions (reflection from droplets or snow degrades the visual references); brief their use.",
@@ -1426,12 +1427,24 @@
   "ph": "Landing and rollout"
  },
  {
+  "t": "Autoland call-outs (PM): 40 ft RA 'FLARE' or 'NO FLARE' (NO FLARE → go-around); 30 ft RA 'IDLE' or 'NO IDLE' (NO IDLE → PF moves the thrust levers to idle); 10 ft RA monitor 'Retard, Retard' (an order in autoland; PF retards both levers); at touchdown 'ROLL OUT' or 'NO ROLL OUT' (NO ROLL OUT → PF disengages the autopilot and takes over directional control).",
+  "r": "OpRef Ch 8 Task Sharing and Standard Callouts; FCTM PR-NP-SOP-190-GUI",
+  "id": "B103",
+  "lvo": true
+ },
+ {
+  "t": "Rollout: PF looks outside to check the autoland through flare, decrab and rollout; select reverse at main gear touchdown, not before. Visual reference lost after touchdown → do not go around; continue with the autopilot in ROLLOUT mode down to taxi speed. Disengage the autopilot at the end of the rollout, on reaching a safe taxi speed.",
+  "r": "OM-A 12.19.7 §1 c, 12.19.10 §2 Note; FCTM PR-NP-SOP-190-GUI Flare/Landing/Roll Out; OpRef Ch 8",
+  "id": "A93",
+  "lvo": true
+ },
+ {
   "t": "Contaminated runway: after a brief flare make a firm touchdown and select REV MAX as soon as the main gear is on the ground; full symmetrical reverse immediately after touchdown. No go-around once reverse thrust is initiated.",
   "r": "FCTM PR-NP-SP-10-10-1 Landing; FCOM 1A 1.31.8, 1.31.11 Operating Procedure",
   "id": "F33"
  },
  {
-  "t": "Reverse at low speed: normally reduce to REV IDLE at 70 kt (maximum reverse should not be used below 70 kt), but REV MAX may be kept to a full stop if necessary. Dry snow: reverse can cut visibility at low speed → reduce to idle if applicable. Snow-covered ground: stow the reversers at 25 kt. Never use reverse on taxiways (snow recirculates into the inlet: flameout or rollback).",
+  "t": "Reverse at low speed: normally reduce to REV IDLE at 70 kt (maximum reverse should not be used below 70 kt), but REV MAX may be kept to a full stop if necessary. Dry snow: reverse can cut visibility at low speed → reduce to idle if applicable. Snow-covered ground: stow the reversers at 25 kt. Except in an emergency, do not use reverse on taxiways, even at idle (snow recirculates into the inlet: flameout or rollback).",
   "r": "FCOM 1A 2.20 Landing Roll; FCOM LIM-ENG Reverse Thrust; FCTM PR-NP-SP-10-10-1 Landing",
   "id": "C94"
  },
@@ -1475,20 +1488,10 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
- },
- {
-  "t": "Autoland call-outs (PM): 40 ft RA 'FLARE' or 'NO FLARE' (NO FLARE → go-around); 30 ft RA 'IDLE' or 'NO IDLE' (NO IDLE → PF moves the thrust levers to idle); 10 ft RA monitor 'Retard, Retard' (an order in autoland; PF retards both levers); at touchdown 'ROLL OUT' or 'NO ROLL OUT' (NO ROLL OUT → PF disengages the autopilot and takes over directional control).",
-  "r": "OpRef Ch 8 Task Sharing and Standard Callouts; FCTM PR-NP-SOP-190-GUI",
-  "id": "B103",
-  "lvo": true
- },
- {
-  "t": "Rollout: PF looks outside to check the autoland through flare, decrab and rollout; select reverse at main gear touchdown, not before. Visual reference lost after touchdown → do not go around; continue with the autopilot in ROLLOUT mode down to taxi speed. Disengage the autopilot at the end of the rollout, on reaching a safe taxi speed.",
-  "r": "OM-A 12.19.7 §1 c, 12.19.10 §2 Note; FCTM PR-NP-SOP-190-GUI Flare/Landing/Roll Out; OpRef Ch 8",
-  "id": "A93",
-  "lvo": true
  },
  {
   "t": "No manual landing in actual CAT II/III conditions (OM-A, OpRef): unsatisfactory autopilot performance or an autoland malfunction means go-around. FCTM and FCOM LIM allow a manual landing from a CAT II approach with takeover no later than 80 ft; company policy is the more restrictive and applies.",
@@ -1682,7 +1685,7 @@
   "ph": "If something fails"
  },
  {
-  "t": "HIGH ENGINE VIBRATION with icing suspected (N1 vibration with no change in other engine parameters): A/THR OFF; one engine at a time, thrust to idle then increase N1 above 80 %; if ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other about 30 s apart. Several thrust variations may be needed to shed the ice.",
+  "t": "HIGH ENGINE VIBRATION with icing suspected (N1 vibration with no change in other engine parameters): A/THR OFF; one engine at a time, thrust to idle then increase N1 above 80 %; if ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other about 30 s apart. Several thrust variations may be needed to shed the ice. After landing, if vibrations continue, shut the engine down when possible. (The QRH of 26 MAY 26 does not list 9V-TNN / 9V-TNO in any variant: this step is shown for them, check the eQRH on those aircraft.)",
   "r": "QRH ABN-19 High Engine Vibration; FCTM PR-AEP-ENG Engine Vibrations",
   "id": "E156",
   "ac": [
@@ -1712,11 +1715,13 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
-  "t": "HIGH ENGINE VIBRATION with icing suspected (N1 vibration with no change in other engine parameters): A/THR OFF; one engine at a time, thrust to idle then increase N1 above 90 %; if ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other about 30 s apart. After landing, if vibrations continue, shut the engine down when possible.",
+  "t": "HIGH ENGINE VIBRATION with icing suspected (N1 vibration with no change in other engine parameters): A/THR OFF; one engine at a time, thrust to idle then increase N1 above 90 %; if ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other about 30 s apart. After landing, if vibrations continue, shut the engine down when possible. Several thrust variations may be needed to shed the ice.",
   "r": "QRH ABN-19 High Engine Vibration; FCTM PR-AEP-ENG Engine Vibrations",
   "id": "E155",
   "ac": [
@@ -1729,7 +1734,7 @@
   ]
  },
  {
-  "t": "ENG 1(2) STALL in flight with normal engine parameters (a transient stall can follow temporary icing): WING ANTI-ICE ON to raise bleed demand, then move the thrust lever slowly forward; if the stall recurs, move it back and stay below that thrust.",
+  "t": "ENG 1(2) STALL in flight with normal engine parameters (a transient stall can follow temporary icing): WING ANTI-ICE ON to raise bleed demand, then move the thrust lever slowly forward; if the stall recurs, move it back and stay below that thrust. (The QRH of 26 MAY 26 does not list 9V-TNN / 9V-TNO in any variant: this step is shown for them, check the eQRH on those aircraft.)",
   "r": "QRH ABN-19 ENG 1(2) Stall; FCTM PR-AEP-ENG Engine Stall",
   "id": "E157",
   "ac": [
@@ -1759,7 +1764,9 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
@@ -1792,7 +1799,7 @@
   ]
  },
  {
-  "t": "WING A.ICE SYS FAULT after selecting wing anti-ice above FL 310 (bleed pressure may be insufficient): apply the ECAM, then one further selection may be attempted below FL 310; if it triggers again, apply the ECAM. With wing anti-ice inoperative and ice accretion, minimum speed is VLS + 10 kt / GREEN DOT.",
+  "t": "WING A.ICE SYS FAULT after selecting wing anti-ice above FL 310 (bleed pressure may be insufficient): apply the ECAM, then one further selection may be attempted below FL 310; if it triggers again, apply the ECAM. With wing anti-ice inoperative and ice accretion, minimum speed is VLS + 10 kt / GREEN DOT. (The QRH of 26 MAY 26 does not list 9V-TNN / 9V-TNO in any variant: this step is shown for them, check the eQRH on those aircraft.)",
   "r": "QRH ABN-02 WING A.ICE SYS Fault; FCOM PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion",
   "id": "E151",
   "ac": [
@@ -1822,11 +1829,13 @@
    "TNJ",
    "TNK",
    "TNL",
-   "TNM"
+   "TNM",
+   "TNN",
+   "TNO"
   ]
  },
  {
-  "t": "Probe icing: an ANTI ICE PITOT alert on two probes (ADR CHECK PROC / UNREL SPD PROC on ECAM), or suspected erroneous speed without an alert → consider the UNRELIABLE SPEED INDICATION procedure. In ELEC EMER CONFIG only the CAPT pitot and AOA are heated; wing anti-ice is lost on batteries only.",
+  "t": "Probe icing: an ANTI ICE PITOT alert on two probes (ADR CHECK PROC / UNREL SPD PROC on ECAM), or suspected erroneous speed without an alert → consider the UNRELIABLE SPEED INDICATION procedure. In ELEC EMER CONFIG with the emergency generator running, wing anti-ice, CAPT pitot heat and CAPT AOA heat remain; on batteries only, wing anti-ice and CAPT AOA heat are lost and only CAPT pitot heat remains.",
   "r": "FCTM PR-AEP-NAV Unreliable Airspeed Indication; QRH ABN-18 ELEC EMER CONFIG Summary, Sys Remaining",
   "id": "F140"
  },
@@ -1913,7 +1922,6 @@
  {
   "t": "Early or untimely FLARE mode on the FMA (RA height may be frozen, AUTOLAND light, RETARD or RA call-outs untimely or missing): go around with TOGA, or disconnect the AP, set both FDs OFF and continue on raw data or external visual references; in actual CAT II/III conditions only the go-around is open.",
   "r": "FCOM 1A 2.18.2 Management of Degraded Navigation; OM-A 12.19.10 §1 Note",
-  "id": "C92",
-  "lvo": true
+  "id": "C92"
  }
 ]

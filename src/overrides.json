@@ -1,0 +1,23 @@
+{
+  "_about": "Corrections applied on top of the extraction files by build_data.py. Item id = file letter + zero-based index.",
+  "lvo_false": {
+    "_why": "General all-weather rules that a crew needs on any cold weather day, not only when LVP is in force",
+    "ids": ["C92", "C1", "A128", "A114", "A119", "A123", "A126", "A131", "A132", "A133", "A134", "A141", "C21", "C22", "C23", "C24", "C25", "C26", "C30", "E180"]
+  },
+  "drop": {
+    "_why": "Duplicates of another item, or extraction housekeeping notes with no manual content",
+    "ids": ["B66", "B74", "B75", "B140"]
+  },
+  "gap": {
+    "_why": "Negative findings and index notes: shown in the cross-references / gaps branch instead of a flight phase",
+    "ids": ["E69", "E139", "E158", "G239"]
+  },
+  "ac": {
+    "_why": "Applicability stated in the source but not in the form the parser reads",
+    "C70": ["TRO", "TRP", "TRS", "TRT", "TRU", "TRV"],
+    "F113": ["NCK", "NCL", "NCM", "NCN", "NCO", "TNG", "TNH", "TNI", "TNJ", "TNK", "TNL", "TNM"]
+  },
+  "text": {
+    "_why": "Wording corrections after auditing against the manuals: id -> {field: new value}"
+  }
+}

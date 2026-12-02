@@ -160,6 +160,13 @@ body.ac-on .acsel b{color:var(--accent)}
 .ckbar .prog i{display:block;height:100%;background:var(--ok);width:0}
 .ckbar button{font:inherit;font-size:.85rem;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
 .offline{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
+.qinfo{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:-10px}
+.qinfo:empty{display:none}
+.phnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.phnav a{font-family:var(--mono);font-size:.7rem;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--fg);text-decoration:none;background:var(--bg)}
+.phnav a[data-lvo]{border-color:var(--lvo);color:var(--lvo)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:30;max-width:min(92vw,520px);background:var(--fg);color:var(--bg);font-size:.86rem;padding:10px 14px;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
 footer{color:var(--muted);font-size:.78rem;max-width:70ch}
 @media (prefers-reduced-motion:no-preference){.branch>summary{transition:background .15s}}
 </style>
@@ -191,6 +198,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
       <h2>Phase by phase, tick as you go</h2>
       <p class="sub">Ticks are saved on this device. Reset all before the next winter sector. LVO rows appear only while the Low Visibility Ops box is ticked.</p>
       <div class="ckbar"><div class="prog"><i id="ckprog"></i></div><span id="cktotal" class="offline"></span><button type="button" id="ckreset">Reset all</button></div>
+      <div class="phnav" id="ckphnav"></div>
       <div id="cklist"></div>
     </section>
   </div>
@@ -198,6 +206,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
   <div class="view" id="view-timeline" hidden>
   <section class="tl" id="timeline">
     <div class="eyebrow">Timeline</div><h2>What to do, at which phase of flight</h2><p class="sub">One line per step, in the order you meet it from the crew room to the parking stand. Every step cites its paragraph; tap a link to open the full node in the Map.</p>
+    <div class="phnav" id="tlphnav"></div>
     <ol id="tlist"></ol>
   </section>
   </div>
@@ -216,9 +225,11 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
     <button id="closeAll" type="button">Collapse all</button>
   </div>
 
+  <div class="qinfo" id="qinfo" role="status"></div>
   <div id="branches"></div>
   </div>
 
+  <div id="toast" role="status" aria-live="polite"></div>
   <button id="back" type="button" hidden aria-label="Back to where you jumped from">↩ Back</button>
 
   <footer><span class="offline" id="swstate"></span><br><span id="foot"></span></footer>
@@ -257,6 +268,16 @@ document.getElementById('foot').innerHTML = CW.foot;
 const flow = document.getElementById('flow');
 CW.flow.forEach(f=>{ const d=document.createElement('div'); if(f.lvo) d.dataset.lvo='1'; d.innerHTML='<b>'+f.h+'</b>'+f.t; flow.appendChild(d); });
 
+let toastTimer=null;
+function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),3200); }
+// stable key for a timeline step: survives steps being added or removed in a later content build
+function stepKey(x){ let h=0; const str=(x.id||'')+'|'+x.t; for(let i=0;i<str.length;i++){ h=(h*31+str.charCodeAt(i))|0; } return 's'+(x.id||'')+'_'+(h>>>0).toString(36); }
+function phaseNav(el, prefix){
+  el.innerHTML='';
+  T.forEach((x,i)=>{ if(!x.ph) return; const a=document.createElement('a'); a.href='#'+prefix+i; a.textContent=x.ph; if(x.lvo) a.dataset.lvo='1';
+    a.addEventListener('click',ev=>{ ev.preventDefault(); const t=document.getElementById(prefix+i); if(t) t.scrollIntoView({block:'start'}); }); el.appendChild(a); });
+}
+
 // ---- Timeline ----
 const tlist=document.getElementById('tlist');
 T.forEach((x,i)=>{
@@ -269,6 +290,8 @@ T.forEach((x,i)=>{
   }
   tlist.appendChild(li);
 });
+phaseNav(document.getElementById('tlphnav'),'t');
+document.querySelectorAll('#tlist li').forEach(e=>e.style.scrollMarginTop='120px');
 
 // ---- Map ----
 let autoId = 0;
@@ -318,22 +341,26 @@ function setAll(open){document.querySelectorAll('#branches details').forEach(d=>
 document.getElementById('openAll').addEventListener('click',()=>setAll(true));
 document.getElementById('closeAll').addEventListener('click',()=>setAll(false));
 
-const q = document.getElementById('q');
-q.addEventListener('input',()=>{
+const q = document.getElementById('q'), qinfo = document.getElementById('qinfo');
+function runFilter(){
   const v = q.value.trim().toLowerCase();
   const lis = document.querySelectorAll('.tree li');
-  if(!v){lis.forEach(l=>l.classList.remove('hiddenli'));return;}
+  if(!v){lis.forEach(l=>l.classList.remove('hiddenli')); qinfo.textContent=''; return;}
   lis.forEach(l=>l.classList.add('hiddenli'));
+  let hits=0;
   lis.forEach(l=>{
     const direct = l.querySelector(':scope > .leaf, :scope > details > summary');
     const ref = l.querySelector(':scope > .ref, :scope > details > .ref');
     const txt = ((direct?direct.textContent:'')+' '+(ref?ref.textContent:'')).toLowerCase();
     if(txt.includes(v)){
+      if(!l.closest('.ac-hide') && (lvoOn || !l.closest('[data-lvo]'))) hits++;
       let e=l; while(e && e!==branches){ if(e.tagName==='LI') e.classList.remove('hiddenli'); if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
       l.querySelectorAll('li').forEach(x=>x.classList.remove('hiddenli'));
     }
   });
-});
+  qinfo.textContent = hits ? hits+(hits===1?' match':' matches')+(lvoOn?'':' (LVO items are not searched while the box is unticked)') : 'No matches'+(lvoOn?'':' in the cold weather content. Tick Low Visibility Ops to search the LVO items too.');
+}
+q.addEventListener('input',runFilter);
 
 // ---- LVO switch ----
 const LVOKEY='coldwx-lvo';
@@ -342,7 +369,7 @@ let lvoOn=false; try{lvoOn=localStorage.getItem(LVOKEY)==='1';}catch(e){}
 function applyLvo(){
   document.body.classList.toggle('lvo-on',lvoOn); lvoBox.checked=lvoOn;
   lvoSt.textContent = lvoOn ? 'LVP / LVTO / CAT II-III shown' : 'cold weather only';
-  recount(); renderCk();
+  recount(); renderCk(); if(q.value.trim()) runFilter();
 }
 lvoBox.addEventListener('change',()=>{ lvoOn=lvoBox.checked; try{localStorage.setItem(LVOKEY,lvoOn?'1':'0');}catch(e){} applyLvo(); });
 
@@ -356,7 +383,7 @@ const acOk = x => !acReg || !x.ac || x.ac.includes(acReg);
 function applyAc(){
   acSel.value=acReg; document.body.classList.toggle('ac-on',!!acReg);
   document.querySelectorAll('[data-ac]').forEach(el=>{ el.classList.toggle('ac-hide', !!acReg && !el.dataset.ac.split(' ').includes(acReg)); });
-  recount(); renderCk();
+  recount(); renderCk(); if(q.value.trim()) runFilter();
 }
 acSel.addEventListener('change',()=>{ acReg=acSel.value; try{localStorage.setItem(ACKEY,acReg);}catch(e){} applyAc(); });
 
@@ -364,7 +391,7 @@ acSel.addEventListener('change',()=>{ acReg=acSel.value; try{localStorage.setIte
 function jumpTo(id){
   const el=document.getElementById(id); if(!el) return;
   // an LVO target switches the overlay on so the node is visible
-  if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; try{localStorage.setItem(LVOKEY,'1');}catch(e){} applyLvo(); }
+  if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; try{localStorage.setItem(LVOKEY,'1');}catch(e){} applyLvo(); toast('Low Visibility Ops switched on to show this item. Untick the box to go back to cold weather only.'); }
   const v=el.closest('.view'); if(v) showView(v.id.slice(5));
   let e=el; while(e){ if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
   const d=el.querySelector(':scope > details'); if(d) d.open=true;
@@ -397,36 +424,39 @@ function showView(v){
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{showView(b.dataset.view); history.replaceState(null,'','#'+b.dataset.view); window.scrollTo(0,0);}));
 
 // ---- Checklist (built from the timeline steps; LVO rows only while the overlay is on) ----
-const CKKEY='coldwx-check-v1';
+const CKKEY='coldwx-check-v2';
 let ck={}; try{ck=JSON.parse(localStorage.getItem(CKKEY)||'{}')||{};}catch(e){ck={};}
 function ckSave(){try{localStorage.setItem(CKKEY,JSON.stringify(ck));}catch(e){}}
 const cklist=document.getElementById('cklist');
+function ckTotals(){
+  let total=0, done=0;
+  cklist.querySelectorAll('.ph').forEach(h=>{ let n=0,d=0, e=h.nextElementSibling; while(e && e.tagName==='LABEL'){ n++; if(e.classList.contains('done')) d++; e=e.nextElementSibling; } h.querySelector('.cnt').textContent=d+' / '+n; h.hidden=!n; total+=n; done+=d; });
+  document.getElementById('ckprog').style.width=(total?Math.round(100*done/total):0)+'%';
+  document.getElementById('cktotal').textContent=done+' / '+total+' done';
+}
 function renderCk(){
-  cklist.innerHTML=''; let total=0, done=0, phaseIds=[], cntEl=null, phEl=null;
-  const flushCnt=()=>{ if(cntEl){ const d=phaseIds.filter(i=>ck[i]).length; cntEl.textContent=d+' / '+phaseIds.length; if(!phaseIds.length && phEl) phEl.hidden=true; } };
+  cklist.innerHTML=''; let phaseKeys=null;
   T.forEach((x,i)=>{
     if(x.ph){
-      flushCnt(); phaseIds=[];
-      if(x.lvo && !lvoOn){ cntEl=null; phEl=null; return; }
-      const h=document.createElement('div'); h.className='ph'; phEl=h;
+      if(x.lvo && !lvoOn){ phaseKeys=null; return; }
+      const h=document.createElement('div'); h.className='ph'; h.id='c'+i; h.style.scrollMarginTop='120px';
       const t=document.createElement('span'); t.textContent=x.ph; h.appendChild(t);
-      cntEl=document.createElement('span'); cntEl.className='cnt'; h.appendChild(cntEl);
-      const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const ids=phaseIds; rb.addEventListener('click',()=>{ids.forEach(i=>delete ck[i]); ckSave(); renderCk();}); h.appendChild(rb);
+      const cnt=document.createElement('span'); cnt.className='cnt'; h.appendChild(cnt);
+      const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const keys=phaseKeys=[]; rb.addEventListener('click',()=>{keys.forEach(k=>delete ck[k]); ckSave(); renderCk();}); h.appendChild(rb);
       cklist.appendChild(h); return;
     }
     if((x.lvo && !lvoOn) || !acOk(x)) return;
-    const id='t'+i; phaseIds.push(id); total++; if(ck[id]) done++;
-    const lab=document.createElement('label'); lab.className=ck[id]?'done':''; lab.htmlFor='ck-'+id; lab.id='row-'+id; mark(lab,x);
-    const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+id; inp.checked=!!ck[id];
-    inp.addEventListener('change',()=>{ if(inp.checked) ck[id]=1; else delete ck[id]; ckSave(); renderCk(); });
+    const key=stepKey(x); if(phaseKeys) phaseKeys.push(key);
+    const lab=document.createElement('label'); lab.className=ck[key]?'done':''; lab.htmlFor='ck-'+i; lab.id='row-t'+i; mark(lab,x);
+    const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+i; inp.checked=!!ck[key];
+    inp.addEventListener('change',()=>{ if(inp.checked) ck[key]=1; else delete ck[key]; ckSave(); lab.classList.toggle('done',inp.checked); ckTotals(); });
     const box=document.createElement('span');
     const s=document.createElement('span'); s.className='step'; s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):''); box.appendChild(s);
     const r=document.createElement('span'); r.className='ref'; r.innerHTML=refHtml(x.r); box.appendChild(r);
     lab.appendChild(inp); lab.appendChild(box); cklist.appendChild(lab);
   });
-  flushCnt();
-  document.getElementById('ckprog').style.width=(total?Math.round(100*done/total):0)+'%';
-  document.getElementById('cktotal').textContent=done+' / '+total+' done';
+  ckTotals();
+  const nav=document.getElementById('ckphnav'); phaseNav(nav,'c'); nav.querySelectorAll('a').forEach(a=>{ const t=document.getElementById(a.getAttribute('href').slice(1)); if(!t || t.hidden) a.remove(); });
 }
 document.getElementById('ckreset').addEventListener('click',()=>{ck={}; ckSave(); renderCk();});
 
@@ -447,9 +477,13 @@ window.addEventListener('hashchange',openHash);
 
 // ---- Service worker (offline) ----
 const swstate=document.getElementById('swstate');
+const stamp = CW.built ? ' Content build '+CW.built+'.' : '';
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
-  navigator.serviceWorker.register('./sw.js').then(()=>{ swstate.textContent='Offline copy installed on this device.'; }).catch(()=>{ swstate.textContent='Offline install unavailable in this browser.'; });
-} else { swstate.textContent='Offline install unavailable in this browser.'; }
+  const hadController=!!navigator.serviceWorker.controller; let reloaded=false;
+  // a new version takes control: reload once so the page shows it without closing the app
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(hadController && !reloaded){ reloaded=true; location.reload(); } });
+  navigator.serviceWorker.register('./sw.js').then(reg=>{ swstate.textContent='Offline copy installed on this device.'+stamp; reg.update().catch(()=>{}); }).catch(()=>{ swstate.textContent='Offline install unavailable in this browser.'+stamp; });
+} else { swstate.textContent='Offline install unavailable in this browser.'+stamp; }
 </script>
 
 </body>
