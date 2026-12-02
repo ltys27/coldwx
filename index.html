@@ -77,6 +77,7 @@ h2{font-size:1.05rem;margin:0}
 .tree details>summary::before{content:"+";display:inline-block;width:1.1em;color:var(--accent);font-family:var(--mono)}
 .tree details[open]>summary::before{content:"–"}
 .tree .leaf{display:block}
+.ref b{color:var(--fg);font-weight:700}
 .tree .ref{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:2px}
 .num{font-family:var(--mono);background:var(--num-bg);color:var(--num);padding:0 4px;border-radius:4px;font-size:.92em;font-variant-numeric:tabular-nums}
 .tag{font-family:var(--mono);font-size:.68rem;padding:1px 6px;border-radius:4px;vertical-align:middle;margin-left:4px;white-space:nowrap}
@@ -232,6 +233,19 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
 // CW.fleet = [{g:'A320ceo (9V-TRx)', regs:['TRO',...]}]
 const J = (id, label) => `<a class="jump" href="#${id}">${label}</a>`;
 const B = CW.B, T = CW.T;
+// Reference lines: supplementary procedures (FCOM PRO-NOR-SUP, FCOM1A Chapter 3, FCTM PR-NP-SP) are set in bold
+const escH = t => t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function refHtml(r){
+  return String(r||'').split(';').map(seg=>{
+    const e=escH(seg);
+    if(/PRO-NOR-SUP|PR-NP-SP-/.test(seg)) return e.replace(/^(\s*)([\s\S]*)$/, '$1<b>$2</b>');
+    if(/^\s*FCOM1A\b/.test(seg) && /(Ch 3\b|\b3\.\d)/.test(seg)){
+      if(/\b[12]\.\d/.test(seg)) return e.replace(/\b3\.\d+(?:\.\d+)*[^,]*/g, m=>'<b>'+m+'</b>');
+      return e.replace(/^(\s*)([\s\S]*)$/, '$1<b>$2</b>');
+    }
+    return e;
+  }).join(';');
+}
 const LVOTAG = '<span class="tag lvo">LVO</span>';
 const pre = x => (x.lvo?LVOTAG:'') + (x.ac?'<span class="tag ac">'+(x.acl||x.ac.join(' '))+'</span>':'');
 const mark = (el,x) => { if(x.lvo) el.dataset.lvo='1'; if(x.ac) el.dataset.ac=x.ac.join(' '); };
@@ -251,7 +265,7 @@ T.forEach((x,i)=>{
   else{
     mark(li,x);
     const s=document.createElement('span');s.className='step';s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):'');li.appendChild(s);
-    const r=document.createElement('span');r.className='ref';r.textContent=x.r;li.appendChild(r);
+    const r=document.createElement('span');r.className='ref';r.innerHTML=refHtml(x.r);li.appendChild(r);
   }
   tlist.appendChild(li);
 });
@@ -271,13 +285,13 @@ function render(nodes){
       const d = document.createElement('details');
       const s = document.createElement('summary'); s.innerHTML = head;
       d.appendChild(s);
-      if(n.r){const r=document.createElement('span');r.className='ref';r.textContent=n.r;d.appendChild(r);}
+      if(n.r){const r=document.createElement('span');r.className='ref';r.innerHTML=refHtml(n.r);d.appendChild(r);}
       d.appendChild(render(n.c));
       li.appendChild(d);
     } else {
       const sp = document.createElement('span'); sp.className='leaf'; sp.innerHTML = head;
       li.appendChild(sp);
-      if(n.r){const r=document.createElement('span');r.className='ref';r.textContent=n.r;li.appendChild(r);}
+      if(n.r){const r=document.createElement('span');r.className='ref';r.innerHTML=refHtml(n.r);li.appendChild(r);}
     }
     ul.appendChild(li);
   });
@@ -407,7 +421,7 @@ function renderCk(){
     inp.addEventListener('change',()=>{ if(inp.checked) ck[id]=1; else delete ck[id]; ckSave(); renderCk(); });
     const box=document.createElement('span');
     const s=document.createElement('span'); s.className='step'; s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):''); box.appendChild(s);
-    const r=document.createElement('span'); r.className='ref'; r.textContent=x.r; box.appendChild(r);
+    const r=document.createElement('span'); r.className='ref'; r.innerHTML=refHtml(x.r); box.appendChild(r);
     lab.appendChild(inp); lab.appendChild(box); cklist.appendChild(lab);
   });
   flushCnt();
