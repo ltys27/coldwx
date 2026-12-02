@@ -1,0 +1,112 @@
+[
+ {
+  "phase": "policy",
+  "topic": "Approach Category: A320 is CAT C",
+  "lvo": false,
+  "text": "The designated Approach Category for an aircraft type is defined by the landing reference speed (VREF) at the maximum certified landing weight under both USA TERPS and ICAO PANS OPS. Approach Category of Company aircraft: A320 - C; B787 - D; E190 - C. (Aeroplane Design Code, ICAO / FAA: A320 - C / III; B787 - E / V; E190 - C / III.)",
+  "ref": "OM-A 12.1.1 General (Operational Policy), para 16, p.12-3, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8747,
+  "note": "Decides the China departure minima (12.20.2.1): as CAT C the A320 uses the lower RVR of each pair and needs TDZ and Mid-point RVR reports."
+ },
+ {
+  "phase": "training",
+  "topic": "SO/JFO as PF in IOE 1: weather limits",
+  "lvo": false,
+  "text": "The following limits (for takeoffs and landings) are applicable for SO/JFOs in IOE 1: i. Visibility is 5 km or better; ii. Cloud ceiling is 1000ft or higher; iii. Crosswind component of 10kts or less with no gust factor; iv. No tailwind conditions.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 7.b, p.12-135, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14922,
+  "note": "These are in addition to the conditions the Instructor should consider under 12.24.2 para 6 (para 7.a). After IOE 1 the para 6 limits apply (para 7.c)."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL OpsProc 30-42-01A / 30-42-03A: landing capability with windshield heat inoperative",
+  "lvo": true,
+  "text": "OpsProc 30-42-01A Window Heat Computer and OpsProc 30-42-03A Windshield Heating (FLIGHT PREPARATION/LIMITATIONS): When the PF side is inoperative: Maximum landing capability is CAT 1. When the PM side is inoperative: Maximum landing capability is CAT 3 DUAL.",
+  "ref": "Scoot A320/A321 MEL, MEL Operational Procedures 30-42-01A (Ident MO-30-42-00009056.0001001 / 20 JUL 15) and 30-42-03A (Ident MO-30-42-00009057.0001001 / 20 JUL 15), MO-30-42 P 1/2, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 53183,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL OpsProc 30-45-01B / 30-45-01C: landing capability with PF-side wiper inoperative",
+  "lvo": true,
+  "text": "OpsProc 30-45-01B Windshield Wiper (FLIGHT PREPARATION/LIMITATIONS): When the wiper and the rain repellent are inoperative or deactivated on the PF side: Maximum landing capability is CAT 1. OpsProc 30-45-01C Windshield Wiper continuously running: If the windshield wiper on the CAPT side is continuously running: ANTI ICE/WIPER/CAPT (122VU X12) C/B ... PULL; if on the F/O side: ANTI ICE/F/O/WIPER (122VU W12) C/B ... PULL (pull the C/B when the wiper is in a position that maintains the flight crew's visibility). On the PF side, when the wiper is deactivated and the rain repellent is inoperative or not installed: Maximum landing capability is CAT 1.",
+  "ref": "Scoot A320/A321 MEL, MEL Operational Procedures 30-45-01B (Ident MO-30-45-00009059.0001001 / 28 JUN 11) and 30-45-01C (Ident MO-30-45-00018697.0001001 / 18 FEB 16), MO-30-45 P 1/2, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 53232,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL OpsProc 30-31-01B F/O PHC inoperative (also F/O pitot heater / F/O static ports heater)",
+  "lvo": false,
+  "text": "OpsProc 30-31-01B PHC (F/O PHC inoperative). DURING COCKPIT PREPARATION: AIR DATA selector ... F/O 3. IN FLIGHT: If icing conditions are encountered: ADR 2 pb-sw ... OFF. CAUTION: When ADR 2 is set to OFF, takeoff in CONF 1+F is not permitted, and maximum landing capability is CAT 3 SINGLE. The ADR 2 pb-sw must remain set to OFF for the remainder of the flight. In the case of failure of the CAPT alpha probe heater: Apply ANTI ICE CAPT+F/O AOA ECAM procedure. In the case of failure of the STBY alpha probe heater: Apply ANTI ICE F/O+STBY AOA ECAM procedure. OpsProc 30-31-02A Pitot Heater and OpsProc 30-31-03C F/O Static Ports Heater both read: Refer to OpsProc 30-31-01B PHC (F/O PHC inoperative).",
+  "ref": "Scoot A320/A321 MEL, MEL Operational Procedures 30-31-01B, Ident MO-30-31-00009050.0003001 / 05 APR 18, MO-30-31 P 1/6, 19 AUG 26; 30-31-02A (Ident MO-30-31-00009052.0001001 / 11 MAR 10) and 30-31-03C (Ident MO-30-31-00009053.0001001 / 13 MAY 14), MO-30-31 P 3/6, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 52942,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. 9V-TNA has its own version (Ident MO-30-31-00009050.0002001 / 03 MAY 17): same cockpit preparation, icing action and CAUTION, but the last two lines are replaced by 'In the case of double failure of the alpha probe heaters, Refer to QRH/DOUBLE AOA HEAT FAILURE.' OpsProcs 30-31-02A and 30-31-03C are Applicable to: ALL."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL OpsProc 30-31-04A / 30-31-04B: AOA probe heating inoperative - landing capability in icing",
+  "lvo": false,
+  "text": "OpsProc 30-31-04A AOA Probes Heating (F/O inoperative). FLIGHT PREPARATION/LIMITATIONS: If icing conditions are encountered during the flight: Maximum landing capability may be downgraded to CAT 3 SINGLE. DURING COCKPIT PREPARATION: AIR DATA selector ... F/O 3. IN FLIGHT: In the case of failure of the CAPT alpha probe heater: Apply ANTI ICE CAPT+F/O AOA ECAM procedure; in the case of failure of the STBY alpha probe heater: Apply ANTI ICE F/O+STBY AOA ECAM procedure. OpsProc 30-31-04B (STBY inoperative). FLIGHT PREPARATION/LIMITATIONS: If icing conditions are encountered during the flight: Maximum landing capability may be downgraded to CAT 3 SINGLE. IN FLIGHT: In the case of failure of the CAPT alpha probe heater: Apply ANTI ICE CAPT+STBY AOA ECAM procedure; in the case of failure of the F/O alpha probe heater: Apply ANTI ICE F/O+STBY AOA ECAM procedure.",
+  "ref": "Scoot A320/A321 MEL, MEL Operational Procedures 30-31-04A (Ident MO-30-31-00009054.0003001 / 05 APR 18, MO-30-31 P 3/6, 19 AUG 26) and 30-31-04B (Ident MO-30-31-00009198.0002001 / 05 APR 18, MO-30-31 P 4/6, 19 AUG 26)",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 53049,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. 9V-TNA versions (Idents MO-30-31-00009054.0002001 and MO-30-31-00009198.0001001 / 03 MAY 17) keep the CAT 3 SINGLE line (and AIR DATA selector F/O 3 for 04A) but replace the IN FLIGHT lines with 'In the case of double failure of the alpha probe heaters, Refer to QRH/DOUBLE AOA HEAT FAILURE.'"
+ },
+ {
+  "phase": "failures",
+  "topic": "[MEM] LOSS OF BRAKING - consequences, reverse thrust, A/SKID & N/W STRG OFF sequence, parking brake",
+  "lvo": false,
+  "text": "The procedure associated with the [MEM] LOSS OF BRAKING memory item results in: - The loss of the nosewheel steering: Aircraft directional control can only be ensured by means of the rudder at high speed (since rudder efficiency decreases with the aircraft speed) and differential braking (if recovered) - The loss of the antiskid function. USE OF REVERSE THRUST: If needed, full reverse thrust may be used until coming to a complete stop. Below 70 kt, when the flight crew considers that the aircraft can stop on the runway, the flight crew should set idle reverse thrust. Unless required due to an emergency, it is recommended to avoid the use of high level of reverse thrust at low speed in order to avoid engine stall and excessive EGT. A/SKID & N/W STRG OFF: In order to successfully revert to alternate braking, it is important to sequence the actions in three steps. The PF should: 1. Release the brake pedals 2. Request the PM to set the A/SKID & N/W STRG sw to OFF 3. Press the brake pedals, only after the PM has set the A/SKID & N/W STRG sw to OFF. The ABCU automatically limits the brake pressure to 1 000 PSI. Monitor the brake pressure on the BRAKES PRESS indicator. PARKING BRAKE: - If still no braking, use short successive parking brake applications to stop the aircraft - Brake onset asymmetry may be felt at each parking brake application - If possible, delay the use of parking brake until low speed, to reduce the risk of tire burst and lateral control difficulties.",
+  "ref": "FCTM PR-AEP-BRK Loss of Braking - GENERAL / PROCEDURE (Ident PR-AEP-BRK-00019299.0002001 / 03 MAY 23, Applicable to ALL). pdf-p.401-402, P 1/2-2/2, 16 MAY 23",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 87,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "failures",
+  "topic": "Rejected takeoff - decision making: ECAM inhibition 80 kt to 1 500 ft; Captain's decision and callouts",
+  "lvo": false,
+  "text": "DECISION MAKING: A rejected takeoff is a potentially hazardous manoeuvre and the time for decision making is limited. In order to help the Captain to make a decision, the ECAM inhibits the alerts that are not essential from 80 kt to 1 500 ft (or 2 min after lift-off, whichever occurs first). Therefore, any alert received during this period must be considered as significant. DECISION CALLOUTS: The decision to reject the takeoff and the stop action is the responsibility of the Captain and must be made prior to V1 speed. It is therefore recommended that the Captain keeps the hand on the thrust levers until the aircraft reaches V1, whether the Captain is Pilot Flying (PF) or Pilot Monitoring (PM). - If a malfunction occurs before V1, for which the Captain does not intend to reject the takeoff, the Captain will announce the intention by calling \"GO\". - If a decision is made to reject the takeoff, the Captain calls \"STOP\". This call both confirms the decision to reject the takeoff and also states that the Captain now has control. It is the only time that hand-over of control is not accompanied by the phrase \"I have control\".",
+  "ref": "FCTM PR-AEP-MISC Rejected Takeoff - DECISION MAKING / DECISION CALLOUTS (Ident PR-AEP-MISC-C-00016358.0001001 / 12 MAY 26, Applicable to ALL). pdf-p.470-471, P 18/32-19/32, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2072,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "Table 2 - Type I fluid holdover times (aluminium surfaces, A320/A321)",
+  "lvo": false,
+  "text": "TABLE 2: Holdover Times for SAE Type I Fluid on Critical Aircraft Surfaces Composed Predominantly of Aluminum (hh:mm; WARNING: APPLICABLE FOR A320 ONLY). Columns: Freezing Fog, Freezing Mist or Ice Crystals | Snow mixed with Freezing Fog | Very Light Snow, Snow Grains or Snow Pellets | Light Snow, Snow Grains or Snow Pellets | Moderate Snow, Snow Grains or Snow Pellets | Freezing Drizzle | Very light or light snow mixed with light rain or drizzle | Moderate Snow mixed with Rain | Rain on Cold-Soaked Wing. -3°C and above (27°F and above): 0:11-0:17 | 0:06-0:11 | 0:18-0:22 | 0:11-0:18 | 0:06-0:11 | 0:09-0:13 | 0:02-0:05 | 0:02-0:02 | 0:02-0:05. Below -3 to -6°C (below 27 to 21°F): 0:08-0:13 | 0:05-0:08 | 0:14-0:17 | 0:08-0:14 | 0:05-0:08 | 0:05-0:09 | 0:02-0:05 | CAUTION: No holdover time guidelines exist. Below -6 to -10°C (below 21 to 14°F): 0:06-0:10 | 0:04-0:06 | 0:11-0:13 | 0:06-0:11 | 0:04-0:06 | 0:04-0:07 | 0:02-0:05 | no holdover time guidelines exist. Below -10°C (below 14°F): 0:05-0:09 | 0:02-0:04 | 0:07-0:08 | 0:04-0:07 | 0:02-0:04 | no holdover time guidelines exist for the remaining columns. NOTES: 1. Type I fluid / water mixture must be selected so that the freezing point of the mixture is at least 10°C (18°F) below outside air temperature. 2. Ensure that the LOUT is respected. 3. Freezing mist is best confirmed by observation; it is never reported by METAR, however it can occur when mist is present at 0°C (32°F) and below. 4. Use freezing fog holdover times in conditions of ice crystals mixed with freezing fog or freezing mist. 5. (Snow mixed with freezing fog) Table 57 is required to confirm the precipitation intensity is no greater than 'moderate'; no holdover times exist if the reported visibility correlates to a 'heavy' precipitation intensity. 6. To determine snowfall intensity, Table 57 is required. 7. Use snow holdover times in conditions of very light, light, or moderate snow mixed with ice crystals. 8. Freezing drizzle includes light, moderate and heavy freezing drizzle; use very light or light snow mixed with light rain or drizzle holdover times if positive identification of freezing drizzle is not possible. 9. (Moderate snow mixed with rain) these holdover times apply to 'moderate' precipitation intensity; Table 57 is required to confirm the intensity; no holdover times exist if the reported visibility correlates to 'heavy'. 10. (Moderate snow mixed with rain, rain on cold-soaked wing) no holdover time guidelines exist for this condition for 0°C (32°F) and below.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, HOT Guidelines for SAE Type I Fluids Winter 2026-2027, Table 2 and notes, section Pages -2 / -3 (Issue 2, Revision 00, 20 NOV 2026)",
+  "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
+  "line": 653,
+  "note": "Applicable to: A320 ONLY (as overprinted on the table; FSI para 2.2.1 (5): applicable to all Scoot A320 and A321 aircraft types). Table garbled, verify against PDF: the two right-hand columns (moderate snow mixed with rain, rain on cold-soaked wing) and the extent of the 'No holdover time guidelines exist' caution cell are reconstructed from the extract, and the '0:02-0:02' cell is as extracted. FSI 2.4.7: use the lowest HOT value in the cell."
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT tables - general cautions",
+  "lvo": false,
+  "text": "HOT GUIDELINES FOR SAE TYPE I FLUIDS, WINTER 2026-2027 - CAUTION: The responsibility for the application of these data remains with the user. The time of protection will be shortened in heavy weather conditions: heavy precipitation rates or high moisture content. High wind velocity, jet blast, or blowing snow may reduce holdover time below the lowest time stated in the range. The holdover time may be reduced when aircraft skin temperature is lower than outside air temperature. Fluids used during ground de/anti-icing do not provide in-flight icing protection. This table is for departure planning only and should be used in conjunction with pre-takeoff check procedures.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, HOT Guidelines for SAE Type I Fluids Winter 2026-2027, cautions page, section Page -1 (Issue 2, Revision 00, 20 NOV 2026)",
+  "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
+  "line": 632,
+  "note": "Each HOT table refers back to its section cautions ('The cautions that apply to the holdover times in the table above can be found here')."
+ },
+ {
+  "phase": "deice",
+  "topic": "Table 1 - Active Frost holdover times",
+  "lvo": false,
+  "text": "TABLE 1: Active Frost Holdover Times for SAE Type I, Type II, Type III and Type IV Fluids (hh:mm). Type I: aluminium surfaces 0:45; composite surfaces 0:35. Type II / Type III / Type IV by OAT and concentration (fluid/water % volume): -1°C and above (30°F and above): 100/0 - 8:00 / 2:00 / 12:00; 75/25 - 5:00 / 1:00 / 5:00; 50/50 - 2:00 / 0:30 / 3:00. Below -1 to -3°C (below 30 to 27°F): 100/0 - 8:00 / 2:00 / 12:00; 75/25 - 5:00 / 1:00 / 5:00; 50/50 - 1:30 / 0:30 / 3:00. Below -3 to -10°C (below 27 to 14°F): 100/0 - 8:00 / 2:00 / 10:00; 75/25 - 4:00 / 1:00 / 5:00. Below -10 to -14°C (below 14 to 7°F): 100/0 - 6:00 / 2:00 / 6:00; 75/25 - 1:00 / 1:00 / 1:00. Below -14 to -21°C (below 7 to -6°F): 100/0 - 3:00 / 2:00 / 6:00. Below -21 to -25°C (below -6 to -13°F): 100/0 - 2:00 / 2:00 / 4:00. Below -25°C (below -13°F): No Holdover Time Guidelines Exist. NOTES: 1. To use the HOTs in this table, ensure that the fluid and dilution being used is listed in the List of Qualified Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance (Table 58 - Table 61); any restrictions on the use of the fluid have to be identified and applied. 2. Type I fluid / water mixture must be selected so that the freezing point of the mixture is at least 10°C (18°F) below outside air temperature. 3. Ensure that the LOUT is respected. 4. Changes in OAT over the course of longer frost events can be significant; the appropriate holdover time to use is the one provided for the coldest OAT that has occurred in the time between the de/anti-icing fluid application and takeoff. 5. To use the Type III fluid frost holdover times, the fluid brand being used must be known; AllClear AeroClear MAX must be applied unheated.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Active Frost Holdover Time (HOT) Guidelines Winter 2026-2027, Table 1 and notes, section Pages -2 / -3 (Issue 2, Revision 00, 20 NOV 2026)",
+  "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
+  "line": 545,
+  "note": "Table garbled, verify against PDF: the Type I header is scrambled in the extract (printed as 'Type I Aluminum / Type II Composite') and the Type I values 0:45 / 0:35 appear once in a merged cell, so the OAT range they cover cannot be read from the extract. For the A320 use the aluminium value (FSI para 2.2.1 (5))."
+ }
+]

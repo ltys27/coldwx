@@ -141,7 +141,7 @@
   ]
  },
  {
-  "t": "Takeoff thrust. FCOM1A: TOGA shall be used when the runway is contaminated and when there is anti-icing fluid on the wings; FLEX is not permitted on a contaminated runway or after de-icing/anti-icing. FCOM LIM and FCTM: FLEX prohibited on contaminated runways, but derated takeoff (where installed) is permitted regardless of runway condition, and TOGA must not be selected during a derated takeoff except for abnormal or emergency procedures.",
+  "t": "Takeoff thrust. FCOM1A: TOGA shall be used when the runway is contaminated and when there is anti-icing fluid on the wings; FLEX is not permitted on a contaminated runway or with anti-icing fluid on the wings (1.23.4), and 3.3.3 a says do not use FLEX for takeoff. FCOM LIM and FCTM: FLEX prohibited on contaminated runways, but derated takeoff (where installed) is permitted regardless of runway condition, and TOGA must not be selected during a derated takeoff except for abnormal or emergency procedures.",
   "r": "FCOM1A 1.23.4 b–c, 1.23.8, 3.3.3 a; FCOM LIM-ENG FLEX / Derated Takeoff; FCTM PR-NP-SP-10-10-1 Takeoff",
   "id": "C4",
   "lvo": false
@@ -845,7 +845,7 @@
   "lvo": false
  },
  {
-  "t": "Last look at the runway report against the contaminated-runway gates: depth 13 mm or less, no tailwind, crosswind 15 kt or less, braking action not reported poor. After de-icing/anti-icing: no FLEX, normal rotation rate, longest suitable runway taking reported braking action into account (residual fluid gives a temporary lift loss and drag rise at rotation and initial climb).",
+  "t": "Last look at the runway report against the contaminated-runway gates: depth 13 mm or less, no tailwind, crosswind 15 kt or less, braking action not reported poor. FCOM1A 3.3.3 (cold weather takeoff; the paragraph opens with the residual-fluid effect and states no other condition): no FLEX, normal rotation rate, longest suitable runway taking reported braking action into account (residual fluid gives a temporary lift loss and drag rise at rotation and initial climb).",
   "r": "FCOM1A 1.23.8, 3.3.3 a–c",
   "id": "C120",
   "lvo": false

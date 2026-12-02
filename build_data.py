@@ -117,15 +117,21 @@ def expand_regs(seg):
 
 
 def parse_ac(note):
-    """-> (ac list or None, note without the applicability sentence)"""
+    """-> (ac list or None, note without the applicability sentence).
+    The applicability statement is the first sentence of the note. It may give several registration lists, one per
+    variant ("... (Ident. .0001001); 9V-TNA (Ident. .0003001)"): the item then applies to the union of them."""
     if not note:
         return None, ""
     n = note.strip()
-    m = re.match(r"(?:FLS section )?[Aa]pplicab(?:le|ility)(?: to)?:?\s*(.*?)(?:\.\s+|\.$|$)", n, re.S)
+    m = re.match(r"(?:FLS section )?[Aa]pplicab(?:le|ility)(?: to)?:?\s*", n)
     if not m:
         return None, n
-    seg, rest = m.group(1), n[m.end():].strip()
-    core = re.split(r"\(", seg)[0]
+    body = n[m.end():]
+    # end of the first sentence: a full stop followed by a new sentence, but not the stop inside "Ident."
+    e = re.search(r"(?<!Ident)\.\s+(?=[A-Z(\[])|\.$", body)
+    seg, rest = (body[:e.start()], body[e.end():].strip()) if e else (body, "")
+    parens = re.findall(r"\(([^)]*)\)", seg)
+    core = re.sub(r"\([^)]*\)", " ", seg)
     if re.match(r"\s*ALL\b", core):
         return None, rest
     if "except" in core:
@@ -144,12 +150,11 @@ def parse_ac(note):
                 ac = NC + TN
             else:
                 return None, n
+    extra = "; ".join(x.strip() for x in parens if x.strip() and not re.fullmatch(r"A320/A321", x.strip()))
     if set(FLEET) <= set(ac):
-        return None, rest
-    # keep bracketed detail of the applicability phrase (e.g. variant description)
-    extra = seg[len(core):].strip()
+        return None, ((seg.strip() + ". ") if len(parens) > 1 else "") + rest
     if extra:
-        rest = (extra.strip("() ") + ". " + rest).strip()
+        rest = (extra + ". " + rest).strip()
     return ac, rest
 
 
@@ -231,6 +236,8 @@ def leaf(x):
     if ac and x["ref"].startswith(("FCTM", "QRH", "Referenced from FCTM")) and not {"TNN", "TNO"} & set(ac):
         ac = [r for r in FLEET if r in set(ac) | {"TNN", "TNO"}] + [r for r in ac if r not in FLEET_SET]
         note = (note + " " if note else "") + "9V-TNN and 9V-TNO are not listed anywhere in this manual revision, so this item is shown for them unfiltered."
+    if ac and set(FLEET) <= set(ac):
+        ac = None
     t = "<b>" + esc(x["topic"].strip().rstrip(".")) + ".</b> " + hl(x["text"])
     flag = bool(VERIFY_RE.search(note))
     if flag:

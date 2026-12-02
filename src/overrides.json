@@ -1,23 +1,1082 @@
 {
-  "_about": "Corrections applied on top of the extraction files by build_data.py. Item id = file letter + zero-based index.",
-  "lvo_false": {
-    "_why": "General all-weather rules that a crew needs on any cold weather day, not only when LVP is in force",
-    "ids": ["C92", "C1", "A128", "A114", "A119", "A123", "A126", "A131", "A132", "A133", "A134", "A141", "C21", "C22", "C23", "C24", "C25", "C26", "C30", "E180"]
+ "_about": "Corrections applied on top of the extraction files by build_data.py. Item id = file letter + zero-based index.",
+ "lvo_false": {
+  "_why": "General all-weather rules that a crew needs on any cold weather day, not only when LVP is in force",
+  "ids": [
+   "C92",
+   "C1",
+   "A128",
+   "A114",
+   "A119",
+   "A123",
+   "A126",
+   "A131",
+   "A132",
+   "A133",
+   "A134",
+   "A141",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C30",
+   "E180"
+  ]
+ },
+ "drop": {
+  "_why": "Duplicates of another item, or extraction housekeeping notes with no manual content",
+  "ids": [
+   "B66",
+   "B74",
+   "B75",
+   "B140",
+   "B53",
+   "D113",
+   "D120",
+   "E69",
+   "E139",
+   "E158",
+   "F35",
+   "F115",
+   "F146",
+   "F164",
+   "G239",
+   "G253"
+  ]
+ },
+ "gap": {
+  "_why": "Negative findings and index notes: shown in the cross-references / gaps branch instead of a flight phase",
+  "ids": [
+   "E69",
+   "E139",
+   "E158",
+   "G239"
+  ]
+ },
+ "ac": {
+  "_why": "Applicability stated in the source but not in the form the parser reads",
+  "C70": [
+   "TRO",
+   "TRP",
+   "TRS",
+   "TRT",
+   "TRU",
+   "TRV"
+  ],
+  "F113": [
+   "NCK",
+   "NCL",
+   "NCM",
+   "NCN",
+   "NCO",
+   "TNG",
+   "TNH",
+   "TNI",
+   "TNJ",
+   "TNK",
+   "TNL",
+   "TNM"
+  ]
+ },
+ "text": {
+  "_why": "Wording corrections after auditing against the manuals: id -> {field: new value}",
+  "A18": {
+   "note": "Table garbled in extract, verify against PDF. Figures match the raw text; which cells are merged across CAT IIIB / IIIA / II is inferred from text position only. In particular the Runway Edge Lights restriction ('Day only: Night not allowed') is assumed to apply to all three categories."
   },
-  "drop": {
-    "_why": "Duplicates of another item, or extraction housekeeping notes with no manual content",
-    "ids": ["B66", "B74", "B75", "B140"]
+  "A107": {
+   "lvo": false
   },
-  "gap": {
-    "_why": "Negative findings and index notes: shown in the cross-references / gaps branch instead of a flight phase",
-    "ids": ["E69", "E139", "E158", "G239"]
+  "A108": {
+   "lvo": false
   },
-  "ac": {
-    "_why": "Applicability stated in the source but not in the form the parser reads",
-    "C70": ["TRO", "TRP", "TRS", "TRT", "TRU", "TRV"],
-    "F113": ["NCK", "NCL", "NCM", "NCN", "NCO", "TNG", "TNH", "TNI", "TNJ", "TNK", "TNL", "TNM"]
+  "A110": {
+   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3), so the first (lower) figure of each pair applies to the A320: 200 m (RENL & CLL) and 150 m (RENL & CLL & multiple RVR reporting points). The second figure (250 m / 200 m) is for CAT D aircraft only (NOTE 3; B787 is CAT D). Source does not define 'Centre Line (CL)' as distinct from 'Centre Line Lights (CLL)', and labels RENL as 'Runway End Lights'."
   },
-  "text": {
-    "_why": "Wording corrections after auditing against the manuals: id -> {field: new value}"
+  "A111": {
+   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3): NOTE 3 higher value does not apply to it, and under NOTE 4 it requires TDZ and Mid-point RVR reports. B787 is CAT D."
+  },
+  "A114": {
+   "lvo": false
+  },
+  "A119": {
+   "lvo": false
+  },
+  "A120": {
+   "lvo": false
+  },
+  "A121": {
+   "lvo": false
+  },
+  "A122": {
+   "lvo": false
+  },
+  "A123": {
+   "lvo": false
+  },
+  "A126": {
+   "lvo": false,
+   "topic": "Alternate planning minima table (when not on the chart)"
+  },
+  "A128": {
+   "lvo": false,
+   "topic": "Captain as PF: situations where the Captain shall be PF"
+  },
+  "A131": {
+   "lvo": false
+  },
+  "A132": {
+   "lvo": false
+  },
+  "A133": {
+   "lvo": false
+  },
+  "A134": {
+   "lvo": false
+  },
+  "A141": {
+   "lvo": false,
+   "topic": "Runway excursion: management and prevention measures"
+  },
+  "A158": {
+   "text": "'Operational Limitations and the Operational Policy': maximum wind components for take-off and landing that remain applicable in reduced visibility or with degraded stopping capability (OM-A 12.1.1 para 9). OM-A does not give a section number in that paragraph."
+  },
+  "A159": {
+   "text": "OM-A Para 1.9.8 First Officer Route Flying (cited by 12.24.2 para 6.a.vii as a factor when permitting a First Officer to be PF)."
+  },
+  "A161": {
+   "text": "Low Visibility Training program / LIP training program (OM-A 12.19.4 para 1): OM-A names the programs but does not give the syllabus or say where it is published."
+  },
+  "B0": {
+   "topic": "FTL: latest Chocks-Off = OFP flight time + 18 min (12 min out / 6 min in)"
+  },
+  "B3": {
+   "phase": "taxi"
+  },
+  "B31": {
+   "text": "The OM-A RCAM is printed as a figure on Pages 12-51 and 12-52 (see the PDF). A text RCAM is in the A320 Operational References Ch 9, SNOWTAM Decoding Item D.",
+   "note": "Figure only; values cannot be checked from the text extract. 12.18.4 para 4 refers to a 'horizontal version of the RCAM'."
+  },
+  "B56": {
+   "note": "A320 Operational References Ch 8 Weather Limits: no WINDSHEAR reported; braking action not reported as POOR or LESS THAN POOR."
+  },
+  "B57": {
+   "note": "The A320 wind-limit table is in A320 Operational References Ch 8 Weather Limits (Page 8-2)."
+  },
+  "B58": {
+   "ref": "OM-A 12.19.7 Automatic Systems Usage, para 3 Autobrakes (Page 12-66, Issue 3 Rev 07, 01 JUN 2026)",
+   "note": "Consistent with A320 Operational References Ch 8: 'Autobrake recommended (Mandatory for CAT IIIB)'."
+  },
+  "B59": {
+   "note": ""
+  },
+  "B60": {
+   "note": ""
+  },
+  "B76": {
+   "note": "The source page prints no legend for the star ratings (* / ** / ***)."
+  },
+  "B77": {
+   "note": "With the Environment group (separate leaf) this is the complete checklist as printed on Page 7-1. The source prints no legend for the star ratings."
+  },
+  "B78": {
+   "phase": "preflight"
+  },
+  "B81": {
+   "lvo": false,
+   "note": "Printed in the LVTO departure-preparation table, but footnote 3 is the general take-off alternate rule."
+  },
+  "B87": {
+   "note": "Applicable to: A320 CEO, A320 NEO, A320 NEO OEI and A321 NEO, each as listed (source prints types, not registrations). Units are not printed in the table (column header is 'HEADWND'); presumably knots - verify. No separate A320 CEO OEI or A321 NEO OEI row is given."
+  },
+  "B92": {
+   "note": "Applicable to: A320 CEO, A320 NEO and A321 NEO, each as listed (source prints types, not registrations)."
+  },
+  "B93": {
+   "note": "Applicable to: A321 NEO."
+  },
+  "B94": {
+   "note": "Applicable to: A320 CEO (one engine inoperative autoland)."
+  },
+  "B95": {
+   "note": "Applicable to: A321 NEO."
+  },
+  "B107": {
+   "text": "The SNOWTAM format is printed as figures on Pages 9-1 and 9-2 (see the PDF); the item-by-item decode follows from Page 9-3.",
+   "note": "Figures only; cannot be checked from the text extract."
+  },
+  "B155": {
+   "text": "OM-A 12.19 All Weather Operations / Low Visibility Operations (whole section: definitions, operating limitations, crew certification, aircraft status, operational procedures, go-around criteria, call-outs, ATC requirements, approved CAT II/III airports).",
+   "ref": "OM-A 12.19.1 to 12.19.13"
+  },
+  "C3": {
+   "lvo": false
+  },
+  "C16": {
+   "lvo": false
+  },
+  "C21": {
+   "lvo": false
+  },
+  "C22": {
+   "lvo": false
+  },
+  "C23": {
+   "lvo": false
+  },
+  "C24": {
+   "lvo": false
+  },
+  "C25": {
+   "lvo": false
+  },
+  "C26": {
+   "lvo": false
+  },
+  "C28": {
+   "lvo": false
+  },
+  "C29": {
+   "lvo": false
+  },
+  "C30": {
+   "lvo": false
+  },
+  "C45": {
+   "lvo": false
+  },
+  "C90": {
+   "lvo": false
+  },
+  "C91": {
+   "lvo": false
+  },
+  "C92": {
+   "lvo": false
+  },
+  "C127": {
+   "lvo": false
+  },
+  "C128": {
+   "lvo": false
+  },
+  "C35": {
+   "note": "Verify vs PDF: in the text extract '30kts' sits between the Dry and Wet rows and the RCAM reference begins between the Wet and Contaminated rows. Dry is 30 kts and Contaminated is per the RCAM; whether Wet is 30 kts (the reading given here) or per the RCAM cannot be settled from the extract."
+  },
+  "C66": {
+   "topic": "Exterior walkaround (NEO, ENG 1 RH side) - nacelle anti-ice valve access ports",
+   "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.3 Exterior Walkaround - ENG 1 RH Side (NEO Aircraft Only); Page 2-20; Issue 4, Revision 00, 01 MAY 2024",
+   "note": "Applicability: NEO (A320/A321). Phase: Exterior Walkaround. Printed only under 'ENG 1 RH Side (NEO Aircraft Only)'. No frost/ice/snow inspection items appear in the 2.3 walkaround text of this document."
+  },
+  "C80": {
+   "text": "NOTE: If the weather conditions are expected to change at the landing airport, or in the event of significant precipitation, the Flight Crew should consider a second calculation of the in-flight landing distance with the worst possible runway condition. The selection of REV MAX is the standard practice for landing. However, on DRY runways the flight crew may select REV IDLE. On WET runways (runway surface condition GOOD), the flight crew may select REV IDLE, if all the following conditions are satisfied:\n- A landing distance assessment has been made with the following parameters: MEDIUM TO POOR landing performance level for the in-flight landing distance computation\n- No reverser credit\nThe result of this landing distance assessment is within the LDA.",
+   "note": "Phase: Descent Preparation. The last line ('The result of this landing distance assessment is within the LDA') is printed as a separate line after the two dashed parameters."
+  },
+  "C81": {
+   "note": "Applicability: NEO (A320/A321) - affected aircraft only (as printed: 'Applicable to affected A320NEO and A321NEO aircraft only'). Phase: Descent Preparation. Selector offers only WET/DRY; no contaminated setting is described."
+  },
+  "C118": {
+   "topic": "Cold weather takeoff (3.3.3 a) - no FLEX",
+   "note": "3.3.3 prints this without a stated condition; it follows the paragraph on residual de-icing/anti-icing fluid. Compare 1.23.4 c (TOGA with anti-icing fluid on the wings) and 1.23.8 (no FLEX on a contaminated runway)."
+  },
+  "C119": {
+   "topic": "Cold weather takeoff (3.3.3 b) - normal rotation rate"
+  },
+  "C120": {
+   "topic": "Cold weather takeoff (3.3.3 c) - longest suitable runway"
+  },
+  "C121": {
+   "topic": "Cold weather takeoff (3.3.3 d) - flight controls re-check just before takeoff"
+  },
+  "D1": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D2": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D3": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D4": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D5": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D6": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D7": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D8": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D11": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D12": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D13": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D14": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D15": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001) and 9V-TNA (Ident. .0003001), i.e. every registration. This step is word-for-word identical in both BEFORE FLUID SPRAYING variants; the only difference between them is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+  },
+  "D45": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO. Label wording: 'PROBE/WINDOW HEAT' in .0005001 and .0001001; 'PROBE/WINDOW HEAT pb' in .0003001."
+  },
+  "D47": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D48": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D49": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D50": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D51": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D52": {
+   "note": "Applicable to: 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0005001); 9V-NCC, NCF, TNA (Ident. .0003001); 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001), i.e. every registration. This step is identical in all three AFTER START variants. Differences between the variants: .0003001 (9V-NCC, NCF, TNA) adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 (9V-TRO, TRP, TRS, TRT, TRU, TRV) adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D33": {
+   "note": "Applicable to: ALL. Follows the 'If the avionics bay is cold soaked: IRS .... INITIATE ALIGNMENT' step; the text extract does not show whether this step is inside that condition or unconditional. Verify layout against PDF (pdf-p.4768)."
+  },
+  "D34": {
+   "note": "Applicable to: ALL. Follows the 'If the avionics bay is cold soaked: IRS .... INITIATE ALIGNMENT' step; the text extract does not show whether this step is inside that condition or unconditional. Verify layout against PDF (pdf-p.4768)."
+  },
+  "D35": {
+   "note": "Applicable to: ALL. Follows the 'If the avionics bay is cold soaked: IRS .... INITIATE ALIGNMENT' step; the text extract does not show whether this step is inside that condition or unconditional. Verify layout against PDF (pdf-p.4768)."
+  },
+  "D53": {
+   "note": "Applicable to: 9V-NCC, NCF, TNA. Not present in the other two AFTER START variants. In the manual this block follows 'NORMAL PROCEDURE .... RESUME' of the deicing-bay branch. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+  },
+  "D100": {
+   "note": "Applicable to: ALL. Ground servicing steps; separate from [SUP] WATER SYSTEM DRAINING (the OAT / exposure-time table that the cold soak procedure refers to)."
+  },
+  "D105": {
+   "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0003001, line 2914) and 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0002001, line 2949), i.e. every registration. Belongs to [SUP] FLIGHT WITH GEAR DOWN (dispatch with L/G down). The icing line is identical in both variants; they differ elsewhere (the .0002001 variant adds 'GA THR : TOGA ONLY'), not in the icing limitation."
+  },
+  "D107": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (Ident. .0002001, line 3049) and 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident. .0001001, line 3067), i.e. every registration. Belongs to [SUP] FLIGHT WITH GEAR DOWN. The icing line is identical in both variants."
+  },
+  "D108": {
+   "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-LG-LG Operation with Nosewheel Steering Offset, Ident. PRO-NOR-SUP-LG-LG-A-00020946.0001001 / 17 MAR 17, P 1/2, pdf-p.4847 (page stamp 21 AUG 17)",
+   "text": "OPERATION WITH NOSEWHEEL STEERING OFFSET (when the NWS offset is within admissible limits). CAUTION: A rudder trim reset must be performed before takeoff. When the rudder trim adjustment is above the maintenance tolerance (±0.5° NWS offset corresponding to ±3° rudder trim necessary to taxi straight), the flight crew must systematically and accurately report the rudder trim value in the logbook. Row '0.5° < Offset <= 1.5° / 3° < Trim <= 8.8°': Taxi: RUDDER TRIM .... ADJUST (adjust trim until the aircraft taxies in a straight line; check input value). Before takeoff: RUDDER TRIM .... RESET. Landing: For autoland: MAX CROSSWIND .... 10 kt. MAINTENANCE ACTION .... REQUEST."
+  },
+  "D112": {
+   "text": "Two time statements sit under the same step (DITCHING pb-sw .... ON) of BEFORE FLUID SPRAYING: the DITCHING ON configuration has 'no time limit' (avionics ventilation, in view of the low OAT), while operating on ground with both PACKS OFF is 'not recommended ... for more than 20 min' (passenger comfort). They address different things and are not contradictory."
+  },
+  "D122": {
+   "text": "PRO-NOR-SUP-ADVWXR Water System Draining: OAT / exposure-time table for when the water system must be drained (referred to from Securing the Aircraft for Cold Soak)."
+  },
+  "E5": {
+   "ref": "FCOM LIM-AG-SPD Wipers Maximum Operating Speed, Ident LIM-AG-SPD-00001903.0001001 / 17 MAR 17, LIM-AG-SPD P 4/6 to 5/6, pdf-p.5058-5059, 26 AUG 26 (LIM-ICE_RAIN-00020225.0001001 refers to it)",
+   "note": "Applicable to: ALL. The LIM-ICE_RAIN entry (line 1882) only says 'Refer to LIM-AG-SPD Wipers Maximum Operating Speed'."
+  },
+  "E7": {
+   "lvo": false,
+   "note": "Applicable to: 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. F-G/S, MLS, GLS, SLS/LPV lines carry optional-equipment markers in the source."
+  },
+  "E8": {
+   "lvo": false
+  },
+  "E9": {
+   "lvo": false
+  },
+  "E21": {
+   "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO; 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO (same note printed in each of the three airframe blocks). The 9V-TR* wording ends '...If the tower reports a surface wind beyond limitations, only CAT I automatic approach without autoland can be performed.'"
+  },
+  "E28": {
+   "lvo": false,
+   "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO; 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO (identical text repeated in each of the three airframe AUTOMATIC LANDING blocks). The (a)-(d) lettering is added here; the source uses dashes."
+  },
+  "E29": {
+   "ref": "FCOM LIM-AFS-20 - Automatic Landing in Johannesburg, Ident TDU / LIM-AFS-20-00013685.0001001 / 25 APR 13 (Temporary Documentary Unit, Impacted DU: NONE), LIM-AFS-20 P 9/10, pdf-p.5091, 26 AUG 26",
+   "note": "Applicable to: ALL."
+  },
+  "E30": {
+   "text": "ENVIRONMENTAL ENVELOPE (minimum / maximum temperature versus pressure altitude): given as a graph, one per airframe group. The values are not in the text extract and must be read from the FCOM PDF (LIM-AG-OPS P 1/8 to 3/8).",
+   "note": "Applicable to: (1) 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO [Ident LIM-AG-OPS-00021826.0006001, P 1/8]; (2) 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO [Ident LIM-AG-OPS-00021825.0003001, P 2/8]; (3) 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV [Ident LIM-AG-OPS-00021818.0014001, P 3/8]. Figure not captured in the text extract: verify against PDF."
+  },
+  "E34": {
+   "lvo": false
+  },
+  "E62": {
+   "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO [Ident LIM-APU-20-00019832.0003001, LIM-APU P 2/4]; and 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV [Ident LIM-APU-20-00019832.0008001, LIM-APU P 3/4]. APU start/operation envelope graphs (including any minimum temperature) are figures not captured in the extract: verify against PDF. The Note text is identical in both versions."
+  },
+  "E67": {
+   "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (first list, includes JET B and JP4); 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO (second list, no JET B / JP4)."
+  },
+  "E68": {
+   "ref": "FCOM LIM-FUEL - Minimum Fuel Quantity for Takeoff, Ident LIM-FUEL-00019771.0001001 / 17 MAR 17, LIM-FUEL P 4/4, pdf-p.5138, 26 AUG 26",
+   "note": "Applicable to: ALL. General limit, not cold-specific."
+  },
+  "E134": {
+   "ref": "QRH Scoot Normal Checklist 01 SEP 2025 - SECURING THE AIRCRAFT, Ident 00010992.0001001 / 01 FEB 24, page C2, pdf-p.315, 26 MAY 26"
+  },
+  "E143": {
+   "note": "Applicable to: (a) 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM [CTR TK usable by gravity: 2 t unusable; COM ... RMP1, and RMP2 only]; (b) 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV [CTR TK UNUSABLE; RMP1 only]; (c) 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF [2 t unusable; RMP1 only]. The icing-relevant line 'ONLY CAPT PITOT AND AOA HEATED' is identical in all three."
+  },
+  "E144": {
+   "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (ENG A. ICE VALVE: Open | Open | Open); and 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM (ENG A. ICE VALVE: Norm | Norm | Norm). Table garbled, verify against PDF: column headers (EMER GEN RUNNING | BAT ONLY IN FLIGHT | BAT ONLY ON THE GROUND) are inferred from the page header lines; the text of footnote (a) against CAPT PITOT is not adjacent in the extract."
+  },
+  "E145": {
+   "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (version without the FLAP LVR 3 lines); 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO (version with FOR LDG: FLAP LVR 3 / GPWS LDG FLAP 3: ON)."
+  },
+  "E146": {
+   "ref": "QRH ABN-23 HYD G + B SYS LO PR SUMMARY - Approach, Idents ABN-23-SUM2-00010698.0004001 / 14 JAN 25 and .0001001 / 12 MAY 25, pages 23.02A-23.02B, pdf-p.221-222, 18 FEB 26",
+   "note": "Applicable to: 9V-NCN, 9V-NCO, 9V-TNM ('FOR LDG : DO NOT USE A/THR' version); 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV ('ATHR : OFF' version). All other lines are the same in both versions."
+  },
+  "E147": {
+   "text": "HYD G + Y SYS LO PR SUMMARY - APPROACH: CAT 2 INOP; SLATS SLOW / FLAPS JAMMED; FOR LDG: FLAP LVR 3; GPWS FLAP MODE: OFF; For flaps extension: SPD SEL: VFE NEXT - 5 kt; When in CONF 3: DECELERATE TO CALCULATED VAPP; When in CONF 3 and VAPP: Stabilize at VAPP before L/G down, to be trimmed for approach; L/G gravity extension: GRVTY GEAR EXTN handcrank: PULL AND TURN (rotate the handle clockwise 3 turns until mechanical stop); L/G LEVER: DOWN; GEAR DOWN: CHECK; Disregard \"USE MANUAL PITCH TRIM\"; MAN TRIM Unusable."
+  },
+  "E148": {
+   "lvo": false
+  },
+  "E149": {
+   "lvo": false
+  },
+  "E156": {
+   "text": "HIGH ENGINE VIBRATION. On ground, during ENG start if N2 VIB > 5: ENG MASTER (affected engine) ... OFF; REQUEST MAINTENANCE ACTION. In all other cases of high N1 or N2 vibrations: ENG PARAMETERS ... CHECK. If icing suspected: A/THR ... OFF; THRUST (one engine at a time) ... IDLE THEN INCREASE N1 > 80 %. Reduce thrust to idle if flight conditions permit. If ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other with approximately 30 s interval. To shed ice, it may be necessary to perform several thrust variations between idle and a thrust compatible with the flight phase. If icing not suspected: If VIB indication(s) amber: THRUST (affected engine) ... REDUCE; if flight conditions permit, reduce thrust to maintain vibration level below the amber threshold. After landing, if vibrations continue: SHUT DOWN ENGINE WHEN POSSIBLE.",
+   "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM."
+  },
+  "E157": {
+   "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM (WING ANTI-ICE ON); 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (ENG ANTI-ICE (affected engine) ON). Not icing-specific; listed because it selects anti-ice. Both versions begin: In flight: THR LEVER (affected engine) IDLE; ENG PARAMETERS (affected engine) CHECK; if abnormal ENG parameters: ENG MASTER (affected engine) OFF."
+  },
+  "E176": {
+   "note": "Applicable to: ALL. OpsProc 30-42-01A (MO-30-42 P 1/2): when the PF side is inoperative, maximum landing capability is CAT 1; when the PM side is inoperative, maximum landing capability is CAT 3 DUAL. QRH required equipment for CAT 2/3 lists WINDSHIELD HEAT (L or R windshield) '1 for PF'."
+  },
+  "E178": {
+   "note": "Applicable to: ALL. OpsProc 30-42-03A (MO-30-42 P 1/2): when the PF side is inoperative, maximum landing capability is CAT 1; when the PM side is inoperative, maximum landing capability is CAT 3 DUAL. QRH required equipment for CAT 2/3 lists WINDSHIELD HEAT (L or R windshield) '1 for PF'."
+  },
+  "E180": {
+   "lvo": false,
+   "note": "Applicable to: ALL. OpsProc 30-45-01B: when the wiper and the rain repellent are inoperative or deactivated on the PF side, maximum landing capability is CAT 1 (30-45-01C: same when, on the PF side, the wiper is deactivated and the rain repellent is inoperative or not installed). QRH required equipment for CAT 2/3 lists WINDSHIELD WIPERS OR RAIN REPELLENT (if activated) '1 for PF'. Related: 30-01-02-01 Wiper High Speed Function - may be inoperative provided the associated low speed function is operative; 30-01-02-02 Wiper Low Speed Function - one or both may be inoperative; 30-45-03 Rain Repellent System - repair interval D, 2/0, one or both may be inoperative."
+  },
+  "E183": {
+   "text": "Other MEL items carrying an icing dispatch condition: 36-09-01B and 36-09-01C AIR APU BLEED LEAK Alert (condition 8: The aircraft is not operated in known or forecast icing conditions along the intended route; with ETOPS not conducted, ENG 1 BLEED pb-sw OFF, PACK 1 pb-sw OFF, X BLEED selector SHUT, APU BLEED pb-sw OFF; 01B also requires the speedbrakes operative; 01C limits altitude to 31 500 ft (9 600 m)). 36-22-03B and 36-22-03C APU Leak Detection Loop (condition 7: not operated in known or forecast icing conditions along the intended route; 03B speedbrakes operative, 03C altitude limited to 31 500 ft (9 600 m)). 36-11-08F 'BMC 1 inoperative with no icing conditions': BMC 1 may be inoperative provided that 1) ETOPS is not conducted, and 2) the APU leak detection loop is considered inoperative (Refer to Item 36-22-03B/C/D). 56-10-01A/B/C/D Front Windshield (external ply cracked / burn spots in bus bar area): the other front windshield is not damaged, the associated windshield heating is deactivated, visibility through it is acceptable to the flight crew, and the aircraft is not operated in known or forecast icing conditions.",
+   "ref": "Scoot A320/A321 MEL, MEL Items 36-09-01 (MI-36-09 P 1/4, 02 JUL 24), 36-11-08F (MI-36-11 P 8/10, 19 AUG 26), 36-22-03 (MI-36-22, 19 AUG 26), 56-10-01 (MI-56-10 P 1/4, 02 JUL 24)",
+   "note": "Applicable to: ALL (each of 36-09-01, 36-11-08, 36-22-03 and 56-10-01 is printed 'Applicable to: ALL'). Outside the ATA 30 list; summarised."
+  },
+  "F0": {
+   "note": "Applicable to: ALL."
+  },
+  "F1": {
+   "note": "Applicable to: ALL."
+  },
+  "F2": {
+   "note": "Applicable to: ALL. See also PR-AEP-MISC 'Stall warning at liftoff' (spurious stall warnings: ice ridges degrading pitot and AOA)."
+  },
+  "F3": {
+   "note": "Applicable to: ALL."
+  },
+  "F4": {
+   "note": "Applicable to: ALL."
+  },
+  "F5": {
+   "note": "Applicable to: ALL."
+  },
+  "F6": {
+   "note": "Applicable to: ALL. Two-column table reconstructed from the extract; rows unambiguous."
+  },
+  "F7": {
+   "note": "Applicable to: ALL. The holdover tables themselves are not in the FCTM (see XREF)."
+  },
+  "F8": {
+   "note": "Applicable to: ALL."
+  },
+  "F9": {
+   "note": "Applicable to: ALL."
+  },
+  "F10": {
+   "note": "Applicable to: ALL. FCTM gives no fluid-spraying steps itself; procedure is in FCOM."
+  },
+  "F11": {
+   "note": "Applicable to: ALL."
+  },
+  "F12": {
+   "note": "Applicable to: ALL."
+  },
+  "F13": {
+   "note": "Applicable to: ALL."
+  },
+  "F14": {
+   "note": "Applicable to: ALL."
+  },
+  "F15": {
+   "note": "Applicable to: ALL. FCTM gives no N1 value or time interval; these are in the FCOM procedure (XREF)."
+  },
+  "F16": {
+   "note": "Applicable to: ALL. Derated takeoff is an option ('When available')."
+  },
+  "F17": {
+   "note": "Applicable to: ALL."
+  },
+  "F18": {
+   "note": "Applicable to: ALL. Source wording 'reduces second the segment limited takeoff weight' is a typo in the manual (i.e. the second segment limited takeoff weight)."
+  },
+  "F19": {
+   "note": "Applicable to: ALL."
+  },
+  "F20": {
+   "note": "Applicable to: ALL."
+  },
+  "F21": {
+   "note": "Applicable to: ALL."
+  },
+  "F22": {
+   "note": "Applicable to: ALL."
+  },
+  "F23": {
+   "note": "Applicable to: ALL."
+  },
+  "F24": {
+   "note": "Applicable to: ALL."
+  },
+  "F25": {
+   "note": "Applicable to: ALL. Speed increments are not in the FCTM; see FCOM (XREF)."
+  },
+  "F26": {
+   "note": "Applicable to: ALL."
+  },
+  "F27": {
+   "note": "Applicable to: ALL. Table rows unambiguous in the extract. Only three temperature columns (-10, -20, -30 °C) are given in the FCTM."
+  },
+  "F28": {
+   "note": "Applicable to: ALL. 'Approach guidance management section' = PR-NP-SOP-190-GUI (FLS and FINAL APP cold weather paragraphs, extracted separately below)."
+  },
+  "F29": {
+   "note": "Applicable to: ALL. No numeric FPA correction value is given in the text."
+  },
+  "F30": {
+   "note": "Applicable to: ALL. The example is a figure in the PDF; only its header data survived in the text extract. Verify the worked values against the PDF."
+  },
+  "F31": {
+   "note": "Applicable to: ALL."
+  },
+  "F32": {
+   "note": "Applicable to: ALL."
+  },
+  "F33": {
+   "note": "Applicable to: ALL."
+  },
+  "F34": {
+   "note": "Applicable to: ALL."
+  },
+  "F36": {
+   "note": "Applicable to: ALL."
+  },
+  "F37": {
+   "note": "Applicable to: ALL."
+  },
+  "F38": {
+   "note": "Applicable to: ALL."
+  },
+  "F39": {
+   "note": "Applicable to: ALL."
+  },
+  "F40": {
+   "note": "Applicable to: ALL. FCTM gives no cold soak procedure or time/temperature thresholds; these would be in FCOM PRO-NOR-SUP-ADVWXR (not referenced explicitly here)."
+  },
+  "F41": {
+   "note": "Applicable to: ALL."
+  },
+  "F42": {
+   "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - TAKEOFF DATA (Ident PR-NP-SOP-70-00016299.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.197, P 1/2, 25 NOV 24",
+   "note": "Applicable to: ALL."
+  },
+  "F43": {
+   "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - SEATING POSITION AND ADJUSTMENT OF RUDDER PEDALS (Ident PR-NP-SOP-70-00018710.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.197, P 1/2, 25 NOV 24",
+   "lvo": false,
+   "note": "Applicable to: ALL."
+  },
+  "F44": {
+   "note": "Applicable to: ALL. The Cold Weather block (PR-NP-SP-10-10-1) contains NO 'After Start' sub-section in this FCTM revision: it goes from de-icing/anti-icing on ground straight to Taxi-out."
+  },
+  "F45": {
+   "note": "Applicable to: ALL."
+  },
+  "F46": {
+   "note": "Applicable to: ALL."
+  },
+  "F47": {
+   "note": "Applicable to: ALL."
+  },
+  "F48": {
+   "ref": "FCTM PR-NP-SOP-120 Takeoff - TAKEOFF ROLL (Ident PR-NP-SOP-120-00018792.0001001 / 06 NOV 25, Applicable to ALL). pdf-p.216, P 2/10, 26 MAY 26",
+   "note": "Applicable to: ALL."
+  },
+  "F49": {
+   "note": "Applicable to: ALL."
+  },
+  "F50": {
+   "note": "Applicable to: ALL."
+  },
+  "F51": {
+   "note": "Applicable to: ALL."
+  },
+  "F52": {
+   "note": "Applicable to: ALL."
+  },
+  "F53": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM."
+  },
+  "F54": {
+   "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV."
+  },
+  "F55": {
+   "note": "Applicable to: ALL."
+  },
+  "F56": {
+   "note": "Applicable to: ALL."
+  },
+  "F57": {
+   "note": "Applicable to: ALL."
+  },
+  "F58": {
+   "note": "Applicable to: ALL."
+  },
+  "F59": {
+   "note": "Applicable to: ALL."
+  },
+  "F60": {
+   "note": "Applicable to: ALL."
+  },
+  "F61": {
+   "note": "Applicable to: ALL."
+  },
+  "F62": {
+   "note": "Applicable to: ALL."
+  },
+  "F63": {
+   "note": "Applicable to: ALL."
+  },
+  "F64": {
+   "note": "Applicable to: ALL. The two bullets ('There is rain on the runway' / 'A NOTAM SLIPPERY WHEN WET...') appear as separate list items in the extract with no AND/OR; the earlier example pairs WET with the NOTAM. Verify list logic against the PDF (figures on these pages did not extract)."
+  },
+  "F65": {
+   "note": "Applicable to: ALL."
+  },
+  "F66": {
+   "note": "Applicable to: ALL."
+  },
+  "F67": {
+   "note": "Applicable to: ALL. Depends on operator policy (see XREF)."
+  },
+  "F68": {
+   "note": "Applicable to: ALL."
+  },
+  "F69": {
+   "note": "Applicable to: ALL."
+  },
+  "F70": {
+   "note": "Applicable to: ALL."
+  },
+  "F71": {
+   "note": "Applicable to: ALL."
+  },
+  "F72": {
+   "note": "Applicable to: ALL."
+  },
+  "F73": {
+   "note": "Applicable to: ALL."
+  },
+  "F74": {
+   "note": "Applicable to: ALL."
+  },
+  "F75": {
+   "note": "Applicable to: ALL."
+  },
+  "F76": {
+   "text": "When SOPs request a crosscheck of landing performance data, both the PF and the PM must verify all the following values: RWY Ident (ensures that the runway used for the computation in the EFB and/or inserted in the FMS is the same); RWY Length (ensures that the flight crew took into account any NOTAM that affects the runway length); Airport Weather Information (Wind, QNH, Temperature, Runway condition); Landing Weight; FLAPS; FLD; VAPP.",
+   "topic": "Landing performance data crosscheck - content (includes runway condition, FLD, VAPP)",
+   "note": "Applicable to: ALL."
+  },
+  "F77": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (ROPS-equipped aircraft). Section not applicable to 9V-TNA, TNB, TNC, TND, TNE, TNF and 9V-TRO, TRP, TRS, TRT, TRU, TRV."
+  },
+  "F78": {
+   "note": "Applicable to: 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). The variant for 9V-NCA, NCB, NCC, NCD (Criteria P15323) has no RUNWAY CONDITION SELECTION paragraph in the extract (it uses the 'IF WET: RWY TOO SHORT' message logic instead)."
+  },
+  "F79": {
+   "note": "Applicable to: 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). TEXT AMBIGUOUS IN EXTRACT: two consecutive sentences use the identical message 'RWY TOO SHORT' with different actions ('considers' vs 'must'); the PDF most likely distinguishes them by message colour/format lost in text extraction - verify against PDF."
+  },
+  "F80": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD (Criteria P15323)."
+  },
+  "F81": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM. Identical text in both OPERATING TECHNIQUES variants (9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, Criteria P15323, P20473; and 9V-NCA, NCB, NCC, NCD, Criteria P15323)."
+  },
+  "F82": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM. Identical text in both OPERATING TECHNIQUES variants. AS-ROWROP P 5/6 (pdf-p.141) is absent from the text extract."
+  },
+  "F83": {
+   "ref": "FCTM PR-NP-SOP-260 Go-Around - CONSIDERATIONS ABOUT GO-AROUND - DECISION MAKING (Ident PR-NP-SOP-260-A-00019214.0001001 / 06 NOV 23, Applicable to ALL). pdf-p.327, P 1/8, 18 FEB 26",
+   "note": "Applicable to: ALL. Condensed list (also listed: loss of or doubt about situational awareness; malfunction that puts the approach at risk; ATC change of final approach clearance causing rushed action or a possible unstable approach). ROW/ALTSM/TLM/APPSM items are option-dependent."
+  },
+  "F84": {
+   "note": "Applicable to: ALL."
+  },
+  "F85": {
+   "note": "Applicable to: ALL."
+  },
+  "F86": {
+   "note": "Applicable to: ALL."
+  },
+  "F87": {
+   "note": "Applicable to: ALL."
+  },
+  "F88": {
+   "note": "Applicable to: ALL."
+  },
+  "F89": {
+   "note": "Applicable to: ALL."
+  },
+  "F90": {
+   "note": "Applicable to: ALL. Wind limit values and airport elevation limit are NOT in the FCTM; see FCOM LIM-AFS-20 (XREF)."
+  },
+  "F91": {
+   "note": "Applicable to: ALL."
+  },
+  "F92": {
+   "note": "Applicable to: ALL."
+  },
+  "F93": {
+   "note": "Applicable to: ALL."
+  },
+  "F94": {
+   "note": "Applicable to: ALL."
+  },
+  "F95": {
+   "note": "Applicable to: ALL."
+  },
+  "F96": {
+   "note": "Applicable to: ALL. Table garbled, verify against PDF: column spans are a best reconstruction (in particular how 'DH with RA' / 'RVR' span CAT II, CAT III WITH DH and CAT III NO DH, where NO DH has RVR only)."
+  },
+  "F97": {
+   "note": "Applicable to: ALL."
+  },
+  "F98": {
+   "note": "Applicable to: ALL."
+  },
+  "F99": {
+   "note": "Applicable to: ALL."
+  },
+  "F100": {
+   "note": "Applicable to: ALL."
+  },
+  "F101": {
+   "note": "Applicable to: ALL. The FCTM text gives no separate '1 000 ft check' list here; 1 000 ft RA appears only in the Go-around strategy (ECAM actions/DH amendment complete before 1 000 ft RA)."
+  },
+  "F102": {
+   "note": "Applicable to: ALL."
+  },
+  "F103": {
+   "note": "Applicable to: ALL. Consistent with FCTM AS-FG-10-2 (A/THR - thrust levers set to IDLE): 'In flare, this aural alert will occur at 20 ft, except in the case of autoland, where it occurs at 10 ft.' (AS file line ~263, pdf-p.120)."
+  },
+  "F104": {
+   "note": "Applicable to: ALL."
+  },
+  "F105": {
+   "note": "Applicable to: ALL. No specific list of visual elements (lights/segments) is given in the FCTM."
+  },
+  "F106": {
+   "note": "Applicable to: ALL."
+  },
+  "F107": {
+   "note": "Applicable to: ALL."
+  },
+  "F108": {
+   "note": "Applicable to: ALL."
+  },
+  "F109": {
+   "note": "Applicable to: ALL."
+  },
+  "F110": {
+   "note": "Applicable to: ALL."
+  },
+  "F111": {
+   "lvo": false,
+   "note": "Applicable to: ALL. 'Only with the airline authorization' - operator policy not in FCTM (XREF)."
+  },
+  "F112": {
+   "note": "Applicable to: 9V-NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM."
+  },
+  "F113": {
+   "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING FLS FUNCTION - F-G/S DEVIATIONS REFERENCE. pdf-p.282, P 12/36, 26 MAY 26",
+   "note": "Applicable to: 9V-NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM."
+  },
+  "F114": {
+   "note": "Applicable to: ALL."
+  },
+  "F116": {
+   "note": "Applicable to: ALL."
+  },
+  "F117": {
+   "note": "Applicable to: ALL."
+  },
+  "F118": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). The ROP-alert sentence is absent from the variant for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001)."
+  },
+  "F119": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F120": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F121": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323). No RLD definition for contaminated runways is given in the FCTM."
+  },
+  "F122": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F123": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F124": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F125": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323). Relevant to both cold weather and LVO (autobrake recommended in poor visibility and autoland)."
+  },
+  "F126": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323)."
+  },
+  "F127": {
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-NP-SOP-250-00020013.0002001, Criteria P15323, SA). Identical text for 9V-TNA, TNB, TNC, TND, TNE, TNF, TRO, TRP, TRS, TRT, TRU, TRV (Ident PR-NP-SOP-250-00020013.0001001, Criteria P15323, P20249, SA; pdf-p.319-323). Figures 'Braking Force and Cornering Force vs Antiskid' and 'Directional Control During Crosswind Landing' not extractable."
+  },
+  "F128": {
+   "text": "Below 100 kt: The decision to reject the takeoff may be taken at the Captain's discretion, depending on the circumstances. The Captain should seriously consider discontinuing the takeoff, if any ECAM alert is activated. Above 100 kt, and below V1: Rejecting the takeoff at these speeds is a more serious matter, particularly on slippery runways. It could lead to a hazardous situation, if the speed is approaching V1. At these speeds, the Captain should be \"go-minded\" and very few situations should lead to the decision to reject the takeoff: 1. Fire alert, or severe damage 2. Sudden loss of engine thrust 3. Malfunctions or conditions that give unambiguous indications that the aircraft will not fly safely 4. If any ECAM alert is triggered. Exceeding the EGT red line or nose gear vibration should not result in the decision to reject takeoff above 100 kt. In case of tire failure between V1 minus 20 kt and V1, unless debris from the tires has caused serious engine anomalies, it is far better to get airborne, reduce the fuel load, and land with a full runway length available. The V1 call has precedence over any other call. Above V1: Takeoff must be continued, because it may not be possible to stop the aircraft on the remaining runway.",
+   "topic": "Rejected takeoff - speed considerations (below / above 100 kt, slippery runways, above V1)",
+   "note": "Applicable to: ALL."
+  },
+  "F129": {
+   "text": "FACTORS AFFECTING THE REJECTED TAKEOFF (RTO): Experience has shown that a rejected takeoff can be hazardous, even if correct procedures are followed. Some factors that can detract from a successful rejected takeoff are as follows: Tire damage; Brakes worn or not working correctly; Brakes not being fully applied; Error in gross weight determination; Incorrect performance calculations; Incorrect runway line-up technique; Initial brake temperature; Delay in initiating the stopping procedure; Runway friction coefficient lower than expected. Thorough pre-flight preparation and a conscientious exterior inspection can eliminate the effect of some of these factors. During the taxi-out, the departure briefing should be confirmed. Any change to the planned conditions requires the crew to re-calculate the takeoff data. In this case, the crew should not be pressured into accepting a takeoff clearance before being fully ready. Similarly, the crew should not accept an intersection takeoff until the takeoff performance has been checked. The line-up technique is very important. The pilot should use the over steer technique to minimize field length loss and consequently, to maximize the acceleration-stop distance available.",
+   "topic": "Rejected takeoff - factors affecting the RTO (incl. runway friction lower than expected)",
+   "ref": "FCTM PR-AEP-MISC Rejected Takeoff - FACTORS AFFECTING THE REJECTED TAKEOFF (RTO) (Ident PR-AEP-MISC-C-00016357.0001001 / 24 NOV 23, Applicable to ALL). pdf-p.470, P 18/32, 26 MAY 26",
+   "note": "Applicable to: ALL."
+  },
+  "F130": {
+   "text": "RTO TECHNIQUE notes: (1) The flight crew may use the full reverse until the aircraft is fully stopped. But, if there is enough runway available at the end of the deceleration, the flight crew should reduce reverse thrust when passing 70 kt. (2) Annunciation of the deceleration means that the flight crew feels the deceleration, and confirms it by the Vc trend on the PFD. If the autobrake is on, the DECEL light may come on when the actual deceleration is 80 % of the selected rate. However, the DECEL light is not an indicator of the proper autobrake operation and is not a criteria to confirm the deceleration. For instance, the DECEL light might not appear on a contaminated runway, with the autobrake working properly, due to the effect of the antiskid. - If a rejected takeoff is initiated and A/BRK MAX decelerates the aircraft, the captain will avoid pressing the pedals (which might be a reflex action). - If the autobrake is inoperative or if the takeoff is rejected prior to 72 kt (autobrake not active and no deployment of spoilers), the captain simultaneously reduces thrust and applies maximum pressure on both pedals. The aircraft will stop in the minimum distance, only if the brake pedals are maintained fully pressed until the aircraft comes to a stop. - If the brake response does not seem appropriate for the runway condition, full manual braking should be applied and maintained. If the flight crew has any doubt, they must take over manually. - If normal braking is inoperative, the flight crew should immediately apply the [MEM] LOSS OF BRAKING memory items (Refer to FCOM/PRO-ABN-BRAKES [MEM] LOSS OF BRAKING). After a rejected takeoff, if the aircraft stops using A/BRK MAX, before taxiing, the flight crew must disarm the ground spoilers in order to release the brakes. Do not attempt to vacate the runway, until it is absolutely clear that an evacuation is not necessary and that it is safe to do so.",
+   "note": "Applicable to: ALL. The RTO task-sharing table itself is a graphic and did not extract (only footnotes (1) and (2) survive) - verify against PDF."
+  },
+  "F131": {
+   "ref": "FCTM PR-AEP-BRK Loss of Braking - GENERAL (Ident PR-AEP-BRK-00019299.0002001 / 03 MAY 23, Applicable to ALL). pdf-p.401, P 1/2, 16 MAY 23",
+   "note": "Applicable to: ALL."
+  },
+  "F132": {
+   "text": "Engine vibrations can be due to (among others) fan icing. High engine vibration alone does not require an engine in-flight shutdown. The flight crew first checks the engine parameters and crosschecks them with the other engine. Then the flight crew determines if icing is suspected or not. The flight crew should suspect icing if N1 vibrations occur without variation on other engine parameters. If the flight crew notices unexpected behavior on other engine parameters, the flight crew should consider that icing is not suspected. These checks take into account the cases of engine problems in icing conditions, and also the cases of vibrations due to icing, out of standard icing conditions. If the flight crew suspects icing, and if flight conditions permit, the flight crew should shed the ice with the following procedure: - The flight crew disconnects the A/THR - The flight crew performs several large thrust variations from idle to a thrust compatible with the flight phase. It may be necessary to perform several engine run-ups (decrease and then increase of thrust) to fully shed the ice. If the flight crew does not suspect icing, and if flight conditions permit, the flight crew reduces thrust to make the vibrations decrease, and stay below the ECAM alert and ECAM advisory threshold. If the vibrations do not decrease, there may be another problem with the engine. The flight crew should expect an ECAM alert that will provide guidance on the actions to perform. Finally, during the taxi-in phase, the flight crew may consider to shut down the engine if the flight crew experienced vibrations in flight, or if the flight crew experiences vibrations during taxi. On ground, the flight crew should consider engine shutdown in order to avoid increased damage to the engine.",
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TRO, TRP, TRS, TRT, TRU, TRV (ECAM alert guides to [QRH] HIGH ENGINE VIBRATION). Variant for 9V-TNA (Ident PR-AEP-ENG-00018101.0001001 / 20 MAR 17, pdf-p.429-430): same icing logic, but entry is via the ECAM advisory -> QRH ECAM ADVISORY CONDITIONS -> QRH HIGH ENGINE VIBRATION, and thrust is reduced to 'stay below the advisory threshold'."
+  },
+  "F133": {
+   "text": "The Engine Stall procedure (ECAM or QRH): the flight crew first reduces thrust to idle on the affected engine, then at idle checks the stability of the engine parameters (EPR/N1, EGT, N2) and the engine vibrations. The flight crew shuts down the engine if: the engine parameters fluctuate, or the EGT is high, or the engine vibrations persist, or the symptoms of the engine stall persist at idle thrust. The flight crew can consider an engine relight if the engine stall was suspected as transient. A transient stall is a temporary engine compressor surge. It can occur for example in the case of temporary icing conditions or when operating the engine at high altitudes with low engine compressor surge margin. If the engine parameters are normal: The flight crew selects the anti-ice on, in order to increase the bleed demand. This reduces the pressure at the exit of the compressor, and helps the airflow to circulate in the engine turbine from front to rear. Then, the flight crew slowly advances the thrust levers, as long as the engine stall does not occur again. The engine response may be slow at high altitude. If the engine stall reoccurs, the flight crew keeps the engine thrust below the stall threshold. The flight crew should not shut down the engine if the engine stall can be avoided. The flight crew should manually control the thrust on the affected engine between idle and the identified stall threshold for the remainder of the flight. If the engine stall does not reoccur, the flight crew can resume normal operation of the engine. The flight crew must report any engine stall for maintenance action.",
+   "ref": "FCTM PR-AEP-ENG ENGINE STALL (Ident PR-AEP-ENG-00018099.0001001 / 05 MAY 26, Applicable to ALL). pdf-p.426-427, P 20/28-21/28, 26 MAY 26",
+   "note": "Applicable to: ALL. First sentence condensed from the procedure steps at lines 798-805."
+  },
+  "F134": {
+   "note": "Applicable to: ALL. REC MAX EO is computed with anti-icing OFF: with anti-ice on, the actual EO ceiling will differ (FCTM gives no correction)."
+  },
+  "F135": {
+   "lvo": false,
+   "note": "Applicable to: ALL. The landing capability (CAT 2 / CAT 3 SINGLE etc.) with one engine out is not stated in the FCTM; see QRH/OPS Required Equipment for CAT2 and CAT3 (XREF)."
+  },
+  "F136": {
+   "lvo": false,
+   "note": "Applicable to: ALL."
+  },
+  "F137": {
+   "ref": "FCTM PR-AEP-HYD DUAL HYDRAULIC FAILURES - PREFACE (Ident PR-AEP-HYD-00019295.0001001 / 12 NOV 20, Applicable to ALL). pdf-p.445, P 1/4, 26 MAY 26",
+   "note": "Applicable to: ALL. Dual hydraulic failures: loss of AP (among other consequences)."
+  },
+  "F138": {
+   "ref": "FCTM PR-AEP-NAV UNRELIABLE AIRSPEED INDICATIONS - CONSEQUENCES OF OBSTRUCTED PITOT TUBES OR STATIC PROBES (Ident PR-AEP-NAV-00019312.0001001 / 21 JAN 21). pdf-p.487, P 3/26, 26 MAY 26",
+   "note": "Applicable to: 9V-NCC, NCE, NCF, TNA, TNB, TNC, TND, TNE, TRO, TRP, TRS, TRT, TRU, TRV. Variant for 9V-NCA, NCB, NCD, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-AEP-NAV-00019312.0002001 / 15 NOV 21, pdf-p.490): 'If one ADR speed deviates, the NAV AIR SPD STS CHANGED ECAM alert is triggered ... Furthermore, the autoland capability is downgraded to CAT 3 SINGLE.'"
+  },
+  "F139": {
+   "ref": "FCTM PR-AEP-NAV UNRELIABLE AIRSPEED INDICATIONS - EXAMPLE OF FAILURE CASES AND THEIR CONSEQUENCES / IN-SERVICE EXPERIENCE OF HIGH ALTITUDE PITOT OBSTRUCTIONS (Ident PR-AEP-NAV-00019312.0001001 / 21 JAN 21). pdf-p.488-489, P 4/26-5/26, 26 MAY 26",
+   "note": "Applicable to: 9V-NCC, NCE, NCF, TNA, TNB, TNC, TND, TNE, TRO, TRP, TRS, TRT, TRU, TRV; identical rows and in-service text in the variant for 9V-NCA, NCB, NCD, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident PR-AEP-NAV-00019312.0002001 / 15 NOV 21, pdf-p.491-492). Two-column table interleaved in the extract; icing rows reconstructed and consistent in both copies - verify layout against PDF."
+  },
+  "F140": {
+   "ref": "FCTM PR-AEP-NAV \"UNRELIABLE SPEED INDICATION\" QRH PROCEDURE - WHEN TO APPLY THIS PROCEDURE? (Ident PR-AEP-NAV-00019313.0003001 / 13 NOV 25). pdf-p.498, P 14/26, 26 MAY 26",
+   "note": "Applicable to: 9V-NCC, NCE, NCF, TNA, TNB, TNC, TND, TNE. Other variants do not mention the ANTI ICE PITOT alert: for 9V-NCA, NCB, NCD, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Ident ...19313.0004001) the procedure is considered when 'UNREL SPD PROC... APPLY' is displayed on ECAM; for 9V-TRO, TRP, TRS, TRT, TRU, TRV (Ident ...19313.0002001) when 'ADR CHECK PROC... APPLY' is displayed (e.g. NAV ADR DISAGREE) or an erroneous indication is suspected without any ECAM alert."
+  },
+  "F141": {
+   "note": "Applicable to: ALL."
+  },
+  "F142": {
+   "ref": "FCTM PR-AEP-MISC Stall Recovery - STALL WARNING AT LIFTOFF (Ident PR-AEP-MISC-D-00019237.0002001 / 10 MAY 21, Applicable to ALL). pdf-p.479, P 27/32, 26 MAY 26",
+   "note": "Applicable to: ALL."
+  },
+  "G90": {
+   "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.1, Page 3-8 (page footer: Issue 8, Revision 00, 01 APR 2025)"
+  },
+  "G91": {
+   "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.2, Page 3-8 (page footer: Issue 8, Revision 00, 01 APR 2025)"
+  },
+  "G93": {
+   "topic": "IOE OKMs checklist - Adverse Weather Operations discussion items",
+   "text": "OM-D 4.1.4 Operational Knowledge Modules (OKMs) Checklist (IOE), topic 'Adverse Weather Operations' - review and discussion items: 1. Weather Radar, features and operational use; 2. Weather Avoidance; 3. Operations in Heavy Rain, Hail or Sleet (Ground and Air); 4. Windshear; 5. Weather Turbulence; 6. Wake Turbulence; 7. Operations in Contaminated Airports; 8. Hot Weather Operations; 9. Operations with Volcanic Ash, Sand or Dust. All topics of the OKMs Checklist must be completed prior to the Operator Line Check Final.",
+   "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.1.4 The Operational Knowledge Modules (OKMs) Checklist, Page 4-4 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+   "note": ""
+  },
+  "G94": {
+   "topic": "IOE OKMs checklist - Cold Weather Operations discussion items",
+   "text": "OM-D 4.1.4 Operational Knowledge Modules (OKMs) Checklist (IOE), topic 'Cold Weather Operations' - review and discussion items: 1. Use of engine and wing anti-ice; 2. Ground Operations in Cold Weather; 3. Deicing/Anti-icing Procedures; 4. Holdover Times; 5. SNOWTAM/OPNET/MOTNET/SNOWPLAN decoding; 6. Operations in contaminated runways; 7. Use of Runway Condition Assessment Matrix to determine braking action for IFLD; 8. Landing and braking techniques on icy/wet and slippery runways; 9. Cold temperature altitude corrections; 10. Minimum Speed with Ice accretion; 11. Aircraft Cold Soak. All topics of the OKMs Checklist must be completed prior to the Operator Line Check Final.",
+   "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.1.4 The Operational Knowledge Modules (OKMs) Checklist, Page 4-5 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+   "note": "'OPNET/MOTNET' as printed."
+  },
+  "G103": {
+   "ref": "OM-D (Operations Manual Part D) Chapter 6 Command Development and Upgrade Program (CDUP), 6.9.1 Command IOE Flights, NOTE, Page 6-14 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+   "note": "Applies to CUP Phase 2 Command IOE line flights. Compare OM-D 4.9.4: in LVO simulator training the Command Upgrade Candidate is PF in LHS (Section 1) and PM in LHS (Section 2)."
+  },
+  "G97": {
+   "note": "Checked row by row against the OM-D text extract (merged A320/B787 cells for Taxi, Take-off and CAT II). A320 CAT IIIB DH 25 ft / RVR 100 m agrees with OM-A 12.19.1 (3). These are simulator training / check minima; take-off minima for line operations are in OM-A."
+  },
+  "G110": {
+   "topic": "Cabin - PEDs in abnormal / emergency situations and suspected EMI",
+   "text": "2.15.4 ABNORMAL, EMERGENCY SITUATION AND ELECTROMAGNETIC INTERFERENCE (EMI) SUSPECTED: a) During abnormal and emergency situations, all PEDs must be switched off and stowed. b) Some PEDs have the potential to create a level of EMI which could interfere with the aircraft systems. If EMI with aircraft systems is suspected, FC shall alert the CIC. c) Cabin crew are to check the cabin and if located, instruct the passengers to switch off their electronic devices. Take note of their seat location and obtain from the passenger the brand, type and mode of the equipment. d) If unable to locate the source of the interference, crew should make an announcement. e) Report abnormal occurrence and information should include seat location where PEDs were switched on and used. The Incident Report should include the brand and model details of the device(s).",
+   "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.15.4, Page 2-116 (Issue 04, Revision 00, 25-Aug-2025)",
+   "note": ""
+  },
+  "G109": {
+   "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.15.7, Page 2-119 (Issue 04, Revision 00, 25-Aug-2025)",
+   "note": ""
+  },
+  "G64": {
+   "note": "Checked row by row against the full FSI text extract (header and all 11 rows read cleanly). Day / Night columns are each split at -1°C (30°F): '-1°C and below' vs 'above -1°C'. The fourth note under the table (obscurations) is in the CONFLICT item on para 2.4.4."
+  },
+  "G65": {
+   "note": "Checked row by row against the full FSI text extract. FSI para 2.1.3: actual fluids used will be advised by engineers at the stations. The list is company-wide (not all are A320 destinations); stations not listed have no entry. ATH fluid is printed 'Cyrotech Polar Guard' (Type II); the HOT table list has Table 8 'Cryotech Polar Guard II'."
+  },
+  "G209": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4 NOTE, p.269 (22 MAY 20)"
+  },
+  "G210": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.1.1-4.1.3, p.269 (22 MAY 20)"
+  },
+  "G211": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.1.4, p.269 (22 MAY 20)"
+  },
+  "G212": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.1.5, pp.269-270 (22 MAY 20)"
+  },
+  "G213": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.2, p.270 (22 MAY 20)"
+  },
+  "G214": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.3.1, p.270 (22 MAY 20)"
+  },
+  "G215": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.3.2-4.3.6, p.270 (22 MAY 20)"
+  },
+  "G217": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, Table 2-4-1 a), pp.270-271 (22 MAY 20)"
+  },
+  "G218": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.4-4.5 and Tables 2-4-2 to 2-4-5, pp.270-271 (22 MAY 20)"
+  },
+  "G219": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, GM8 CAT.OP.MPA.110 and Table 20, p.833 (3 FEB 23)",
+   "note": "EASA rule text, not Scoot/CAAS policy."
+  },
+  "G232": {
+   "lvo": false,
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, Conversion of visibility to CMV - aeroplanes, p.833 (3 FEB 23)",
+   "note": "EASA rule text, not Scoot/CAAS policy."
+  },
+  "G229": {
+   "ref": "Jeppesen Airway Manual (text), Introduction, Chart Legend - EASA AIR OPS Aerodrome Operating Minimums (AOM), 1. GENERAL and 2. TAKE-OFF MINIMUMS, p.171 (25 AUG 17)"
+  },
+  "G233": {
+   "text": "STOP BARS - Application: A stop bar is provided at every runway-holding position when it is intended that the runway will be used in RVR conditions less than 350m or between 350m and 550m. A stop bar will be provided at an intermediate holding position to supplement markings with lights or where normal stop bar lights might be obscured. Characteristics: Stop bars consist of lights spaced at intervals across the taxiway, showing red in the intended direction of approach to the intersection or runway-holding position. Stop bars installed at a runway-holding position will be unidirectional, showing red in the direction of approach to the runway. RUNWAY GUARD LIGHTS - Application: Runway guard lights, configuration A, are located at each taxiway/runway intersection associated with a runway intended for use in: RVR conditions less than 550m where a stop bar is not installed; and RVR conditions between 550m and 1200m where traffic density is medium or low. Characteristics: Runway guard lights are unidirectional flashing yellow lights.",
+   "ref": "Jeppesen Airway Manual (text), Introduction, ICAO Recommended Airport Signs, Runway and Taxiway Markings (Stop bars / Runway guard lights), p.165 (30 DEC 05)"
+  },
+  "G234": {
+   "text": "(Australia state pages) LOW VISIBILITY OPERATION - An operation involving: a. an approach with minima less than precision approach category I; or b. a take-off with visibility below 550m. LOW VISIBILITY PROCEDURES - Procedures applied at an aerodrome for protecting aircraft operations during conditions of reduced visibility or low cloud. Precision Approach Runway, CAT I - an instrument runway served by a precision approach procedure and visual aids intended for operations with a decision height not lower than 60m (200 ft) and either a visibility not less than 800m, or a RVR not less than 550m. RUNWAY-HOLDING POSITION (ICAO definition as printed in the Jeppesen ATC definitions) - A designated position intended to protect a runway, an obstacle limitation surface, or an ILS/MLS critical/sensitive area at which taxiing aircraft and vehicles shall stop and hold, unless otherwise authorized by the aerodrome control tower.",
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, AUSTRALIA - Definitions and Abbreviations, pp.AU-6 (14 MAR 25) and AU-8; runway-holding position wording completed from the Air Traffic Control ICAO definitions",
+   "note": "State-specific placement (Australia pages). Australia defines an LVO take-off as visibility below 550 m, whereas OM-A 12.19.2 defines LVTO as RVR less than 400 m."
+  },
+  "G228": {
+   "text": "JAPAN Meteorology - SNOW PLAN / SNOWTAM: RWYCC, percent coverage contaminant, depth of loose contaminant and condition description are given per runway third as seen from the lower designation number. Validity 8 hours from date and time of assessment. Japan RWYCC table: 6 - when percent coverage is 'NR' or '25' (the condition description is DRY only when coverage is 'NR'); 5 - WET, SLUSH / DRY SNOW / WET SNOW up to and including 3mm depth; 4* - COMPACTED SNOW (OAT minus 15°C and below) (*when OAT is not available, RWYCC '3' is replaced); 3 - DRY SNOW or WET SNOW more than 3mm depth, DRY/WET SNOW ON TOP OF COMPACTED SNOW, COMPACTED SNOW (OAT above minus 15°C); 2 - SLUSH (more than 3mm depth); 1 - ICE; 0 - WET ICE, WATER ON TOP OF COMPACTED SNOW, DRY/WET SNOW ON TOP OF ICE. Percent coverage codes: less than 10% = NR; 10-25% = 25; 26-50% = 50; 51-75% = 75; 76-100% = 100. Depth: up to and including 3mm = 03; more than 3mm = measured value in 2 digits. Remarks example: RWYCC RWY 01R DOWNGRADED. In Japan: wet runway is not reported except for wet condition associated with snow or ice; FROST, STANDING WATER, LOOSE SAND and CHEMICALLY TREATED are not reported; downgrading is considered but upgrading is not when assigning RWYCC; TWY and apron with friction coefficient less than 0.26 (or more than 3mm SLUSH covering over 25% of the surface) are notified by NOTAM as 'POOR' (validity 8 hours).",
+   "ref": "Jeppesen Airway Manual (text), Meteorology, JAPAN, pp.JAPAN-2 (27 MAR 26), JAPAN-3 and JAPAN-4 (26 SEP 25), JAPAN-5 (24 NOV 23)",
+   "note": "State-specific AIP-derived entry (relevant to NRT/HND/KIX/CTS). RWYCC, coverage and depth tables checked against the text extract."
+  },
+  "G235": {
+   "text": "GERMANY Rules and Procedures - LOW VISIBILITY PROCEDURES (DFS airports incl. Berlin Brandenburg): Low Visibility Operations (LVO): arrival and take-off operations at an RVR below 550m and/or a decision height below 200ft or taxi movements in RVRs below 550m. Guided Take-off (not provided by DAS): a take-off in which the take-off run is not solely controlled with the aid of external visual references, but also with the aid of instrument references (e.g. ILS localizer); applied at RVRs less than 125m but not less than 75m. Low Visibility Take-off (LVTO): a take-off with a RVR below 550m. NOTE: to ensure stable operations, the low visibility procedures will be applied at an RVR of 600m or less. Low visibility procedures comprise CAT II, CAT III, LVTO and guided take-off (not provided by DAS). Provision of the LVP: RVR less or equal 1000m (or higher, if locally agreed) and/or ceiling less or equal 300ft: secondary power supply for visual and non-visual landing aids switched on (rapid switchover) as far as locally required; the respective sensitive and critical area of the relevant CAT level is clear of vehicles, persons and mobile technical equipment. Low Visibility Operations, RVR less or equal 600m and/or ceiling less than 200ft: visual approach slope indicator system switched off; EFAS switched off; runway centerline lighting switched on; red side row barrettes switched on; taxiway centerline lighting switched on (if available); stop bars switched on (if available). If visual conditions cause missed approaches before the specified values are reached, or if ATC deems it necessary, LVO may also be initiated in weather conditions above the specified values.",
+   "note": "State-specific AIP entry (Germany)."
+  },
+  "G237": {
+   "text": "INDIA Rules and Procedures: Low Visibility Take-off Operations (LVTO): flight operations referring to a take-off on a runway where the RVR is less than 400m. Low Visibility Procedures (LVP): specific procedures applied at an aerodrome for the purpose of ensuring safe operations during CAT II and III approaches and/or low visibility take-offs. An operator shall verify that LVP have been established and will be enforced at those airports where LVP are to be conducted. An operator shall not conduct take-off with less than Standard CAT I conditions of RVR 550m/VIS 800m, unless low visibility procedures are enforced. LVTO Authorization: use of take-off minimums less than 400m (LVTO) requires authorization by DGCA; operators may be authorized to LVTO minimum of up to 75m; foreign operators authorized by their State for LVTO shall submit requisite documents to DGCA for approval of LVTO at Indian airports. Table 7 RVR/VIS for Take-off (Commercial Transport Aircraft) (NOTE 1: TDZ RVR/VIS may be assessed by the pilot): adequate visual reference (day only; NOTE 2: the pilot is able to continuously identify the take-off surface and maintain directional control) - 500m; runway edge lights or runway centerline markings (NOTE 3: for night operations at least runway edge lights or centerline lights and runway end lights are available) - 400m; runway edge lights and runway centerline markings (NOTE 3) - 300m; runway edge lights and runway centerline lights - 200m; runway edge lights and runway centerline lights and relevant RVR information (NOTE 4) - 150m; high intensity runway edge lights and runway centerline lights (spacing 15m or less) and relevant RVR information (NOTE 4) - 125m; high intensity runway edge lights and runway centerline lights (spacing 15m or less), approved lateral guidance system and relevant RVR information (NOTE 4) - 75m. NOTE 4: the required RVR must be achieved for all relevant RVR reporting points (touchdown, mid-point and stop-end/roll-out); the governing RVR shall be the lowest of the reported RVRs.",
+   "note": "State-specific AIP entry (India). Table 7 is the State minimum table; company take-off minima and LVTO approval are in OM-A."
+  },
+  "G238": {
+   "ref": "Jeppesen Airway Manual (text), Air Traffic Control, CHINA, P.R. OF - Rules and Procedures, ILS CAT II/III Operations, p.CHINA, P.R. of-1 (Eff 13 Jun, 7 JUN 24)"
+  },
+  "G223": {
+   "note": "Checked row by row against the Jeppesen text extract (table split across pp.301-302). ICAO/Jeppesen generic RCAM: for performance use the Airbus/Scoot RCAM in FCOM/QRH."
+  },
+  "G245": {
+   "text": "LVTO threshold definitions differ between sources. Company definition (OM-A 12.19.2): Low Visibility Take-off is a take-off when the RVR is less than 400m. EASA text in Jeppesen defines LVTO as RVR less than 550m (specific approval, and LVP, required below 400m); Germany state pages define LVTO as RVR below 550m; India state pages define LVTO as RVR less than 400m. FSI 2026-30 permits take-off in Indonesia at not less than 400 m as 'lower-than-standard take-off minima' without using the term LVTO (by the OM-A definition it is not an LVTO). OM-D trains and checks take-off at RVR 150m.",
+   "ref": "OM-A 12.19.2 vs Jeppesen ATC p.832 (EASA), GERMANY-2 and INDIA-6 vs FSI(OPS)-2026-30 para 2.1 vs OM-D 4.9.2"
+  },
+  "G119": {
+   "note": "Header category: CAT I."
+  },
+  "G202": {
+   "note": "Header category: CAT I."
+  },
+  "G199": {
+   "ref": "Airport Briefing ICN/RKSI Incheon International, AB RKSI 20260901, Pages 6-43 to 6-44 (compilation footer 01 NOV 2026)"
+  },
+  "G135": {
+   "note": "Header category: Non-Precision. E190 station per the briefing (only alternate table is 'Alternate Aerodrome (E190)'; no A320 content) - not an A320 destination."
+  },
+  "G114": {
+   "note": "Briefing header category: CAT III. Listed under 'Chartered Destinations'. B787 station per the briefing (only alternate table is 'Alternate Aerodrome (B787)'; no A320 content)."
+  },
+  "G137": {
+   "note": "Header category: CAT III. The MEL section names only the B787 (lines 8828, 8848) and has no A320-specific content - likely a B787 destination."
+  },
+  "G139": {
+   "note": "Header category: CAT II. The SYD section names only the B787 (lines 9598-9609, 9688) and has no A320-specific content - likely a B787 destination."
+  },
+  "G140": {
+   "note": "The SYD section names only the B787 (lines 9598-9609, 9688) and has no A320-specific content - likely a B787 destination."
+  },
+  "G178": {
+   "note": "Header category: CAT III. B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content."
+  },
+  "G179": {
+   "note": "B787 figure: DH 20 ft is the B787 CAT IIIB value (OM-D 4.9.2; A320 there is DH 25 ft). B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content. Do not apply to the A320."
+  },
+  "G180": {
+   "note": "B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content."
+  },
+  "G181": {
+   "note": "B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content. The de-icing bay list is the B787-suitable set."
+  },
+  "G182": {
+   "note": "B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content."
+  },
+  "G183": {
+   "note": "Agrees with FSI 2026-42 Appendix A. B787 station per the briefing: the VIE section names only the B787 (De-icing Bays 'suitable for B787', line 13714) and has no A320 content."
+  },
+  "G203": {
+   "note": "Header category: CAT III. B787 station per the briefing: the ATQ section names only the B787 (OMB NPD-44R1, turn pads, B787-8/-9 stands) and has no A320 content."
+  },
+  "G208": {
+   "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Fleet: the DEL, VIE, LGW and ATQ sections contain only B787 content (B787 stations); the MEL and SYD sections name only the B787. Verify against OM-A CAT II/III approved airports list."
   }
+ }
 }
