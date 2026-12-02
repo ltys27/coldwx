@@ -344,7 +344,11 @@ def build():
         B.append({"k": str(k), "key": key, "title": title, "kind": kind, "nodes": nodes})
 
     simple_branch("Conflicts surfaced (not smoothed over)", "warn", conflicts, "conf")
-    simple_branch("Cross-references and gaps (not in the extracted text)", "gap", xrefs, "xref")
+    # The cross-reference notes are extraction bookkeeping (what was and was not read), not manual content:
+    # they stay in src/ for the record but are not shown in the app.
+    SHOW_XREF = False
+    if SHOW_XREF:
+        simple_branch("Cross-references and gaps (not in the extracted text)", "gap", xrefs, "xref")
     if flagged:
         k += 1
         nodes = []

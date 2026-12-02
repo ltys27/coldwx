@@ -31,8 +31,147 @@
    "D91",
    "E149",
    "B159",
-   "D123"
-  ]
+   "D123",
+   "A135",
+   "H1",
+   "B0",
+   "B2",
+   "B3",
+   "A140",
+   "B77",
+   "G89",
+   "B62",
+   "B7",
+   "D105",
+   "D106",
+   "D107",
+   "D109",
+   "C5",
+   "C6",
+   "C17",
+   "E36",
+   "E61",
+   "E47",
+   "E48",
+   "E52",
+   "E53",
+   "E33",
+   "E68",
+   "B8",
+   "C36",
+   "C52",
+   "C63",
+   "E35",
+   "E4",
+   "E5",
+   "E6",
+   "G213",
+   "G218",
+   "G83",
+   "G85",
+   "G86",
+   "G87",
+   "G88",
+   "F128",
+   "H7",
+   "E135",
+   "E154",
+   "G117",
+   "G120",
+   "G127",
+   "G135",
+   "G114",
+   "G178",
+   "G179",
+   "G180",
+   "G181",
+   "G182",
+   "G183",
+   "G203",
+   "G248",
+   "G93",
+   "C75",
+   "B63",
+   "B64",
+   "F134"
+  ],
+  "scope_review": {
+   "generic policy / training / duty time, not cold weather": [
+    "A135",
+    "H1",
+    "B0",
+    "B2",
+    "B3",
+    "A140",
+    "B77",
+    "G89"
+   ],
+   "EDTO, E190, special ferry procedures": [
+    "B62",
+    "B7",
+    "D105",
+    "D106",
+    "D107",
+    "D109"
+   ],
+   "general limits with no cold-weather content": [
+    "C5",
+    "C6",
+    "C17",
+    "E36",
+    "E61",
+    "E47",
+    "E48",
+    "E52",
+    "E53",
+    "E33",
+    "E68",
+    "B8",
+    "C36",
+    "C52",
+    "C63",
+    "E35",
+    "E4",
+    "E5",
+    "E6",
+    "G213",
+    "G218"
+   ],
+   "general rejected landing / rejected takeoff / go-around guidance": [
+    "G83",
+    "G85",
+    "G86",
+    "G87",
+    "G88",
+    "F128",
+    "H7"
+   ],
+   "heavy rain and non-icing failures": [
+    "E135",
+    "E154"
+   ],
+   "stations that are not A320 cold-weather destinations (wet-runway notes; B787 / E190 stations per the briefing)": [
+    "G117",
+    "G120",
+    "G127",
+    "G135",
+    "G114",
+    "G178",
+    "G179",
+    "G180",
+    "G181",
+    "G182",
+    "G183",
+    "G203"
+   ],
+   "EDTO fuel items, generic lists and non-icing engine items": [
+    "G93",
+    "C75",
+    "B63",
+    "B64",
+    "F134"
+   ]
+  }
  },
  "gap": {
   "_why": "Negative findings and index notes: shown in the cross-references / gaps branch instead of a flight phase",
@@ -991,7 +1130,7 @@
    "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Fleet: the DEL, VIE, LGW and ATQ sections contain only B787 content (B787 stations); the MEL and SYD sections name only the B787. Verify against OM-A CAT II/III approved airports list."
   },
   "A138": {
-   "topic": "Personal documents - validity before the FDP"
+   "topic": "Personal documents - CAT II/III certificate validity"
   },
   "E49": {
    "topic": "Engine oil temperature and pressure limits - A320ceo (9V-TRx)",
@@ -1023,7 +1162,11 @@
    "A124",
    "A125",
    "A127",
-   "H0"
+   "H0",
+   "A129",
+   "A142",
+   "G110",
+   "A138"
   ]
  }
 }

@@ -9,10 +9,10 @@
   "lvo": false
  },
  {
-  "t": "Check personal documents are valid before the FDP and for the whole COP: licences, AR, IR, OPC, OLC, SEP, medical, CAT II/III certificate, recent type experience and route qualifications.",
+  "t": "Check the CAT II/III certificate is valid before the FDP and for the whole COP, along with the other personal documents (licences, AR, IR, OPC, OLC, SEP, medical, recent type experience and route qualifications).",
   "r": "OM-A 5.1.1 §1–2",
   "id": "A138",
-  "lvo": false
+  "lvo": true
  },
  {
   "t": "LVO Certificate of Competence is issued after Low Visibility training once you have: 3 practice autolands on the aircraft (only 1 if the training was in a Level D/VII FFS), 6 manual landings on the aircraft with at least 3 as PF, and 100 hours on type; all within 6 months of completing the training. No LVO training = no takeoff below RVR 400 m.",
@@ -377,7 +377,7 @@
  {
   "t": "Engine oil quantity on the ENG SD page: at or above 11 qt plus estimated consumption (average 0.3 qt/h). FCOM1A adds a check of 16.5 qt when OAT is lower than -30 °C inside a note headed for the NEO; its applicability to these aircraft is not clear from the text.",
   "r": "FCOM LIM-ENG Oil; FCOM1A 2.2.12 c",
-  "id": "E49",
+  "id": "H11",
   "lvo": false,
   "ac": [
    "TRO",
@@ -555,12 +555,6 @@
   "t": "Before Takeoff Contamination Check: in icing conditions on the ground a visual check must be accomplished by a qualified flight crew member. It should be done from the cabin through the windows overlooking the wings within five minutes prior to takeoff (a Commander's PA beforehand is appropriate). The wing should look glossy, smooth and wet. If surfaces are losing their gloss or turning white, or snowflakes stay on the surface without melting, the fluid is not providing protection: takeoff shall not be attempted.",
   "r": "FCOM1A 3.3.2 a–c",
   "id": "C114",
-  "lvo": false
- },
- {
-  "t": "If delays from pushback onward exceed what was planned for the FDP, the flight may continue only after the Commander has consulted all the crew and judged it safe (fatigue, en-route alternates); IOCC will provide the AOC FTL.",
-  "r": "OM-A 7.1.1 §9–10",
-  "id": "B3",
   "lvo": false
  },
  {
@@ -1023,11 +1017,6 @@
   "t": "Moderate or severe icing encountered → make a special air-report, and submit an incident report after the flight. PIREPs to other aircraft may be passed on 123.45 MHz (position, altitude, aircraft type, time, observation).",
   "r": "OM-A 12.25.5 §4–5; OM-A 12.25.6 §3",
   "id": "B70"
- },
- {
-  "t": "EDTO: base the in-flight minimum critical fuel on the actual prevailing conditions. The OFP critical diversion fuel includes an 'icing condition' reserve that may not be required if no icing is forecast.",
-  "r": "OM-A 12.23.12 §7 c",
-  "id": "B64"
  },
  {
   "t": "Keep destination and alternate weather and runway reports under review. If the runway condition has degraded since dispatch, use all reported information to assess it, including how far it may degrade before a stop within the declared distances is no longer possible. If not sure → request a more favourable runway or decide whether a diversion is the better option.",
