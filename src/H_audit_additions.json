@@ -108,5 +108,15 @@
   "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
   "line": 545,
   "note": "Table garbled, verify against PDF: the Type I header is scrambled in the extract (printed as 'Type I Aluminum / Type II Composite') and the Type I values 0:45 / 0:35 appear once in a merged cell, so the OAT range they cover cannot be read from the extract. For the A320 use the aluminium value (FSI para 2.2.1 (5))."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Engine minimum oil quantity - A320ceo (9V-TRx): 11 qt + estimated consumption",
+  "lvo": false,
+  "text": "OIL QUANTITY: Minimum oil quantity 11 qt + estimated consumption. Average estimated consumption = 0.3 qt/h.",
+  "ref": "FCOM LIM-ENG - Oil, Ident LIM-ENG-00020354.0010001 / 10 MAY 21, LIM-ENG P 2/8, pdf-p.5116, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1430,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. The NEO aircraft have a different limit (14 qt, or 16.5 qt): see the next leaf."
  }
 ]

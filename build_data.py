@@ -232,8 +232,9 @@ def leaf(x):
     ac, note = parse_ac(x.get("note") or "")
     if x.get("ac_override"):
         ac = x["ac_override"]
-    # FCTM and QRH (26 MAY 26) predate 9V-TNN / 9V-TNO and never list them: fail open, show the item for those tails
-    if ac and x["ref"].startswith(("FCTM", "QRH", "Referenced from FCTM")) and not {"TNN", "TNO"} & set(ac):
+    # FCTM and QRH (26 MAY 26) predate 9V-TNN / 9V-TNO and never list them. Where a list runs up to 9V-TNM (the newest
+    # tail those revisions know), fail open and show the item for TNN / TNO too; narrower lists are left as printed
+    if ac and x["ref"].startswith(("FCTM", "QRH", "Referenced from FCTM")) and not {"TNN", "TNO"} & set(ac) and "TNM" in ac:
         ac = [r for r in FLEET if r in set(ac) | {"TNN", "TNO"}] + [r for r in ac if r not in FLEET_SET]
         note = (note + " " if note else "") + "9V-TNN and 9V-TNO are not listed anywhere in this manual revision, so this item is shown for them unfiltered."
     if ac and set(FLEET) <= set(ac):
@@ -277,6 +278,11 @@ def merge_variants(leaves):
 def build():
     items = load_items()
     special = lambda x: x["topic"].strip().upper().split()[0].rstrip(":") if x["topic"].strip() else ""
+    # commentary items (conflicts, cross-references) about low visibility subject matter sit behind the LVO box too
+    lv = re.compile(r"\bLVO\b|\bLVP\b|LVTO|low[- ]visibility|\bCAT ?(II|III|2|3)\b|autoland|\bRVR\b|approach ban|take-?off minima", re.I)
+    for x in items:
+        if special(x) in ("CONFLICT", "XREF") and lv.search(x["text"] + " " + x["ref"]):
+            x["lvo"] = True
     conflicts = [x for x in items if special(x) == "CONFLICT"]
     xrefs = [x for x in items if special(x) == "XREF"]
     normal = [x for x in items if special(x) not in ("CONFLICT", "XREF")]

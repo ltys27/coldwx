@@ -1,32 +1,15 @@
 {
  "_about": "Corrections applied on top of the extraction files by build_data.py. Item id = file letter + zero-based index.",
  "lvo_false": {
-  "_why": "General all-weather rules that a crew needs on any cold weather day, not only when LVP is in force",
+  "_why": "Items the extraction tagged LVO that are cold-weather / general content with only a passing mention of low visibility",
   "ids": [
-   "C92",
    "C1",
    "A128",
-   "A114",
-   "A119",
-   "A123",
-   "A126",
-   "A131",
-   "A132",
-   "A133",
-   "A134",
-   "A141",
-   "C21",
-   "C22",
-   "C23",
-   "C24",
-   "C25",
-   "C26",
-   "C30",
    "E180"
   ]
  },
  "drop": {
-  "_why": "Duplicates of another item, or extraction housekeeping notes with no manual content",
+  "_why": "Duplicates of another item, or extraction housekeeping notes with no manual content; volcanic ash / sand / dust and heavy rain procedures (not cold weather or LVO)",
   "ids": [
    "B66",
    "B74",
@@ -43,7 +26,12 @@
    "F146",
    "F164",
    "G239",
-   "G253"
+   "G253",
+   "D90",
+   "D91",
+   "E149",
+   "B159",
+   "D123"
   ]
  },
  "gap": {
@@ -85,58 +73,32 @@
   "A18": {
    "note": "Table garbled in extract, verify against PDF. Figures match the raw text; which cells are merged across CAT IIIB / IIIA / II is inferred from text position only. In particular the Runway Edge Lights restriction ('Day only: Night not allowed') is assumed to apply to all three categories."
   },
-  "A107": {
-   "lvo": false
-  },
-  "A108": {
-   "lvo": false
-  },
+  "A107": {},
+  "A108": {},
   "A110": {
    "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3), so the first (lower) figure of each pair applies to the A320: 200 m (RENL & CLL) and 150 m (RENL & CLL & multiple RVR reporting points). The second figure (250 m / 200 m) is for CAT D aircraft only (NOTE 3; B787 is CAT D). Source does not define 'Centre Line (CL)' as distinct from 'Centre Line Lights (CLL)', and labels RENL as 'Runway End Lights'."
   },
   "A111": {
    "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3): NOTE 3 higher value does not apply to it, and under NOTE 4 it requires TDZ and Mid-point RVR reports. B787 is CAT D."
   },
-  "A114": {
-   "lvo": false
-  },
-  "A119": {
-   "lvo": false
-  },
-  "A120": {
-   "lvo": false
-  },
-  "A121": {
-   "lvo": false
-  },
-  "A122": {
-   "lvo": false
-  },
-  "A123": {
-   "lvo": false
-  },
+  "A114": {},
+  "A119": {},
+  "A120": {},
+  "A121": {},
+  "A122": {},
+  "A123": {},
   "A126": {
-   "lvo": false,
    "topic": "Alternate planning minima table (when not on the chart)"
   },
   "A128": {
    "lvo": false,
    "topic": "Captain as PF: situations where the Captain shall be PF"
   },
-  "A131": {
-   "lvo": false
-  },
-  "A132": {
-   "lvo": false
-  },
-  "A133": {
-   "lvo": false
-  },
-  "A134": {
-   "lvo": false
-  },
+  "A131": {},
+  "A132": {},
+  "A133": {},
+  "A134": {},
   "A141": {
-   "lvo": false,
    "topic": "Runway excursion: management and prevention measures"
   },
   "A158": {
@@ -184,7 +146,6 @@
    "phase": "preflight"
   },
   "B81": {
-   "lvo": false,
    "note": "Printed in the LVTO departure-preparation table, but footnote 3 is the general take-off alternate rule."
   },
   "B87": {
@@ -210,57 +171,23 @@
    "text": "OM-A 12.19 All Weather Operations / Low Visibility Operations (whole section: definitions, operating limitations, crew certification, aircraft status, operational procedures, go-around criteria, call-outs, ATC requirements, approved CAT II/III airports).",
    "ref": "OM-A 12.19.1 to 12.19.13"
   },
-  "C3": {
-   "lvo": false
-  },
-  "C16": {
-   "lvo": false
-  },
-  "C21": {
-   "lvo": false
-  },
-  "C22": {
-   "lvo": false
-  },
-  "C23": {
-   "lvo": false
-  },
-  "C24": {
-   "lvo": false
-  },
-  "C25": {
-   "lvo": false
-  },
-  "C26": {
-   "lvo": false
-  },
-  "C28": {
-   "lvo": false
-  },
-  "C29": {
-   "lvo": false
-  },
-  "C30": {
-   "lvo": false
-  },
-  "C45": {
-   "lvo": false
-  },
-  "C90": {
-   "lvo": false
-  },
-  "C91": {
-   "lvo": false
-  },
-  "C92": {
-   "lvo": false
-  },
-  "C127": {
-   "lvo": false
-  },
-  "C128": {
-   "lvo": false
-  },
+  "C3": {},
+  "C16": {},
+  "C21": {},
+  "C22": {},
+  "C23": {},
+  "C24": {},
+  "C25": {},
+  "C26": {},
+  "C28": {},
+  "C29": {},
+  "C30": {},
+  "C45": {},
+  "C90": {},
+  "C91": {},
+  "C92": {},
+  "C127": {},
+  "C128": {},
   "C35": {
    "note": "Verify vs PDF: in the text extract '30kts' sits between the Dry and Wet rows and the RCAM reference begins between the Wet and Contaminated rows. Dry is 30 kts and Contaminated is per the RCAM; whether Wet is 30 kts (the reading given here) or per the RCAM cannot be settled from the extract."
   },
@@ -385,20 +312,14 @@
    "note": "Applicable to: ALL. The LIM-ICE_RAIN entry (line 1882) only says 'Refer to LIM-AG-SPD Wipers Maximum Operating Speed'."
   },
   "E7": {
-   "lvo": false,
    "note": "Applicable to: 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. F-G/S, MLS, GLS, SLS/LPV lines carry optional-equipment markers in the source."
   },
-  "E8": {
-   "lvo": false
-  },
-  "E9": {
-   "lvo": false
-  },
+  "E8": {},
+  "E9": {},
   "E21": {
    "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO; 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO (same note printed in each of the three airframe blocks). The 9V-TR* wording ends '...If the tower reports a surface wind beyond limitations, only CAT I automatic approach without autoland can be performed.'"
   },
   "E28": {
-   "lvo": false,
    "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO; 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO (identical text repeated in each of the three airframe AUTOMATIC LANDING blocks). The (a)-(d) lettering is added here; the source uses dashes."
   },
   "E29": {
@@ -441,12 +362,8 @@
   "E147": {
    "text": "HYD G + Y SYS LO PR SUMMARY - APPROACH: CAT 2 INOP; SLATS SLOW / FLAPS JAMMED; FOR LDG: FLAP LVR 3; GPWS FLAP MODE: OFF; For flaps extension: SPD SEL: VFE NEXT - 5 kt; When in CONF 3: DECELERATE TO CALCULATED VAPP; When in CONF 3 and VAPP: Stabilize at VAPP before L/G down, to be trimmed for approach; L/G gravity extension: GRVTY GEAR EXTN handcrank: PULL AND TURN (rotate the handle clockwise 3 turns until mechanical stop); L/G LEVER: DOWN; GEAR DOWN: CHECK; Disregard \"USE MANUAL PITCH TRIM\"; MAN TRIM Unusable."
   },
-  "E148": {
-   "lvo": false
-  },
-  "E149": {
-   "lvo": false
-  },
+  "E148": {},
+  "E149": {},
   "E156": {
    "text": "HIGH ENGINE VIBRATION. On ground, during ENG start if N2 VIB > 5: ENG MASTER (affected engine) ... OFF; REQUEST MAINTENANCE ACTION. In all other cases of high N1 or N2 vibrations: ENG PARAMETERS ... CHECK. If icing suspected: A/THR ... OFF; THRUST (one engine at a time) ... IDLE THEN INCREASE N1 > 80 %. Reduce thrust to idle if flight conditions permit. If ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other with approximately 30 s interval. To shed ice, it may be necessary to perform several thrust variations between idle and a thrust compatible with the flight phase. If icing not suspected: If VIB indication(s) amber: THRUST (affected engine) ... REDUCE; if flight conditions permit, reduce thrust to maintain vibration level below the amber threshold. After landing, if vibrations continue: SHUT DOWN ENGINE WHEN POSSIBLE.",
    "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM."
@@ -598,7 +515,6 @@
   },
   "F43": {
    "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - SEATING POSITION AND ADJUSTMENT OF RUDDER PEDALS (Ident PR-NP-SOP-70-00018710.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.197, P 1/2, 25 NOV 24",
-   "lvo": false,
    "note": "Applicable to: ALL."
   },
   "F44": {
@@ -807,7 +723,6 @@
    "note": "Applicable to: ALL."
   },
   "F111": {
-   "lvo": false,
    "note": "Applicable to: ALL. 'Only with the airline authorization' - operator policy not in FCTM (XREF)."
   },
   "F112": {
@@ -888,11 +803,9 @@
    "note": "Applicable to: ALL. REC MAX EO is computed with anti-icing OFF: with anti-ice on, the actual EO ceiling will differ (FCTM gives no correction)."
   },
   "F135": {
-   "lvo": false,
    "note": "Applicable to: ALL. The landing capability (CAT 2 / CAT 3 SINGLE etc.) with one engine out is not stated in the FCTM; see QRH/OPS Required Equipment for CAT2 and CAT3 (XREF)."
   },
   "F136": {
-   "lvo": false,
    "note": "Applicable to: ALL."
   },
   "F137": {
@@ -991,7 +904,6 @@
    "note": "EASA rule text, not Scoot/CAAS policy."
   },
   "G232": {
-   "lvo": false,
    "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, Conversion of visibility to CMV - aeroplanes, p.833 (3 FEB 23)",
    "note": "EASA rule text, not Scoot/CAAS policy."
   },
@@ -1077,6 +989,41 @@
   },
   "G208": {
    "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Fleet: the DEL, VIE, LGW and ATQ sections contain only B787 content (B787 stations); the MEL and SYD sections name only the B787. Verify against OM-A CAT II/III approved airports list."
+  },
+  "A138": {
+   "topic": "Personal documents - validity before the FDP"
+  },
+  "E49": {
+   "topic": "Engine oil temperature and pressure limits - A320ceo (9V-TRx)",
+   "text": "OIL TEMPERATURE: Maximum continuous temperature 155 °C. Maximum transient temperature (15 min) 165 °C. Minimum starting temperature -40 °C. Minimum temperature before IDLE is exceeded -10 °C. Minimum temperature before takeoff 50 °C. MINIMUM OIL PRESSURE: 60 PSI. (Minimum oil quantity: see the oil quantity leaf under Exterior inspection and cockpit preparation.)"
+  },
+  "E51": {
+   "topic": "Engine minimum oil quantity - NEO (9V-NCx / 9V-TNx): 14 qt, or 16.5 qt"
+  },
+  "E50": {
+   "topic": "Engine oil temperature limits - NEO (9V-NCx / 9V-TNx)"
+  },
+  "D0": {
+   "text": "SUPPLEMENTARY PROCEDURES MENU - ADVERSE WEATHER, cold weather entries: [SUP] AIRFRAME DEICING/ANTI-ICING PROCEDURE ON GROUND; [SUP] GROUND OPERATIONS IN COLD WEATHER CONDITIONS; [SUP] ENGINE OPERATIONS ON GROUND IN ICING CONDITIONS; [SUP] MINIMUM SPEED WITH ICE ACCRETION; [SUP] OPERATIONS ON CONTAMINATED AIRPORTS; [SUP] SECURING THE AIRCRAFT FOR COLD SOAK; [SUP] FOR DRAINING WATER PROCEDURE; [SUP] WATER SYSTEM DRAINING.",
+   "note": "Applicable to: ALL. Cold weather entries of the menu only."
   }
+ },
+ "lvo_true": {
+  "_why": "Low-visibility subject matter (LVP, LVTO, CAT II/III, autoland, RVR and visibility minima, approach ban) that must sit behind the LVO box",
+  "ids": [
+   "A130",
+   "A139",
+   "A143",
+   "D108",
+   "G107",
+   "G119",
+   "G204",
+   "A101",
+   "A113",
+   "A124",
+   "A125",
+   "A127",
+   "H0"
+  ]
  }
 }

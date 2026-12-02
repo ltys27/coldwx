@@ -57,7 +57,7 @@
   "t": "Destination forecast must not be below landing minima for the expected approach from 1 h before to 1 h after ETA; if it is, you need 2 destination alternates and carry the higher alternate fuel. A TEMPO or PROB of fog, mist, haze, dust/sand storm or continuous precipitation below minima counts as below minima (it also disqualifies an alternate); TS/RA and showers are transient and do not count.",
   "r": "OM-A 12.24.2 §3 a–d, §4 a, c–d",
   "id": "A124",
-  "lvo": false
+  "lvo": true
  },
  {
   "t": "Read the RCR / SNOWTAM for departure and destination: RWYCC is given per runway third (n/n/n). OM-A: in the RCR the first figure is the first third in the direction of takeoff or landing. In a SNOWTAM the runway is identified by its lower designator (Item C) and the OpRef example counts the thirds from that lower-designator end. Note % coverage, contaminant type and depth per third, any reduced runway length, snow banks, drifting snow and TWY / APRON POOR reports.",
@@ -209,12 +209,14 @@
  {
   "t": "Alternate planning minima when the chart gives none: plan a CAT II/III runway on CAT I minima (RVR or visibility), a CAT I runway on non-precision minima, a non-precision runway on non-precision plus 200 ft / 1 000 m, circling on circling minima; the non-precision figures are ceiling and RVR/visibility.",
   "r": "OM-A 12.24.2 §4 b",
-  "id": "A126"
+  "id": "A126",
+  "lvo": true
  },
  {
   "t": "Departure weather below landing minima at the departure aerodrome: file a Takeoff / Return Alternate within 409 nm (flights not exceeding the EDTO threshold time) or 798 nm (flights exceeding it), forecast above alternate minima from 1 h before to 1 h after ETA. OpRef: nominate and file it with ATC if the prevailing departure weather is below the applicable approach minima.",
   "r": "OM-A 12.24.2 §2 g; OpRef Ch 8 LVTO fn 3",
-  "id": "A123"
+  "id": "A123",
+  "lvo": true
  },
  {
   "t": "Takeoff minima: the chart value or 150 m RVR, whichever is higher (JAR-OPS and Worldwide charts not less than 150 m; all other charts not less than 200 m). The required RVR must be achieved at all relevant reporting points (touchdown, mid-point, roll-out), except that the TDZ RVR can be replaced by the flight crew's assessment from the takeoff position; the governing RVR is the lowest.",
@@ -1344,12 +1346,14 @@
  {
   "t": "Approach ban: do not commence the approach, continue below 1 000 ft (300 m) above aerodrome elevation or enter the Final Approach Segment unless the reported visibility or controlling RVR is at or above minima. FCOM 1A adds: do not continue beyond the outer marker unless the controlling RVR is 'above' the landing minima; the approach is deemed commenced at the outer marker, else the DME height check, else 1 000 ft AGL. Landing is not authorised with aerodrome visibility below 800 m unless RVR is provided.",
   "r": "OM-A 12.27.1 §1, 12.24.2 §1 d; FCOM 1A 1.30.4",
-  "id": "A131"
+  "id": "A131",
+  "lvo": true
  },
  {
   "t": "RVR falls below minima after entering the Final Approach Segment or after passing 1 000 ft above aerodrome elevation → the approach may be continued to DA(H) or MDA(H). The minima themselves are never infringed: no visual reference at the minimum means go-around.",
   "r": "OM-A 12.27.1 §2–3; FCOM 1A 1.30.4",
-  "id": "A132"
+  "id": "A132",
+  "lvo": true
  },
  {
   "t": "Automation: approaches and landings in CAT II/III conditions are completed using autoland. Localizer capture no later than the FAF; fully configured for landing by 1 500 ft AAL. Landing lights should not be used in CAT II/III conditions (reflection from droplets or snow degrades the visual references); brief their use.",
@@ -1922,6 +1926,7 @@
  {
   "t": "Early or untimely FLARE mode on the FMA (RA height may be frozen, AUTOLAND light, RETARD or RA call-outs untimely or missing): go around with TOGA, or disconnect the AP, set both FDs OFF and continue on raw data or external visual references; in actual CAT II/III conditions only the go-around is open.",
   "r": "FCOM 1A 2.18.2 Management of Degraded Navigation; OM-A 12.19.10 §1 Note",
-  "id": "C92"
+  "id": "C92",
+  "lvo": true
  }
 ]
