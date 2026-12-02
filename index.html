@@ -130,12 +130,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .lvosw input{width:20px;height:20px;margin:0;accent-color:var(--lvo);flex:none}
 .lvosw b{font-weight:600}
 .lvosw .st{margin-left:auto;font-family:var(--mono);font-size:.7rem;color:var(--muted);text-align:right}
-body.lvo-on .lvosw{background:var(--lvo-bg);border-color:var(--lvo)}
-body.lvo-on .lvosw b,body.lvo-on .lvosw .st{color:var(--lvo)}
+body.lvo-on .lvosw.lv{background:var(--lvo-bg);border-color:var(--lvo)}
+body.lvo-on .lvosw.lv b,body.lvo-on .lvosw.lv .st{color:var(--lvo)}
+.lvosw.cw input{accent-color:var(--accent)}
+body:not(.cw-off) .lvosw.cw{border-color:var(--accent)}
+body:not(.cw-off) .lvosw.cw b{color:var(--accent)}
+body.cw-off [data-cw],body.cw-off [data-cwsep]{display:none !important}
 body:not(.lvo-on) [data-lvo]{display:none !important}
 .ac-hide{display:none !important}
 .opts{display:flex;gap:4px;flex-wrap:wrap}
-.opts .lvosw{flex:1 1 220px;min-width:0}
+.opts .lvosw{flex:1 1 150px;min-width:0}
 .acsel{flex:1 1 200px;min-width:0;display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:.86rem}
 .acsel b{font-weight:600;white-space:nowrap}
 .acsel select{flex:1 1 auto;min-width:0;font:inherit;font-size:.86rem;padding:5px 6px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg)}
@@ -176,7 +180,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
 <div class="wrap">
   <header>
     <div class="eyebrow" id="eyebrow"></div>
-    <h1>Cold Weather Ops Mind Map <span class="tag lvo" data-lvo style="font-size:.8rem;vertical-align:middle">+ LVO</span></h1>
+    <h1><span data-cw>Cold Weather Ops</span><span data-lvo data-cwsep> + </span><span data-lvo>Low Visibility Ops</span> Mind Map</h1>
     <p class="sub" id="intro"></p>
   </header>
 
@@ -187,7 +191,8 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
       <button type="button" role="tab" data-view="checklist" aria-selected="false">Checklist</button>
     </div>
     <div class="opts">
-      <label class="lvosw" for="lvo"><input type="checkbox" id="lvo"><span><b>Low Visibility Ops</b></span><span class="st" id="lvost"></span></label>
+      <label class="lvosw cw" for="cw"><input type="checkbox" id="cw"><span><b>Cold Weather</b></span><span class="st" id="cwst"></span></label>
+      <label class="lvosw lv" for="lvo"><input type="checkbox" id="lvo"><span><b>Low Visibility Ops</b></span><span class="st" id="lvost"></span></label>
       <label class="acsel" for="ac"><b>Aircraft</b><select id="ac" aria-label="Aircraft"><option value="">All aircraft</option></select></label>
     </div>
   </div>
@@ -196,7 +201,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
     <section class="ck">
       <div class="eyebrow">Checklist</div>
       <h2>Phase by phase, tick as you go</h2>
-      <p class="sub">Ticks are saved on this device. Reset all before the next winter sector. LVO rows appear only while the Low Visibility Ops box is ticked.</p>
+      <p class="sub">Ticks are saved on this device. Reset all before the next sector. Cold weather rows and LVO rows follow the two boxes above: tick either one, or both.</p>
       <div class="ckbar"><div class="prog"><i id="ckprog"></i></div><span id="cktotal" class="offline"></span><button type="button" id="ckreset">Reset all</button></div>
       <div class="phnav" id="ckphnav"></div>
       <div id="cklist"></div>
@@ -214,7 +219,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
   <div class="view" id="view-map">
   <section class="hub" id="hub">
     <div class="eyebrow">Hub</div>
-    <p class="thesis" id="thesis"></p>
+    <p class="thesis" id="thesis" data-cw></p>
     <div class="flow" id="flow"></div>
     <div class="chips" id="chips"></div>
   </section>
@@ -266,15 +271,17 @@ document.getElementById('intro').innerHTML = CW.intro;
 document.getElementById('thesis').innerHTML = CW.thesis;
 document.getElementById('foot').innerHTML = CW.foot;
 const flow = document.getElementById('flow');
-CW.flow.forEach(f=>{ const d=document.createElement('div'); if(f.lvo) d.dataset.lvo='1'; d.innerHTML='<b>'+f.h+'</b>'+f.t; flow.appendChild(d); });
+CW.flow.forEach(f=>{ const d=document.createElement('div'); if(f.lvo) d.dataset.lvo='1'; else d.dataset.cw='1'; d.innerHTML='<b>'+f.h+'</b>'+f.t; flow.appendChild(d); });
 
 let toastTimer=null;
 function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove('show'),3200); }
 // stable key for a timeline step: survives steps being added or removed in a later content build
 function stepKey(x){ let h=0; const str=(x.id||'')+'|'+x.t; for(let i=0;i<str.length;i++){ h=(h*31+str.charCodeAt(i))|0; } return 's'+(x.id||'')+'_'+(h>>>0).toString(36); }
+// a phase with no LVO step is cold-weather-only: hidden while the Cold Weather box is unticked
+(function(){ let ph=null; T.forEach(x=>{ if(x.ph){ ph=x; x.cwOnly=!x.lvo; } else if(x.lvo && ph) ph.cwOnly=false; }); })();
 function phaseNav(el, prefix){
   el.innerHTML='';
-  T.forEach((x,i)=>{ if(!x.ph) return; const a=document.createElement('a'); a.href='#'+prefix+i; a.textContent=x.ph; if(x.lvo) a.dataset.lvo='1';
+  T.forEach((x,i)=>{ if(!x.ph) return; const a=document.createElement('a'); a.href='#'+prefix+i; a.textContent=x.ph; if(x.lvo) a.dataset.lvo='1'; if(x.cwOnly) a.dataset.cw='1';
     a.addEventListener('click',ev=>{ ev.preventDefault(); const t=document.getElementById(prefix+i); if(t) t.scrollIntoView({block:'start'}); }); el.appendChild(a); });
 }
 
@@ -282,9 +289,9 @@ function phaseNav(el, prefix){
 const tlist=document.getElementById('tlist');
 T.forEach((x,i)=>{
   const li=document.createElement('li'); li.id='t'+i;
-  if(x.ph){li.className='ph';li.textContent=x.ph; if(x.lvo) li.dataset.lvo='1';}
+  if(x.ph){li.className='ph';li.textContent=x.ph; if(x.lvo) li.dataset.lvo='1'; if(x.cwOnly) li.dataset.cw='1';}
   else{
-    mark(li,x);
+    mark(li,x); if(!x.lvo) li.dataset.cw='1';
     const s=document.createElement('span');s.className='step';s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):'');li.appendChild(s);
     const r=document.createElement('span');r.className='ref';r.innerHTML=refHtml(x.r);li.appendChild(r);
   }
@@ -322,7 +329,7 @@ function render(nodes){
 }
 // leaf counts follow the LVO switch and the aircraft filter
 const counters=[];
-function recount(){ counters.forEach(c=>{ let n=0; c.tree.querySelectorAll('li').forEach(li=>{ if(li.querySelector(':scope > details')) return; if(li.closest('.ac-hide')) return; if(!lvoOn && li.closest('[data-lvo]')) return; n++; }); c.el.textContent=n+(n===1?' leaf':' leaves'); }); }
+function recount(){ counters.forEach(c=>{ let n=0; c.tree.querySelectorAll('li').forEach(li=>{ if(li.querySelector(':scope > details')) return; if(li.closest('.ac-hide')) return; if(!lvoOn && li.closest('[data-lvo]')) return; if(!cwOn && li.closest('[data-cw]')) return; n++; }); c.el.textContent=n+(n===1?' leaf':' leaves'); }); }
 B.forEach(b=>{
   const d = document.createElement('details'); d.className='branch'; d.id='b'+b.k; if(b.kind) d.dataset.kind=b.kind; if(b.lvo) d.dataset.lvo='1';
   const s = document.createElement('summary');
@@ -336,6 +343,10 @@ B.forEach(b=>{
   a.addEventListener('click',()=>{d.open=true;});
   chips.appendChild(a);
 });
+
+// cold-weather-only parts of the Map: not LVO and holding no LVO item (a cold weather heading that holds LVO leaves stays as context)
+document.querySelectorAll('#branches li, #branches details.branch').forEach(el=>{ if(!el.closest('[data-lvo]') && !el.querySelector('[data-lvo]')) el.dataset.cw='1'; });
+[...chips.children].forEach((a,i)=>{ const d=document.getElementById('b'+B[i].k); if(d && d.dataset.cw) a.dataset.cw='1'; });
 
 function setAll(open){document.querySelectorAll('#branches details').forEach(d=>d.open=open);}
 document.getElementById('openAll').addEventListener('click',()=>setAll(true));
@@ -353,25 +364,35 @@ function runFilter(){
     const ref = l.querySelector(':scope > .ref, :scope > details > .ref');
     const txt = ((direct?direct.textContent:'')+' '+(ref?ref.textContent:'')).toLowerCase();
     if(txt.includes(v)){
-      if(!l.closest('.ac-hide') && (lvoOn || !l.closest('[data-lvo]'))) hits++;
+      if(!l.closest('.ac-hide') && (lvoOn || !l.closest('[data-lvo]')) && (cwOn || !l.closest('[data-cw]'))) hits++;
       let e=l; while(e && e!==branches){ if(e.tagName==='LI') e.classList.remove('hiddenli'); if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
       l.querySelectorAll('li').forEach(x=>x.classList.remove('hiddenli'));
     }
   });
-  qinfo.textContent = hits ? hits+(hits===1?' match':' matches')+(lvoOn?'':' (LVO items are not searched while the box is unticked)') : 'No matches'+(lvoOn?'':' in the cold weather content. Tick Low Visibility Ops to search the LVO items too.');
+  const part = lvoOn&&cwOn ? '' : (lvoOn ? 'LVO' : 'cold weather');
+  qinfo.textContent = hits ? hits+(hits===1?' match':' matches')+(part?' (only the '+part+' content is searched; tick both boxes to search everything)':'') : 'No matches'+(part?' in the '+part+' content. Tick both boxes to search everything.':'');
 }
 q.addEventListener('input',runFilter);
 
 // ---- LVO switch ----
 const LVOKEY='coldwx-lvo';
 const lvoBox=document.getElementById('lvo'), lvoSt=document.getElementById('lvost');
+const CWKEY='coldwx-cw';
+const cwBox=document.getElementById('cw'), cwSt=document.getElementById('cwst');
 let lvoOn=false; try{lvoOn=localStorage.getItem(LVOKEY)==='1';}catch(e){}
+let cwOn=true; try{cwOn=localStorage.getItem(CWKEY)!=='0';}catch(e){}
+if(!cwOn && !lvoOn) cwOn=true;
+function saveScope(){ try{localStorage.setItem(LVOKEY,lvoOn?'1':'0'); localStorage.setItem(CWKEY,cwOn?'1':'0');}catch(e){} }
 function applyLvo(){
   document.body.classList.toggle('lvo-on',lvoOn); lvoBox.checked=lvoOn;
-  lvoSt.textContent = lvoOn ? 'LVP / LVTO / CAT II-III shown' : 'cold weather only';
+  document.body.classList.toggle('cw-off',!cwOn); cwBox.checked=cwOn;
+  lvoSt.textContent = lvoOn ? (cwOn ? 'LVP / LVTO / CAT II-III shown' : 'LVO only') : 'hidden';
+  cwSt.textContent = cwOn ? (lvoOn ? 'shown' : 'cold weather only') : 'hidden';
   recount(); renderCk(); if(q.value.trim()) runFilter();
 }
-lvoBox.addEventListener('change',()=>{ lvoOn=lvoBox.checked; try{localStorage.setItem(LVOKEY,lvoOn?'1':'0');}catch(e){} applyLvo(); });
+// one of the two boxes is always ticked: unticking the last one switches the other on
+lvoBox.addEventListener('change',()=>{ lvoOn=lvoBox.checked; if(!lvoOn && !cwOn){ cwOn=true; toast('Cold Weather switched back on: one of the two boxes stays ticked.'); } saveScope(); applyLvo(); });
+cwBox.addEventListener('change',()=>{ cwOn=cwBox.checked; if(!cwOn && !lvoOn){ lvoOn=true; toast('Low Visibility Ops switched on: one of the two boxes stays ticked.'); } saveScope(); applyLvo(); });
 
 // ---- Aircraft filter ----
 const ACKEY='coldwx-ac';
@@ -391,7 +412,8 @@ acSel.addEventListener('change',()=>{ acReg=acSel.value; try{localStorage.setIte
 function jumpTo(id){
   const el=document.getElementById(id); if(!el) return;
   // an LVO target switches the overlay on so the node is visible
-  if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; try{localStorage.setItem(LVOKEY,'1');}catch(e){} applyLvo(); toast('Low Visibility Ops switched on to show this item. Untick the box to go back to cold weather only.'); }
+  if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; saveScope(); applyLvo(); toast('Low Visibility Ops switched on to show this item. Untick the box to go back to cold weather only.'); }
+  else if(!cwOn && el.closest('[data-cw]')){ cwOn=true; saveScope(); applyLvo(); toast('Cold Weather switched on to show this item. Untick the box to go back to LVO only.'); }
   const v=el.closest('.view'); if(v) showView(v.id.slice(5));
   let e=el; while(e){ if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
   const d=el.querySelector(':scope > details'); if(d) d.open=true;
@@ -445,7 +467,7 @@ function renderCk(){
       const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const keys=phaseKeys=[]; rb.addEventListener('click',()=>{keys.forEach(k=>delete ck[k]); ckSave(); renderCk();}); h.appendChild(rb);
       cklist.appendChild(h); return;
     }
-    if((x.lvo && !lvoOn) || !acOk(x)) return;
+    if((x.lvo && !lvoOn) || (!x.lvo && !cwOn) || !acOk(x)) return;
     const key=stepKey(x); if(phaseKeys) phaseKeys.push(key);
     const lab=document.createElement('label'); lab.className=ck[key]?'done':''; lab.htmlFor='ck-'+i; lab.id='row-t'+i; mark(lab,x);
     const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+i; inp.checked=!!ck[key];
