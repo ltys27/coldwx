@@ -1,0 +1,1552 @@
+[
+ {
+  "phase": "policy",
+  "topic": "Clean wing concept - effect of ice on wing performance",
+  "lvo": false,
+  "text": "Aircraft performance is certified on the basis of a clean wing. Ice accretion affects wing performance. When the wing is clean, the airflow smoothly follows the shape of the wing. When the wing is covered with ice, the airflow separates from the wing when the Angle-Of-Attack (AOA) increases. Therefore, the maximum lift-coefficient is reduced. As a result, the aircraft may stall at a lower AOA, and the drag may increase.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - GENERAL (Ident PR-NP-SP-10-10-1-00019322.0001001 / 05 JUN 18, Applicable to ALL). pdf-p.353, P 1/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4512
+ },
+ {
+  "phase": "preflight",
+  "topic": "Cold-soaked wing - ice/frost with OAT above 0 C; underwing frost limit",
+  "lvo": false,
+  "text": "The flight crew must keep in mind that the wing temperature of the aircraft may be significantly lower than 0 °C, after a flight at high altitude and low temperature, even if the Outside Air Temperature (OAT) is higher than 0 °C. In such cases, humidity or rain will cause ice accretion on the upper wing, and light frost under the wing (only 3 mm of frost on the under side of the wing tank area is acceptable).",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - GENERAL (Ident ...00019322.0001001 / 05 JUN 18). pdf-p.353, P 1/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4517
+ },
+ {
+  "phase": "preflight",
+  "topic": "Ice ridges on nose fuselage - unreliable air data at takeoff/climb",
+  "lvo": false,
+  "text": "Ice accretion on the lower part of the nose fuselage may also affect the Static, Pitot and AOA probes. If ice ridges build up on the skin of the aircraft, it may impact the aerodynamic flow in front of the Static, Pitot and AOA probes. As a result, the flight crew may observe unreliable air data during the takeoff and climb phases.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - GENERAL (Ident ...00019322.0001001 / 05 JUN 18). pdf-p.353, P 1/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4522,
+  "note": "See also PR-AEP-MISC 'Stall warning at liftoff' (spurious stall warnings: ice ridges degrading pitot and AOA)."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior inspection - Captain decides on de-icing/anti-icing",
+  "lvo": false,
+  "text": "When icing conditions on ground are encountered, and/or when ice accretion is suspected, the Captain should determine, on the basis of the exterior inspection, if the aircraft requires ground deicing/anti-icing treatment. This visual inspection must take into account all vital parts of the aircraft, and must be performed from locations that offer a clear view of these parts.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - EXTERIOR INSPECTION (Ident ...00016317.0002001 / 20 MAR 17, Applicable to ALL). pdf-p.353, P 1/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4531
+ },
+ {
+  "phase": "preflight",
+  "topic": "Cockpit preparation in very cold weather",
+  "lvo": false,
+  "text": "The following systems may be affected in very cold weather: - The EFIS/ECAM (when the cockpit temperature is very low); - The IRS alignment (may take longer than usual, up to 15 min). The probe and window heating may be used on ground.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - COCKPIT PREPARATION (Ident ...00019323.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.353, P 1/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4540
+ },
+ {
+  "phase": "deice",
+  "topic": "De-icing/anti-icing fluid - purpose",
+  "lvo": false,
+  "text": "Deicing/anti-icing fluids must be able to remove ice and to prevent its accumulation on aircraft surfaces until the beginning of the takeoff. In addition, the fluids must flow off the surfaces of the aircraft during takeoff, in order not to degrade takeoff performance.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - DE-ICING/ANTI-ICING FLUID",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4551
+ },
+ {
+  "phase": "deice",
+  "topic": "Fluid types - Type 1 vs Type 2, 3, 4",
+  "lvo": false,
+  "text": "Several types of fluids can be used. These fluids have different characteristics. Type 1: Low viscosity; Limited hold-over time; Used mainly for de-icing. Type 2, 3, 4: High viscosity; Longer hold-over time; Used for de-icing and anti-icing.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - DE-ICING/ANTI-ICING FLUID (table)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4554,
+  "note": "Two-column table reconstructed from the extract; rows unambiguous."
+ },
+ {
+  "phase": "deice",
+  "topic": "Holdover time - start and use of tables",
+  "lvo": false,
+  "text": "The holdover time starts from the beginning of the application of the fluid, and depends on the type of fluid, and on the nature and severity of precipitation. The flight crew should refer to applicable tables as guidelines. These tables must be used in conjunction with the pre-takeoff check.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - DE-ICING/ANTI-ICING FLUID",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4560,
+  "note": "The holdover tables themselves are not in the FCTM (see XREF)."
+ },
+ {
+  "phase": "deice",
+  "topic": "One-step procedure",
+  "lvo": false,
+  "text": "Depending upon the severity of the weather, de-icing/anti-icing procedure must be applied either: In one step, via the single application of heated and diluted deicing/anti-icing fluid: This procedure provides a short holdover time, and should be used in low moisture conditions only. The holdover time starts from the beginning of the application of the fluid.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - DE-ICING/ANTI-ICING FLUID",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4563
+ },
+ {
+  "phase": "deice",
+  "topic": "Two-step procedure",
+  "lvo": false,
+  "text": "[Or] In two steps, by first applying the heated deicing fluid, then by applying a protective anti-icing fluid: These two sprays must be applied consecutively. The holdover time starts from the beginning of the application of the second fluid.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - DE-ICING/ANTI-ICING FLUID",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4567
+ },
+ {
+  "phase": "deice",
+  "topic": "De-icing/anti-icing procedures - reference",
+  "lvo": false,
+  "text": "PROCEDURES: Refer to FCOM/PRO-NOR-SUP-ADVWXR Before Fluid Spraying.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - AIRCRAFT DEICING/ANTI-ICING ON GROUND (Ident ...00016318.0002001 / 05 MAR 19, Applicable to ALL). pdf-p.354, P 2/8, 21 MAY 25 - PROCEDURES",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4570,
+  "note": "FCTM gives no fluid-spraying steps itself; procedure is in FCOM."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi-out on contaminated taxiways - speed limit and distraction",
+  "lvo": false,
+  "text": "On contaminated taxiways, the taxi speed should be limited to 10 kt, and any action that could distract the flight crew during taxiing should be delayed until the aircraft is stopped.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-OUT (Ident ...00016320.0002001 / 02 MAY 24, Applicable to ALL). pdf-p.354-355, P 2/8-3/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4577
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi-out - antiskid, engine anti-ice idle thrust, tiller, differential braking",
+  "lvo": false,
+  "text": "The following factors should be taken into account: - At speeds below 20 kt: Antiskid deactivates. - Engine anti-ice increases ground idle thrust. - To minimize the risk of skidding during turns: Avoid large tiller inputs. - On slippery taxiways: It may be more effective to use differential braking and/or thrust, instead of nosewheel steering.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-OUT (Ident ...00016320.0002001 / 02 MAY 24, Applicable to ALL). pdf-p.354-355, P 2/8-3/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4579
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi-out on slush/snow - delay flap selection; Taxi checklist at holding point",
+  "lvo": false,
+  "text": "On slush-covered, or snow-covered, taxiways: Flap selection should be delayed until reaching the holding point, in order to avoid contaminating the flap/slat actuation mechanism. When reaching the holding point: The Taxi checklist must be performed.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-OUT (Ident ...00016320.0002001 / 02 MAY 24, Applicable to ALL). pdf-p.354-355, P 2/8-3/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4587
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi-out - distance from preceding aircraft",
+  "lvo": false,
+  "text": "The flight crew must maintain the aircraft at an appropriate distance from the aircraft in front.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-OUT (Ident ...00016320.0002001 / 02 MAY 24, Applicable to ALL). pdf-p.354-355, P 2/8-3/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4590
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi-out in icing conditions - periodic thrust increase to shed fan ice",
+  "lvo": false,
+  "text": "In icing conditions: When holding on ground for extended periods of time, or if engine vibration occurs, thrust should be increased periodically, and immediately before takeoff, to shed any ice from the fan blades. For more details about this procedure, Refer to FCOM/PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-OUT (Ident ...00016320.0002001 / 02 MAY 24, Applicable to ALL). pdf-p.354-355, P 2/8-3/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4591,
+  "note": "FCTM gives no N1 value or time interval; these are in the FCOM procedure (XREF)."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminated runway - FLEX prohibited, derated thrust permitted",
+  "lvo": false,
+  "text": "TAKEOFF PERFORMANCES: The use of FLEX thrust for takeoff on contaminated runways is prohibited. However, derated takeoff thrust may be used, as required, in order to optimize aircraft performance. When available, a derated takeoff thrust results in lower minimum control speeds and, therefore, in a lower V1. A reduction in the minimum control speeds can sometimes enhance takeoff performance.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF PERFORMANCES",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4602,
+  "note": "Derated takeoff is an option ('When available')."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Anti-ice performance penalty",
+  "lvo": false,
+  "text": "If anti-ice is used, the flight crew must apply the applicable performance penalty.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF PERFORMANCES",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4607
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Slush / standing water / deep snow - performance effect and flap setting",
+  "lvo": false,
+  "text": "Slush, standing water, or deep snow reduces the aircraft takeoff performance because of increased rolling resistance and the reduction in tire-to-ground friction. A higher flap setting increases the runway limited takeoff weight, but reduces second the segment limited takeoff weight.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF PERFORMANCES",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4608,
+  "note": "Source wording 'reduces second the segment limited takeoff weight' is a typo in the manual (i.e. the second segment limited takeoff weight)."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Before line-up - airframe free of ice or snow",
+  "lvo": false,
+  "text": "TAKEOFF ROLL: Before the aircraft lines up on the runway for takeoff, the flight crew must ensure that the airframe has no ice or snow.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF ROLL",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4613
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Thrust application and directional control on contaminated runway",
+  "lvo": false,
+  "text": "Then, before applying thrust, the Captain should ensure that the nosewheel is straight. If there is a tendency to deviate from the runway centerline, this tendency must be neutralized immediately, via rudder pedal steering, not via the tiller. On contaminated runways, the flight crew should ensure that engine thrust advances symmetrically to help minimize potential problems with directional control.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF ROLL",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4615
+ },
+ {
+  "phase": "takeoff",
+  "topic": "RTO on contaminated runway",
+  "lvo": false,
+  "text": "The flight crew should keep in mind that a RTO is a potentially hazardous manoeuvre on contaminated runways. If a RTO must be performed, the flight crew should maintain directional control with the rudder and small inputs to the nose wheel. If necessary, the flight crew should use differential braking in order to realign with the runway centerline, when stopping distance permits.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAKEOFF (Ident ...00016321.0002001 / 12 MAY 25, Applicable to ALL). pdf-p.355, P 3/8, 21 MAY 25 - TAKEOFF ROLL",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4620
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Climb/descent - engine anti-ice use",
+  "lvo": false,
+  "text": "CLIMB/DESCENT: Whenever icing conditions are encountered or expected, the engine anti-ice should be turned on. Although the TAT before entering clouds may not require engine anti-ice, flight crews should be aware that the TAT often decreases significantly, when entering clouds. If the recommended anti-ice procedures are not performed, engine stall, over-temperature, or engine damage may occur.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - CLIMB/DESCENT",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4632
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Climb/descent - wing anti-ice use",
+  "lvo": false,
+  "text": "Wing anti-ice should be turned on, if either severe ice accretion is expected, or if there is any indication of icing on the airframe.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - CLIMB/DESCENT",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4637
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Holding in icing conditions - clean configuration",
+  "lvo": false,
+  "text": "HOLDING: If holding is performed in icing conditions, the flight crew should maintain clean configuration. This is because prolonged flight in icing conditions with the slats extended should be avoided.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - HOLDING",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4640
+ },
+ {
+  "phase": "approach",
+  "topic": "Ice accretion - increase approach speed",
+  "lvo": false,
+  "text": "APPROACH - ICE ACCRETION: If significant ice accretion develops on parts of the wing, the aircraft speed must be increased (Refer to FCOM/PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion).",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - ICE ACCRETION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4644,
+  "note": "Speed increments are not in the FCTM; see FCOM (XREF)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather altimetry - ADIRS barometric indications",
+  "lvo": false,
+  "text": "BAROMETER INDICATIONS: In cold weather, the atmosphere differs from the ISA conditions. The parameters that the ADIRS computes are barometric and ISA-referenced. When the atmosphere differs from the ISA conditions, the altitude and FPA computed by the ADIRS, and the associated indications on PFD (altitude, VDEV, etc.) are not accurate. Note: The ADIRS computes the FPA from inertial data and barometric altitude. When the temperature is lower than ISA: - The true altitude of the aircraft is lower than the altitude that the ADIRS computes; - The FPA that the aircraft actually flies, is less steep than the FPA that the ADIRS computes. If appropriate, the flight crew should therefore apply corrections on the altitudes and on the FPA (in vertical selected FPA mode), and they should be vigilant on the parameters that are displayed.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - BAROMETER INDICATIONS",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4647
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather altitude correction table",
+  "lvo": false,
+  "text": "Altitude Correction: The flight crew should consider to correct the target altitudes, by adding the values that are indicated in the table below.\nCorrections to be Added (ft), by Height (ft) vs Airport Temperature (°C):\nHeight 500 ft: -10 °C = 50 | -20 °C = 70 | -30 °C = 100\nHeight 1 000 ft: -10 °C = 100 | -20 °C = 140 | -30 °C = 190\nHeight 2 000 ft: -10 °C = 200 | -20 °C = 280 | -30 °C = 380\nHeight 3 000 ft: -10 °C = 290 | -20 °C = 420 | -30 °C = 570\nHeight 4 000 ft: -10 °C = 390 | -20 °C = 570 | -30 °C = 760\nHeight 5 000 ft: -10 °C = 490 | -20 °C = 710 | -30 °C = 950",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - BAROMETER INDICATIONS - Altitude Correction (table on pdf-p.357, P 5/8)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4658,
+  "note": "Table rows unambiguous in the extract. Only three temperature columns (-10, -20, -30 °C) are given in the FCTM."
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather altitude correction - basis, rule of thumb and where to apply",
+  "lvo": false,
+  "text": "These values are calculated for an aerodrome at sea level, and are therefore conservative when applied at a higher altitude aerodrome. For aerodromes at sea level, these corrections corresponds approximately to 4 x Delta ISA x Height (ft)/1000. The correction depends on the airport temperature, and on the height above the airport. This correction has to be added to the indicated altitude. Along the Approach and Missed Approach, the flight crew should consider to apply the altitude corrections on the relevant minimum altitudes (all including FAF, Step-down altitudes, minima), and on the altitude for the altitude/distance check. For Non Precision Approach in vertical managed mode, refer to the Approach guidance management section.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - Altitude Correction. pdf-p.357, P 5/8",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4673,
+  "note": "'Approach guidance management section' = PR-NP-SOP-190-GUI (FLS and FINAL APP cold weather paragraphs, extracted separately below)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather FPA correction (selected FPA)",
+  "lvo": false,
+  "text": "FPA Correction: When the temperature is lower than ISA, the FPA that the aircraft actually flies is less steep than the FPA that the ADIRS (ISA referenced) computes. In vertical selected mode FPA, to correct the FPA for this ISA deviation effect, the flight crew should select on the FCU a FPA slightly different from the FPA that the aircraft needs to fly. In any case, the check \"altitude (corrected in temperature) versus distance\" remains the reference.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - FPA Correction. pdf-p.357, P 5/8",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4683,
+  "note": "No numeric FPA correction value is given in the text."
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather - impact on PFD indications; worked example",
+  "lvo": false,
+  "text": "Impact on the indications: The barometric indications on PFD, namely the altitude and the VDEV are not corrected in temperature and are therefore not accurate. EXAMPLE: Airport outside temperature -20 °C ; Delta ISA = -35 °C. Approach: FAF at 3 000 ft ; Final descent slope 3 °.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - IN FLIGHT (Ident ...00016322.0002001 / 05 MAY 22, Applicable to ALL). pdf-p.356-357, P 4/8-5/8, 21 MAY 25 - APPROACH - Impact on the indications / Example. pdf-p.357, P 5/8",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4690,
+  "note": "The example is a figure in the PDF; only its header data survived in the text extract. Verify the worked values against the PDF."
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing on slippery runways - general",
+  "lvo": false,
+  "text": "The flight crew should avoid landing on slippery runways, particularly if the antiskid is inoperative. However, if it is not possible to avoid such landings, the following factors (linked to operations on contaminated runways) should be considered: - Braking action - Directional control.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4702
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway - braking action and landing distances",
+  "lvo": false,
+  "text": "BRAKING ACTION: The presence of fluid contaminants on the runway has an adverse effect on braking performance, because it reduces the friction between the tires and the surface of the runway. It also creates a layer of fluid between the tires and the runway surface, and reduces the contact area. The landing distances provide a good assessment of the real landing distances for specific levels of contamination.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - BRAKING ACTION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4708
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway - touchdown and reverser technique",
+  "lvo": false,
+  "text": "After a brief flare a firm touchdown should be made, and REV MAX should be selected as soon as the main landing gear is on ground. Using reversers on a runway that is contaminated with dry snow may reduce visibility, particularly at low speeds. In such cases, reverse thrust should be reduced to idle, if applicable. If necessary, REV MAX can be used until the aircraft is fully stopped.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - BRAKING ACTION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4713
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway - autobrake MED, DECEL light, uneven contamination",
+  "lvo": false,
+  "text": "The use of MED autobrake mode is recommended, when landing on an evenly contaminated runway. It is possible that the DECEL light on the AUTO BRK panel will not come on, as the predetermined deceleration may not be achieved. This does not mean that the autobrake is not working. In the case of uneven contamination on a wet or contaminated runway, the autobrake may laterally destabilize the aircraft. If this occurs, consider deselecting the autobrake.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - BRAKING ACTION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4718
+ },
+ {
+  "phase": "landing",
+  "topic": "Typical Landing Distance Factors Versus Runway Condition (figure)",
+  "lvo": false,
+  "text": "Figure title only: 'Typical Landing Distance Factors Versus Runway Condition'. The graphic content did not survive the text extract.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - BRAKING ACTION, figure on pdf-p.359, P 7/8",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4726,
+  "note": "Figure not extractable - verify against PDF."
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway - directional control during rollout",
+  "lvo": false,
+  "text": "DIRECTIONAL CONTROL: During rollout, the sidestick must be centered. This prevents asymmetric wheel loading, that results in asymmetric braking and increases the weathercock tendency of the aircraft. The flight crew should maintain directional control with the rudder as long as possible. When required, differential braking must be applied by completely releasing the pedal on the side that is opposite to the expected direction of the turn. This is because, on a slippery runway, the same braking effect may be produced by a full or half-deflection of the pedal.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - DIRECTIONAL CONTROL",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4729
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway with crosswind - causes of directional control problems",
+  "lvo": false,
+  "text": "Landing on a contaminated runway in crosswind requires careful consideration. In such a case, directional control problems are caused by two different factors: - If the aircraft touches down with some crab and the reverse thrust is selected, the side force component of reverse adds to the crosswind component and causes the aircraft to drift to the downwind side of the runway. - As the braking efficiency increases, the cornering force of the main wheels decreases. This adds to any problems there may be with directional control.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - DIRECTIONAL CONTROL",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4735
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway with crosswind - recovery of directional control",
+  "lvo": false,
+  "text": "If there is a problem with directional control: - Reverse thrust should be set to idle, in order to reduce the reverse thrust side-force component. - The brakes should be released, in order to increase the cornering force. - The pilot should return to the runway centerline, reselect reverse thrust, and resume braking (Refer to PR-NP-SOP-250 Rollout).",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - LANDING (Ident ...00016323.0002001 / 25 JUL 17, Applicable to ALL). pdf-p.358-360, P 6/8-8/8, 21 MAY 25 - DIRECTIONAL CONTROL. pdf-p.360, P 8/8",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4744
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Taxi-in - do not retract flaps/slats; inspection at gate",
+  "lvo": false,
+  "text": "During taxi-in, after landing, the flaps/slats should not be retracted. This is because retraction could cause damage, by crushing any ice that is in the slots of the slats. When the aircraft arrives at the gate, and the engines are stopped, a visual inspection should be performed to check that the slats/flaps areas are free of contamination. They may then be retracted, with the electric pumps.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-IN (Ident ...00016324.0002001 / 20 MAR 17, Applicable to ALL). pdf-p.360, P 8/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4755
+ },
+ {
+  "phase": "parking",
+  "topic": "Parking in extreme cold - cold soak protection",
+  "lvo": false,
+  "text": "At the end of the flight at parking, in extreme cold conditions, cold soak protection is requested when a longer stop over is expected.",
+  "ref": "FCTM PR-NP-SP-10-10-1 Supplementary Procedures - Adverse Weather - Cold Weather Operations and Icing Conditions - TAXI-IN (Ident ...00016324.0002001 / 20 MAR 17, Applicable to ALL). pdf-p.360, P 8/8, 21 MAY 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4759,
+  "note": "FCTM gives no cold soak procedure or time/temperature thresholds; these would be in FCOM PRO-NOR-SUP-ADVWXR (not referenced explicitly here)."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Performance data crosscheck includes ANTI-ICE",
+  "lvo": false,
+  "text": "CONTENT OF A PERFORMANCE DATA CROSSCHECK: When SOPs request a crosscheck of performance data, the flight crew must verify all of the following values: Runway identification; Takeoff shift; V speeds (V1, VR, V2); Green Dot speed; Takeoff thrust (TOGA, FLEX, DERATED); FLAPS; THS; PACKS; ANTI-ICE; EO ACCEL ALT.",
+  "ref": "FCTM PR-NP-SOP-40 Preliminary Cockpit Preparation - PRELIMINARY TAKEOFF PERFORMANCE COMPUTATION (Ident PR-NP-SOP-40-00021838.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.189-190, P 3/4-4/4, 25 NOV 24",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 233
+ },
+ {
+  "phase": "preflight",
+  "topic": "Takeoff data recomputation on runway condition degradation",
+  "lvo": false,
+  "text": "The takeoff conditions may change before engine start due to one of the following reasons: - The final loadsheet is different from the preliminary loadsheet, or - A change affects the performance computation (e.g. runway condition degradation, intersection or runway change, etc.). In the above-mentioned cases, the flight crew must update the takeoff data, and they independently compute again the performance data. After this new double computation, the PF enters the revised takeoff data in the FMS PERF page, then the PM crosschecks the takeoff performance data (PM compares the FMS PERF page with the EFB takeoff performance application).",
+  "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - TAKEOFF DATA (Ident PR-NP-SOP-70-00016299.0001001 / 13 NOV 24, Applicable to ALL)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 400,
+  "note": "Page stamp not captured for this passage."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Seating / eye position - importance during LVP",
+  "lvo": true,
+  "text": "To achieve a correct seating position, the aircraft is fitted with an eye-position indicator on the centre windscreen post. The eye-position indicator has two balls on it. When the balls are superimposed on each other, they indicate that the pilot's eyes are in the correct position. The flight crew should not sit too low, to avoid increasing the cockpit cut-off angle, therefore reducing the visual segment. During Low Visibility Procedures (LVP), it is important that the pilot's eyes are positioned correctly, in order to maximize the visual segment, and consequently, increase the possibility of achieving the appropriate visual reference for landing as early as possible.",
+  "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - SEATING POSITION AND ADJUSTMENT OF RUDDER PEDALS (Ident PR-NP-SOP-70-00018710.0001001 / 20 MAR 17, Applicable to ALL)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 415,
+  "note": "Page stamp not captured for this passage."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start checklist - ANTI ICE line",
+  "lvo": false,
+  "text": "AFTER START checklist: ANTI ICE .... ____ The PF checks the WING ANTI ICE pb and ENG 1(2) ANTI ICE pb on the ANTI ICE overhead panel. The PF announces \"OFF\" or \"Engines ON\" or \"Engines ON Wings ON\".",
+  "ref": "FCTM PR-NP-CL Normal Checklists - AFTER START (Ident PR-NP-CL-00024953.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.343, P 3/12, 20 AUG 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4196,
+  "note": "The Cold Weather block (PR-NP-SP-10-10-1) contains NO 'After Start' sub-section in this FCTM revision: it goes from de-icing/anti-icing on ground straight to Taxi-out."
+ },
+ {
+  "phase": "taxi",
+  "topic": "One engine taxi at departure - not permitted in icing conditions",
+  "lvo": false,
+  "text": "One engine taxi is not permitted in icing conditions with OAT at +3 °C (37 °F) or below (due to ice accretion and the required engine acceleration during the ice shedding procedure). Some operational conditions may prevent, or make difficult one engine taxi, e.g.: Positive slope (i.e. uphill); Slippery taxiway; High aircraft gross weight (slow or short-radius turns in the direction of the operating engine may not be possible at high gross weight). One engine taxi is not recommended in the case of crossing an active runway.",
+  "ref": "FCTM PR-NP-SOP-105 ONE ENGINE TAXI AT DEPARTURE (Ident PR-NP-SOP-105-00028191.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.209, P 1/2, 25 NOV 24",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 658
+ },
+ {
+  "phase": "after_landing",
+  "topic": "One engine taxi at arrival - not permitted in icing conditions",
+  "lvo": false,
+  "text": "One engine taxi is not permitted in icing conditions with OAT at +3 °C (37 °F) or below (due to ice accretion and the required engine acceleration during the ice shedding procedure). Conditions that may prevent or make difficult one engine taxi include: Positive slope (i.e. uphill); Slippery taxiway; High aircraft gross weight. One engine taxi is not recommended in the case of crossing an active runway.",
+  "ref": "FCTM PR-NP-SOP-275 ONE ENGINE TAXI AT ARRIVAL (Ident PR-NP-SOP-275-00026862.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.337, P 1/2, 25 NOV 24",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4075
+ },
+ {
+  "phase": "taxi",
+  "topic": "180 degree turn on wet or contaminated runway",
+  "lvo": false,
+  "text": "Note: If the runway is wet or contaminated, the aircraft may skid, particularly on painted parts of the runway. The flight crew should consider additional margin when the runway is wet or contaminated. [Normal technique:] Maintain a ground speed between 5 kt and 8 kt during the entire maneuver. Note: On wet or contaminated runway, it is recommended to maintain a speed of 5 kt during the entire maneuver. (Same note for PF in the left seat (CM1) and in the right seat (CM2).) For the minimum runway width, Refer to FCOM/DSC-20-30 180 degrees Turn on Runway.",
+  "ref": "FCTM PR-NP-SOP-100 Taxi - 180 DEGREES TURN ON RUNWAY (Ident PR-NP-SOP-100-00021675.0001001 / 06 JUN 17, Applicable to ALL). pdf-p.203-206, P 5/10-8/10, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 584
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Low visibility takeoff - visual cues and PFD yaw bar",
+  "lvo": true,
+  "text": "In case of low visibility takeoff, visual cues are primary means to track the runway centerline. The PFD yaw bar provides an assistance in case of expected fog patches if ILS available.",
+  "ref": "FCTM PR-NP-SOP-120 Takeoff - takeoff roll paragraph immediately before ROTATION (Ident PR-NP-SOP-120-00018793.0001001 / 27 FEB 18)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 802,
+  "note": "This is the only LVTO statement found in the three FCTM files. Section title/Ident of the takeoff-roll paragraph itself and the page stamp were not captured; the Ident quoted is that of the following ROTATION section - verify against PDF."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Fuel temperature / fuel freeze in cruise",
+  "lvo": false,
+  "text": "Fuel freeze refers to the formation of wax crystals suspended in the fuel, which can accumulate when fuel temperature is below the freeze point (-47 °C for jet A1) and can prevent proper fuel feed to the engines. During normal operations, fuel temperature rarely decreases to the point that it becomes limiting. However, extended cruise operations increase the potential for fuel temperatures to reach the freeze point. Fuel temperature will slowly reduce towards TAT. The rate of cooling of fuel can be expected to be in the order of 3 °C per hour with a maximum of 12 °C per hour in the most extreme conditions. If fuel temperature approaches the minimum allowed, the ECAM outputs a caution. Consideration should be given to achieving a higher TAT: - Descending or diverting to a warmer air mass may be considered. Below the tropopause, a 4 000 ft descent gives a 7 °C increase in TAT. In severe cases, a descent to as low as 25 000 ft may be required. - Increasing Mach number will also increase TAT. An increase of M 0.01 produces approximately 0.7 °C increase in TAT. In either case, up to 1 h may be required for fuel temperature to stabilise. The crew should consider the fuel penalty associated with either of these actions.",
+  "ref": "FCTM PR-NP-SOP-150 Cruise - FUEL TEMPERATURE (Ident PR-NP-SOP-150-00018866.0001001 / 22 MAR 17, Applicable to ALL). pdf-p.236-237, P 8/10-9/10, 18 MAY 22",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1349,
+  "note": "Not found by the assigned keywords; included as a cold-related operative passage."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Ice crystals - general and effects",
+  "lvo": false,
+  "text": "Ice crystals are very small solid water particles. In some areas, there may be a very high concentration of ice crystals that may have adverse effect on the aircraft. Areas of ice crystals are usually next to, or above the core of convective clouds that have high-intensity precipitation. However, areas of ice crystals may sometimes even be several nautical miles away from the core of the associated convective cloud. When ice crystals get in contact with a hot surface, they melt. On the windshield, this water film creates not-expected appearance of \"rain\" at temperatures too low for liquid water to exist. If there is a specific airflow towards a zone of the aircraft where water can build up, accretion may occur and create a block of ice. Flight in areas of ice crystals may result in various effects, for example engine vibrations, engine power loss, engine damage, or icing of air data probes.",
+  "ref": "FCTM AS-WXR Weather Radar - ICE CRYSTALS - GENERAL (Ident AS-WXR-00021072.0001001 / 06 JUL 17, Applicable to ALL). pdf-p.162, P 10/14, 21 MAY 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 1256
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Ice crystals - detection",
+  "lvo": false,
+  "text": "Ice crystals are difficult to detect with the weather radar, because their reflectivity is very low due to both their small size and solid state. In areas of ice crystals, the flight crew should not expect significant icing of the airframe, because ice crystals bounce off cold aircraft surfaces. Even the ice detection system does not detect ice crystals, because ice crystals do not build up on ice detectors and visual ice indicators. Ice crystals can be indicated by one or more of the following: - Appearance of rain on the windshield at temperatures too low for rain to exist. This \"rain\" is usually associated with a \"Shhhh\" noise - Small accumulation of ice particles on wipers - Smell of ozone or Saint Elmo's fire - Aircraft TAT indication that remains near 0 °C (due to freezing of the TAT probe) - Light to moderate turbulence in IMC at high altitude - No significant radar echo at high aircraft altitude, combined with: High-intensity precipitation that appears below the aircraft, or Aircraft position downwind of a very active convective cloud.",
+  "ref": "FCTM AS-WXR Weather Radar - ICE CRYSTALS - DETECTION OF ICE CRYSTALS (Ident AS-WXR-00021072.0001001 / 06 JUL 17). pdf-p.163, P 11/14, 21 MAY 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 1272
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Ice crystals - operational recommendations",
+  "lvo": false,
+  "text": "If possible, the flight crew should avoid flight into areas that have a high concentration of ice crystals. - Use the weather radar: Identify areas that have a strong echo, and perform a detailed analysis of the structure of the convective clouds; If necessary, use the weather radar manual modes for a more precise analysis; Pay particular attention to strong echoes below the aircraft and to downwind areas. - To avoid convective clouds, comply with operational recommendations (Refer to AS-WXR Operations in Convective Weather), particularly: Prefer lateral to vertical avoidance; Comply with the avoidance margins; Deviate upwind instead of downwind. If the aircraft encounters ice crystals precipitation despite avoidance action, and if this results in engines or probes misbehaviors, the published procedures and recommendations apply, in particular: ECAM alerts related to engine failure or engine stall; ECAM alerts related to probe failure; QRH procedures such as the ones linked to unreliable airspeed indication, engine vibrations, engine relight in flight.",
+  "ref": "FCTM AS-WXR Weather Radar - ICE CRYSTALS - OPERATIONAL RECOMMENDATIONS FOR ICE CRYSTALS (Ident AS-WXR-00021072.0001001 / 06 JUL 17). pdf-p.164-165, P 12/14-13/14, 21 MAY 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 1294
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent - engine anti-ice effect on managed descent path",
+  "lvo": false,
+  "text": "T/D AND PROFILE COMPUTATION: During the descent, the A/THR commands idle thrust. In case of use of engine anti-ice and/or increased tailwind, the use of speed brakes may be required to control the speed of the aircraft.",
+  "ref": "FCTM PR-NP-SOP-170 Descent - COMPUTATION PRINCIPLES (Ident PR-NP-SOP-170-00018923.0002001 / 28 MAY 20; Criteria 22-1819, P20467, SA). pdf-p.249, P 1/12, 20 AUG 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1684,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNA..TNM."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent - engine anti-ice effect on managed descent path (TRx fleet / DPO)",
+  "lvo": false,
+  "text": "TOD AND PROFILE COMPUTATION: The idle segment assumes a given managed speed flown with idle thrust plus a small amount of thrust. This gives some flexibility to keep the aircraft on the descent path if engine anti-ice is used or if winds vary. With Descent Profile Optimization option (DPO), the idle segment assumes a given managed speed flown at idle thrust. This gives less flexibility to keep the aircraft on the descent path if engine anti-ice is used or if winds vary. In case of use of engine anti-ice or increased tailwind, the use of speed brakes may be required to go back on the descent path.",
+  "ref": "FCTM PR-NP-SOP-170 Descent - COMPUTATION PRINCIPLES (Ident PR-NP-SOP-170-00018923.0001001 / 27 JUL 18; Criteria SA). pdf-p.250, P 2/12, 20 AUG 25",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1710,
+  "note": "Applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV."
+ },
+ {
+  "phase": "planning",
+  "topic": "Dispatch policy - FLD vs LDA crosscheck",
+  "lvo": false,
+  "text": "DISPATCH POLICY: Airbus recommends to crosscheck at dispatch, in addition to the regulatory performance requirements, that in the forecast conditions, the FLD for the planned mass is less than the available runway length (LDA). This check should be made for both the destination and the destination alternates.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - GENERAL - DISPATCH POLICY. pdf-p.239, P 1/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1381
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "In-flight landing performance - when to recompute",
+  "lvo": false,
+  "text": "LANDING PERFORMANCE AT TIME OF ARRIVAL: As part of their approach preparation, the flight crew should always make an in-flight performance calculation, each time conditions have changed from the assumptions made at dispatch: - Runway change (if the runway planned at dispatch is not known, consider that it was based on the longest runway and no wind; if the runway to be used is shorter, a specific computation is recommended) - Diversion - The intended use of autobrake or autoland (as the RLD only considers manual braking) - The intended use of REV IDLE - Degradation of the runway conditions since dispatch - In-flight failure affecting the landing performance.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - GENERAL - LANDING PERFORMANCE AT TIME OF ARRIVAL. pdf-p.239, P 1/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1386
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Degraded runway conditions since dispatch - assessment and decision",
+  "lvo": false,
+  "text": "In the case of degradation of the runway conditions since dispatch, the flight crew should use all available information that is reported to them, to make an appropriate assessment of the Runway Surface Conditions. This includes an assessment of how these conditions may degrade before it is no longer possible to stop the aircraft within the declared distances. If the flight crew is not sure, they should request to change the runway for a more favorable one, or decide that a diversion may be a better option.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - GENERAL - LANDING PERFORMANCE AT TIME OF ARRIVAL. pdf-p.239, P 1/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1399
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance assessment - two steps and 15 % margin",
+  "lvo": false,
+  "text": "In order to assess the landing performance, the flight crew should follow the two main steps: 1. Identify the Braking Performance Level with the RCAM for selection of the runway condition on the EFB landing performance application. 2. Calculate the Landing Performance with the EFB. Consider a margin of 15 % (Factored In-Flight Landing Distance), except in an emergency situation.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - GENERAL - LANDING PERFORMANCE AT TIME OF ARRIVAL. pdf-p.239, P 1/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1405
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Use of reverse thrust in landing distance computation (wet/contaminated)",
+  "lvo": false,
+  "text": "USE OF REVERSE THRUST: Operational Landing Distances should be calculated in accordance with the planned operation. For example, if the flight crew expects to use idle reverse thrust only, they should establish the FLD without reverse thrust. When the runway is wet or contaminated, Airbus recommends the use of maximum reverse thrust. The flight crew may use idle reverse in wet conditions, when it is ensured that a safe stop with spoilers and wheel braking alone can be made on a runway contaminated with standing water. The LDA should therefore exceed the unfactored LD without reverse for the braking action corresponding to standing water (RWYCC 2, Braking Action Medium to Poor).",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - USE OF REVERSE THRUST. pdf-p.240, P 2/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1413
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Use of autobrake in landing distance computation",
+  "lvo": false,
+  "text": "USE OF AUTOBRAKE: To avoid landing with unduly high autobrake settings, the FLD with autobrake may exceed the LDA as long as all of the following conditions are satisfied: - The RWYCC is 5 or 6 - The LD with autobrake is less than the LDA - The FLD with maximum manual braking is less than the LDA.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - USE OF AUTOBRAKE. pdf-p.240, P 2/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1423
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - runway condition reporting formats (GRF vs non-GRF SNOWTAM)",
+  "lvo": false,
+  "text": "RUNWAY CONDITION REPORTING: When information in accordance with the GRF SNOWTAM format is available, the flight crew may use it for the performance assessment. When information is provided in the non-GRF SNOWTAM format, or any other local format, the flight crew should use the RCAM to determine the appropriate input parameters for the performance computation. The non-GRF SNOWTAM format can be detected by its use of field codes as, for example, F), G). RCAM LOCATION: Refer to FCOM/EFB-LDG-30 Runway Condition Assessment Matrix for Landing.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - USE OF THE RUNWAY CONDITION ASSESSMENT MATRIX (RCAM). pdf-p.240, P 2/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1430
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - 6 Braking Performance Levels",
+  "lvo": false,
+  "text": "The purpose of the RCAM is to provide the flight crew with an identification method of an appropriate Braking Performance Level, if it is not provided by the airport. The RCAM provides 6 Braking Performance Levels: 6 - Dry; 5 - Good; 4 - Good to Medium; 3 - Medium; 2 - Medium to Poor; 1 - Poor.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - INFORMATION PROVIDED BY THE RCAM. pdf-p.240-241, P 2/10-3/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1439
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - primary assessment and downgrade rules; never upgrade",
+  "lvo": false,
+  "text": "USE OF THE RCAM: The flight crew gathers all available information (e.g. ATIS, METAR, SNOWTAM, TAF, AIREP, NOTAM, Airport Documentation) related to Runway Surface Conditions. The flight crew makes a primary assessment based on Runway Condition information (i.e. runway state, contaminant type, depth, temperature). This results in a primary Braking Performance Level. Then, the flight crew downgrades this primary Braking Performance Level, if: - A Special AIREP is available and this AIREP corresponds to a lower Braking Performance Level - A SNOWTAM includes a lower RWYCC, or the ESF corresponds to a lower Braking Performance Level (For loose contaminants (Dry Snow, Wet Snow or Slush), the flight crew should not consider an ESF based on friction measurements) - Complementary information is available and is related to a possible degradation of the Runway Condition or braking action. In any case, the flight crew must not use an AIREP, ESF or any other complementary information to upgrade a primary Braking Performance Level that was based on Runway Condition information. The flight crew may accept an upgraded RWYCC reported by the airport.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - USE OF THE RCAM. pdf-p.241, P 3/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1451
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - downgrade examples; 'SLIPPERY WHEN WET' = 3 - Medium; hail",
+  "lvo": false,
+  "text": "Example: reported Runway Condition is wet, and the AIREP is \"Good to Medium\": 1. Primary assessment results in \"5 - Good\"; 2. Downgrade based on Reported Braking Action results in \"4 - Good to Medium\". Example of downgrade on complementary information: Runway state reported as WET + NOTAM \"SLIPPERY WHEN WET\": perform the landing performance assessment with Braking Performance Level \"3 - Medium\". In normal operations, the flight crew should perform the landing performance assessment with the Braking Performance Level \"3 - Medium\" if: - There is rain on the runway - A NOTAM \"SLIPPERY WHEN WET\" or the equivalent information (e.g. airport documentation) warns that the runway braking action is less than when the runway is \"WET\". Note: Based on current knowledge, hail on the runway cannot be categorized in terms of its effect on braking performance. Operations on hail covered surfaces are not recommended due to the risk of engine ingestion and airframe damage.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - USE OF THE RCAM. pdf-p.241-243, P 3/10-5/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1469,
+  "note": "The two bullets ('There is rain on the runway' / 'A NOTAM SLIPPERY WHEN WET...') appear as separate list items in the extract with no AND/OR; the earlier example pairs WET with the NOTAM. Verify list logic against the PDF (figures on these pages did not extract)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Crosswind - downgrade with braking performance; gusty crosswind VAPP",
+  "lvo": false,
+  "text": "CROSSWIND: If the flight crew downgrades the braking performance assessment after they consider additional information, they should also downgrade the maximum crosswind value. For Maximum Crosswinds, Refer to FCOM/LIM-AG-OPS Crosswind for Takeoff and Landing. The flight crew takes into account the crosswind limitations according to the operator policy, if not automatically managed by the EFB. In the case of strong or gusty crosswind above 20 kt, VAPP should be at least VLS +5 kt; the 5 kt increment above VLS may be increased up to 15 kt at the flight crew's discretion.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - CROSSWIND. pdf-p.243, P 5/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1491
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Risk of degraded runway conditions - backup assessment",
+  "lvo": false,
+  "text": "RISK OF DEGRADED RUNWAY CONDITIONS: If meteorological conditions may change, or under active precipitation, the flight crew should consider a backup assessment of the in-flight landing performance. This assessment should take into account the worst probable Braking Performance Level. The flight crew may become aware of these conditions late in approach (e.g. following an AIREP transmission that contains \"Medium to Poor\", or following the visual assessment of the runway). In addition to the usual assessment with the Braking Performance Level \"5 - Good\", it is safe practice to perform a second assessment with \"2 - Medium to Poor\". If the result of the second assessment shows that the runway is too short, it enables the flight crew to anticipate, in the event of degraded runway conditions (e.g. heavy rain), an appropriate decision to continue or not the approach.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - RISK OF DEGRADED RUNWAY CONDITIONS. pdf-p.243, P 5/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1499
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Specially Prepared Winter Runway",
+  "lvo": false,
+  "text": "SPECIALLY PREPARED WINTER RUNWAY: An airport may be authorized by its national authorities to report a Specially Prepared Winter Runway combined with a RWYCC of up to 4. This approval depends on a statistical demonstration based on aircraft data recorded and analyzed for observed braking action. When this type of report is applicable, the flight crew may consider a RWYCC of 4, if permitted by the operator policy.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - SPECIALLY PREPARED WINTER RUNWAY. pdf-p.243, P 5/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1511,
+  "note": "Depends on operator policy (see XREF)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Reported friction - disregard",
+  "lvo": false,
+  "text": "REPORTED FRICTION: Estimated surface friction should not be reported as it is not possible to establish a correlation between the values provided by the ground equipment and the aircraft performance. However, some countries continue to report measured friction. The flight crew should disregard this information, when available.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - REPORTED FRICTION. pdf-p.244, P 6/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1519
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Downgraded or upgraded RWYCC by the airport",
+  "lvo": false,
+  "text": "DOWNGRADED OR UPGRADED RWYCC: An airport may report a RWYCC that is less than the one associated with the reported contamination condition according to the RCAM. The airport can downgrade any RWYCC to any lower RWYCC. It should not report any RWYCC 0, as in that case, the runway must be closed. In some situations, the airport may report a better RWYCC than the primary one obtained from the RCAM. Upgrades are permitted only when: - The runway condition results in an RWYCC of 1 or 0 according to the RCAM - All observations indicate that the braking action is approximately \"5-Good\", including friction measurements. The maximum upgraded RWYCC is 3. The flight crew should never upgrade an RWYCC on their own initiative.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - DOWNGRADED OR UPGRADED RWYCC. pdf-p.244, P 6/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1524
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Different RWYCC on different runway thirds",
+  "lvo": false,
+  "text": "DIFFERENT RWYCC ON DIFFERENT THIRDS: The airport may report a different RWYCC for different subsections of the runway that correspond to a third of the runway length. The flight crew should use the worst RWYCC for the landing performance assessment, unless a specific operator policy applies. The flight crew should use the lowest RWYCC to determine the maximum acceptable crosswind, as even short sections of very slippery conditions can induce a loss of control.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - DIFFERENT RWYCC ON DIFFERENT THIRDS. pdf-p.244, P 6/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1538
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Layered contamination",
+  "lvo": false,
+  "text": "LAYERED CONTAMINATION: The RCAM includes some cases of layered contamination. The performance section of the SNOWTAM can contain only these cases, for which the effect on aircraft braking performance is known in terms of RWYCC. The free text section of the SNOWTAM may report different cases. Most combinations not listed in the RCAM result in conditions that are too slippery for safe operations. Depths reported for layered contaminants apply to the top layer only. The flight crew may ignore loose snow of less than 3 mm (1/8 in) on top of compacted snow. Any depth of water, snow or slush on top of ice will cause a very slippery condition.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - LAYERED CONTAMINATION. pdf-p.244, P 6/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1544
+ },
+ {
+  "phase": "after_landing",
+  "topic": "AIREP of braking action",
+  "lvo": false,
+  "text": "AIREP OF BRAKING ACTION: Local regulation may require that the flight crew makes AIREPs of observed braking action if they consider it to be less than previously reported. The RCAM provides the terminology to be used for these reports (from Good, Good to Medium to Poor or Less Than Poor) and the associated description of the observation in terms of deceleration capability and directional control. Flight crew may find braking action difficult to evaluate, as it is supposed to quantify only the wheel braking component of the deceleration. Aerodynamic braking and reverse thrust can, at high speed, permit to achieve the expected deceleration and hide a low wheel braking efficiency. The BACF, if installed, may assist the flight crew to make reports (Refer to FCOM/DSC-46-10-40-30 BRAKING ACTION). ATC may communicate AIREPs from previous aircraft. Flight crew should take into account the type of aircraft (weight, approach speed, wheel track) that made the report when they evaluate the impact on their own landing performance calculations.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - RCAM - AIREP OF BRAKING ACTION. pdf-p.245, P 7/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1555
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Example - compacted snow, OAT -10 C",
+  "lvo": false,
+  "text": "RUNWAY CONTAMINATED BY COMPACTED SNOW, OAT -10 °C: Compacted Snow at or below -15 °C is in the category of \"4 - Good to Medium\". Compacted Snow above -15 °C is in the category of \"3 - Medium\". This information indicates that the computation should be done with the Landing Performance level \"3 - Medium\" and the corresponding maximum crosswind must be taken into account.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - EXAMPLES OF LANDING PERFORMANCE CODE - LEVEL ASSESSMENT. pdf-p.245, P 7/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1571
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Example - wet runway with heavy rain / storm cells",
+  "lvo": false,
+  "text": "RUNWAY COVERED BY LESS THAN 3 MM (1/8 IN) OF WATER BUT HEAVY RAIN WITH STORM CELLS IN THE VICINITY ARE REPORTED: According to the matrix, the expected landing performance on a runway covered by less than 3 mm (1/8 in) of water (runway is wet) is \"5 - Good\". However, heavy rain can saturate the draining capabilities of the runway and result in standing water. Standing water (more than 3 mm - 1/8 in of water) is in the category of \"2 - Medium to Poor\". It may be appropriate to consider \"2 - Medium to Poor\" Landing Performance and the corresponding maximum crosswind must be taken into account. The flight crew should not apply the benefit of runway grooving or PFC in conditions of heavy rain or storm cells in the vicinity.",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - EXAMPLES OF LANDING PERFORMANCE CODE - LEVEL ASSESSMENT. pdf-p.245, P 7/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1576
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Example - treated ice (cold and dry), RWYCC 3",
+  "lvo": false,
+  "text": "RUNWAY COVERED BY TREATED ICE (COLD AND DRY) WITH AN ESTIMATED SURFACE FRICTION GOOD OR RUNWAY CONDITION CODE 3: According to the matrix, the expected landing performance on icy runways are in the category of \"1 - Poor\" or \"0 - Less than Poor\". The RCAM does not permit unconditional benefit of runway treatment as, for example, sand, gravel or chemicals. The success of the surface treatment must be validated by friction measurements and supported by all other observations of trained airport personnel. The airport will report an RWYCC 3. The upgrade of the landing performance may only be performed by the airport. If on treated cold and dry ice, a surface friction Good or better is measured on all three thirds of the runway, the airport may upgrade the RWYCC to the category of \"3 - Medium\".",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - LANDING PERFORMANCE (Ident PR-NP-SOP-160-00022701.0001001 / 06 NOV 25, Applicable to ALL) - EXAMPLES OF LANDING PERFORMANCE CODE - LEVEL ASSESSMENT. pdf-p.245-246, P 7/10-8/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1587
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance data crosscheck - runway condition",
+  "lvo": false,
+  "text": "When SOPs request a crosscheck of landing performance data, both the PF and the PM must verify all the following values: RWY Ident; RWY Length (ensures any NOTAM that affects the runway length was taken into account); Airport Weather Information (Wind, QNH, Temperature, Runway condition); Landing Weight; FLAPS; [list continues beyond the extracted range].",
+  "ref": "FCTM PR-NP-SOP-160 Descent Preparation - CONTENT OF A LANDING PERFORMANCE DATA CROSSCHECK (Ident PR-NP-SOP-160-00024745.0001001 / 10 MAY 21, Applicable to ALL). pdf-p.246, P 8/10, 18 FEB 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1605,
+  "note": "List read only as far as FLAPS (line 1614); remaining items not extracted."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ROW/ROP (ROPS) - general",
+  "lvo": false,
+  "text": "The ROPS is designed to alert the flight crew in the case of potential runway overrun situation for dry and wet runway. The ROPS is composed of two functions: - The ROW function. It automatically arms at 400 ft AGL and works until start of braking, - The ROP function. It works from start of braking until the aircraft stops. The absence of ROW alert during approach should not prevent the flight crew from closely monitoring the stabilized approach criteria and from performing a go around if necessary. In the case of a failure that affects landing performance and/or thrust reversers availability, ROPS does not prevent runway excursion. Nevertheless, in the case of ROPS alert, the flight crew immediately shall apply ROPS procedures.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - GENERAL (Ident AS-ROWROP-10-00020809.0001001 / 28 MAY 20). pdf-p.137, P 1/6, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 582,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM only (ROPS-equipped aircraft). Not applicable to TNA..TNF and TRx."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ROPS runway condition rotary selector - contaminated runway = WET",
+  "lvo": false,
+  "text": "RUNWAY CONDITION SELECTION: During descent preparation, the flight crew must select the appropriate runway condition between DRY and WET, according to weather information, via the runway condition rotary selector. In the case of runway condition change during approach, the flight crew should select the appropriate runway condition via the runway condition rotary selector. For contaminated runway, the flight crew must select WET via the runway condition rotary selector.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - RUNWAY CONDITION SELECTION (Ident AS-ROWROP-10-00018596.0003001 / 02 MAY 24). pdf-p.137, P 1/6, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 598,
+  "note": "Applicable to 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). Aircraft 9V-NCA, NCB, NCC, NCD (Criteria P15323) have no selector paragraph in the extract (they use the 'IF WET: RWY TOO SHORT' message logic instead)."
+ },
+ {
+  "phase": "approach",
+  "topic": "ROW alerts during final approach (aircraft with runway condition selector)",
+  "lvo": false,
+  "text": "ROW ALERTS DURING FINAL APPROACH: If during final approach, the RWY TOO SHORT message is displayed on the PFD, the flight crew considers to perform a go-around. If during final approach, the RWY TOO SHORT message is displayed on the PFD, the flight crew must perform a go-around. In addition to the message displayed on the PFD, the aural alert \"RUNWAY TOO SHORT\" triggers below 200 ft AGL to remind the flight crew of the need to perform a go-around.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - ROW ALERTS DURING FINAL APPROACH (Ident AS-ROWROP-10-00018596.0003001 / 02 MAY 24). pdf-p.137, P 1/6, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 603,
+  "note": "Applicable to 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). TEXT AMBIGUOUS IN EXTRACT: two consecutive sentences use the identical message 'RWY TOO SHORT' with different actions ('considers' vs 'must'). Most likely the PDF distinguishes them by message colour/format lost in text extraction - verify against PDF. See CONFLICT item."
+ },
+ {
+  "phase": "approach",
+  "topic": "ROW alerts during final approach (aircraft with IF WET message)",
+  "lvo": false,
+  "text": "ROW ALERTS DURING FINAL APPROACH: If during final approach, the IF WET: RWY TOO SHORT message is displayed on the PFD, the flight crew must perform a go-around when the runway condition is either not dry or contaminated. If the runway condition is dry, the flight crew can disregard the message and continue the approach. If during final approach, the RWY TOO SHORT message is displayed on the PFD, the flight crew must perform a go-around. In addition to the message displayed on the PFD, the aural alert \"RUNWAY TOO SHORT\" triggers below 200 ft AGL to remind the flight crew of the necessity to perform a go-around.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - ROW ALERTS DURING FINAL APPROACH (Ident AS-ROWROP-10-00018596.0001001 / 02 MAY 24). pdf-p.139, P 3/6, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 643,
+  "note": "Applicable to 9V-NCA, NCB, NCC, NCD (Criteria P15323)."
+ },
+ {
+  "phase": "landing",
+  "topic": "ROP alerts on ground",
+  "lvo": false,
+  "text": "ROP ALERTS ON GROUND: During the landing roll, if the \"BRAKE, MAX BRAKING, MAX BRAKING\" aural alert triggers, the PF must immediately: - Apply and keep maximum manual pedal braking, and - Apply and keep maximum reverse thrust. If the \"SET MAX REVERSE\" aural alert triggers, the flight crew must immediately apply and keep maximum reverse thrust. If the \"KEEP MAX REVERSE\" aural alert triggers, the flight crew must keep maximum reverse thrust as long as necessary. Below 70 kt, when the flight crew considers that the aircraft can stop on the runway and the PFD message MAX REVERSE is no longer displayed, the flight crew sets idle reverse thrust. Unless required due to an emergency, it is recommended to avoid the use of high level of reverse thrust at low speed in order to avoid engine stall and excessive EGT. Note: In the case of lateral directional control difficulties at low speed in adverse conditions (crosswind on the critical side, low runway friction) with a failure leading to asymmetrical reverse thrust (thrust reverse failure or dispatch with one thrust reverse inoperative), the flight crew should recover directional control and then, follow the \"SET MAX REVERSE\" and \"KEEP MAX REVERSE\" aural alerts.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - ROP ALERTS ON GROUND (Idents AS-ROWROP-10-00018596.0003001 and .0001001 / 02 MAY 24). pdf-p.137-138 and 140, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 610,
+  "note": "Identical text for both ROPS groups (9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473); and 9V-NCA, NCB, NCC, NCD (Criteria P15323))."
+ },
+ {
+  "phase": "landing",
+  "topic": "ROP - approaching the runway end",
+  "lvo": false,
+  "text": "APPROACHING THE RUNWAY END: The ROP function takes into account the ROPS runway length of the TAWS database and its associated end of runway, in order to compute the ROP alert with adequate margins. The ROP function does not take into account the airport layout (e.g. taxiway at the far end of the runway) and expects that the aircraft will decelerate before it vacates at the runway end. Therefore, the flight crew should anticipate a deceleration below inhibition speed when the aircraft approaches the end of the runway.",
+  "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - APPROACHING THE RUNWAY END. pdf-p.138 / 140, 20 AUG 25",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 630,
+  "note": "Identical text for both ROPS groups. AS-ROWROP P 5/6 (pdf-p.141) is absent from the text extract."
+ },
+ {
+  "phase": "approach",
+  "topic": "Go-around decision - ROW alert for the related runway condition",
+  "lvo": false,
+  "text": "The flight crew must consider to perform a go-around if ... any of the following alerts occur: GPWS, or TCAS, or Windshear, or ROW alerts for the related runway condition (Refer to AS-ROWROP Operating Techniques), or ALTSM, or TLM, or APPSM messages. Also: appropriate visual references are not obtained at minima or lost below minima; the approach is unstable in speed, altitude, or flight path in a way that stability is not obtained by 1 000 ft AAL in IMC (or 500 ft AAL in VMC), or is not maintained until landing.",
+  "ref": "FCTM PR-NP-SOP-260 Go-Around - CONSIDERATIONS ABOUT GO-AROUND - DECISION MAKING (Ident PR-NP-SOP-260-A-00019214.0001001 / 06 NOV 23, Applicable to ALL)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3782,
+  "note": "Condensed list; ROW/ALTSM/TLM/APPSM items are option-dependent."
+ },
+ {
+  "phase": "policy",
+  "topic": "CAT II / CAT III - general; autoland requirement",
+  "lvo": true,
+  "text": "CAT II and CAT III approaches are flown to very low DH (or without DH) with very low RVR. The guidance of the aircraft on the ILS beam and the guidance of the aircraft speed must be consistently of high performance and accurate so that an automatic landing and roll out can be performed in good conditions and, the acquisition of visual cues is achieved and the aircraft properly stabilized. Hence: - The automatic landing is required in CAT III operations including roll out in CAT IIIB. - The automatic landing is the preferred landing technique in CAT II conditions - Any failures of the automated systems shall not significantly affect the aircraft automatic landing system performance - The crew procedures and task sharing allow to rapidly detect any anomaly and thus lead to the right decision.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS (Ident PR-NP-SOP-190-GUI-B-00019399.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.272, P 2/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2297
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition - Decision Height (DH)",
+  "lvo": true,
+  "text": "DECISION HEIGHT: The Decision Height (DH) is the wheel height above the runway elevation by which a go around must be initiated unless appropriate visual reference has been established and the aircraft position and the approach path have been assessed as satisfactory to continue the automatic approach and landing safely. The DH is based on RA.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - DEFINITION (Ident PR-NP-SOP-190-GUI-B-00019400.0001001 / 20 MAR 17). pdf-p.273, P 3/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2312
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition - Alert Height (AH)",
+  "lvo": true,
+  "text": "ALERT HEIGHT: The Alert Height (AH) is the height above the runway, based on the characteristics of the aeroplane and its fail-operational automatic landing system, above which a CATIII approach would be discontinued and a missed approach initiated if a failure occurred in one of the redundant parts of the automatic landing system, or in the relevant ground equipment. In others AH definition, it is generally stated that if a failure affecting the fail-operational criteria occurs below the AH, it would be ignored and the approach continued (except if AUTOLAND warning is triggered). The AH concept is relevant when CAT 3 DUAL is displayed on FMA. On single aisle Airbus family, the AH =100 ft.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - DEFINITION (Ident PR-NP-SOP-190-GUI-B-00019400.0001001 / 20 MAR 17). pdf-p.273, P 3/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2317
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition - CAT 3 SINGLE (fail passive)",
+  "lvo": true,
+  "text": "CAT 3 SINGLE is announced when the airborne systems are fail passive which means that a single failure will lead to the AP disconnection without any significant out of trim condition or deviation of the flight path or attitude. Manual flight is then required. This minimum DH is 50 ft.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - DEFINITION (Ident PR-NP-SOP-190-GUI-B-00019400.0001001 / 20 MAR 17). pdf-p.273, P 3/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2326
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition - CAT 3 DUAL (fail operational)",
+  "lvo": true,
+  "text": "CAT 3 DUAL is announced when the airborne systems are fail-operational. In case of a single failure, the AP will continue to guide the aircraft on the flight path and the automatic landing system will operate as a fail-passive system. In the event of a failure below the AH, the approach, flare and landing can be completed by the remaining part of the automatic system. In that case, no capability degradation is indicated. Such a redundancy allows CAT III operations with or without DH.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - DEFINITION (Ident PR-NP-SOP-190-GUI-B-00019400.0001001 / 20 MAR 17). pdf-p.273, P 3/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2330
+ },
+ {
+  "phase": "planning",
+  "topic": "CAT II / III flight preparation",
+  "lvo": true,
+  "text": "In addition to the normal flight preparation, the following preparation must be performed when CAT II or CAT III approach is planned: - Ensure that destination airport meets CAT II or CAT III requirements - Check aircraft required equipment for CAT 2 or CAT 3 in QRH - Check that crew qualification is current - Consider extra fuel for possible approach delay - Consider weather at alternate.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - FLIGHT PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019401.0001001 / 20 MAR 17). pdf-p.273-274, P 3/36-4/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2339
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II / III approach preparation - limitations (wind, autoland max altitude)",
+  "lvo": true,
+  "text": "LIMITATIONS: - The crew checks that the tower wind remains within the limit for CAT II or CAT III approaches (Refer to FCOM/LIM-AFS-20 Maximum Wind Conditions for ILS/MLS (If Installed) CAT II or CAT III and for GLS (If Installed) CAT I or CAT II). - The flight crew must observe the autoland maximum altitude (Refer to FCOM/LIM-AFS-20 Automatic Landing - Airport Elevation).",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - LIMITATIONS",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2353,
+  "note": "Wind limit values and airport elevation limit are NOT in the FCTM; see FCOM LIM-AFS-20 (XREF)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II / III - aircraft capability, FMA and unmonitored failures",
+  "lvo": true,
+  "text": "AIRCRAFT CAPABILITY: The failures that may affect the CAT II or CAT III approach and landing capability of the aircraft are listed in the QRH (Refer to QRH/OPS Required Equipment for CAT2 and CAT3). The FMGS monitors most of these failures. The approach and landing capability (i.e. CAT2, CAT3 SINGLE, CAT3 DUAL) appears on the FMA when the flight crew presses the APPR pb. However, some failures that affect the approach and landing capability are not monitored by the FMGS and, as a result, are not reflected on the capability indicated on the FMA. Therefore, it is important that the flight crew refers to the QRH to determine the real capability if any of the required equipment or systems is inoperative.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - AIRCRAFT CAPABILITY",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2359
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II / III - airport facilities and LVP in force",
+  "lvo": true,
+  "text": "AIRPORT FACILITIES: The airport authorities are responsible for establishing and maintaining the equipment required for CAT II/III approach and landing. The airport authorities will activate the Low Visibility Procedures (LVP) according to the RVR. Before performing a CAT II/III approach, the flight crew must ensure that LVP are active.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - AIRPORT FACILITIES",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2369
+ },
+ {
+  "phase": "qualification",
+  "topic": "CAT II / III - flight crew qualification",
+  "lvo": true,
+  "text": "FLIGHT CREW QUALIFICATION: The captain must ensure that both flight crewmembers are qualified and that their qualification is current for the planned approach.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - FLIGHT CREW QUALIFICATION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2374
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II / III - seating position and visual segment",
+  "lvo": true,
+  "text": "SEATING POSITION: The flight crew must understand the importance of eye position during low visibility approaches and landing. A too low seat position may significantly reduce the visual segment. When the eye reference position is lower than intended, the visual segment is further reduced by the cut-off angle of the glareshield or nose. As a rule of thumb, an incorrect seating position which reduces the cut-off angle by 1 ° reduces the visual segment by approximately 10 m (30 ft).",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - SEATING POSITION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2377
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II / III - use of landing lights",
+  "lvo": true,
+  "text": "USE OF LANDING LIGHTS: The use of landing lights at night in low visibility can degrade the acquisition of visual references. Reflected lights from water droplets or snow may reduce visibility. Therefore, the flight crew should not use the landing lights in CAT II/III weather conditions.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - USE OF LANDING LIGHTS",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2385
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Approach strategy - plan best capability; CAT I / II / III table",
+  "lvo": true,
+  "text": "APPROACH STRATEGY: Regardless of the current weather conditions, the crew should plan the approach using the best approach capability. This is normally CAT3 DUAL with autoland, depending on the aircraft status. The flight crew should then evaluate the weather for a possible capability downgrade.\nTable (columns CAT I | CAT II | CAT III WITH DH | CAT III NO DH):\nFlying Technique: CAT I = Manual or AP/FD, with or without A/THR | CAT II = AP/FD + A/THR down to DH | CAT III = AP/FD + A/THR and Autoland\nMinima and Weather: CAT I = DA or DH (Baro ref), Visibility | CAT II / CAT III = DH with RA, RVR\nAutoland: CAT I = Possible with precautions | CAT II = Recommended | CAT III = Mandatory",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - APPROACH STRATEGY (table on pdf-p.275, P 5/36)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2389,
+  "note": "Table garbled, verify against PDF: column spans are a best reconstruction (in particular how 'DH with RA' / 'RVR' span CAT II, CAT III WITH DH and CAT III NO DH, where NO DH has RVR only)."
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II / III go-around strategy - failure above 1 000 ft RA",
+  "lvo": true,
+  "text": "GO-AROUND STRATEGY: The crew must be mentally ready for go-around at any phase of the approach. If a failure occurs above 1 000 ft RA, the flight crew should perform all ECAM actions (and DH amendment, if required) before reaching 1 000 ft RA. If not, the flight crew should perform a go-around. This ensures correct tasksharing for the remainder of the approach.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - GO-AROUND STRATEGY",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2402
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II / III arrival briefing - additional points",
+  "lvo": true,
+  "text": "ARRIVAL BRIEFING: Before the start of a CAT II/III approach, the flight crew must consider several factors specific to these types of approaches. In addition to the standard contents of the arrival briefing, the flight crew should emphasize the following points: - Aircraft capability - Airport facilities - Flight crew qualification - Weather minima - Tasksharing - Callouts - Go-around strategy.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PREPARATION (Ident PR-NP-SOP-190-GUI-B-00019402.0001001 / 26 MAY 26, revised paragraph). pdf-p.274-275, P 4/36-5/36, 26 MAY 26 - ARRIVAL BRIEFING",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2407
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II / III task sharing - PF tasks",
+  "lvo": true,
+  "text": "TASK SHARING: The workload is distributed in such a way that the PF primary tasks are supervising and decision making and the PM primary task is monitoring the operation of the automatic system. PF Tasks: The PF supervises the approach (trajectory, attitude, speed) and takes appropriate decision at DH or in the case of failure. Since the approach is flown with AP / FD / A/THR, the PF must be continuously ready to take over: - If any AP hard over is experienced - If a major failure occurs - If any doubt occurs. The PF announces \"LAND\", when displayed on FMA.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - TASK SHARING",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2423
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II / III task sharing - PM tasks",
+  "lvo": true,
+  "text": "PM Tasks: For aircraft without HUD or with single HUD, the PM is head down during the entire approach with the automatic approach and automatic landing. For aircraft with DUAL HUD, the PM may be head up or head down. The PM monitors: - The FMA and announces all mode changes below 350 ft as required (i.e. after PF announces \"LAND\") - The automatic callouts - The aircraft trajectory or exceeded attitude - Any failures. The PM should be go-around minded.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - TASK SHARING",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2435
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II / III approach - 700 ft / 400 ft / 350 ft gates",
+  "lvo": true,
+  "text": "APPROACH - GENERAL INFORMATION: - Below 700 ft RA, data coming from the FMS is frozen e.g. ILS tune is inhibited - Below 400 ft RA, the FCU approach guidance modes are frozen - At 350 ft, LAND must be displayed on FMA. This ensures correct final approach guidance.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - APPROACH - GENERAL INFORMATION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2446,
+  "note": "The FCTM text gives no separate '1 000 ft check' list here; 1 000 ft RA appears only in the Go-around strategy (ECAM actions/DH amendment complete before 1 000 ft RA)."
+ },
+ {
+  "phase": "approach",
+  "topic": "AUTOLAND warning light triggers below 200 ft",
+  "lvo": true,
+  "text": "Below 200 ft, the AUTOLAND warning light is triggered if: - Both APs trip off - Excessive beam deviation is sensed - Localizer or glide slope transmitter or receiver fails - A difference between the two RAs is at least 15 ft is sensed.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - APPROACH - GENERAL INFORMATION. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2452
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland - FLARE, THR IDLE and RETARD callout heights",
+  "lvo": true,
+  "text": "- FLARE appears at 40 ft - THR IDLE appears at 30 ft - RETARD auto callout sounds at 10 ft for autoland as an order (instead of 20 ft for manual landing as a reminder).",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - APPROACH - GENERAL INFORMATION. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2457,
+  "note": "Consistent with FCTM AS-FG-10-2 (A/THR - thrust levers set to IDLE): 'In flare, this aural alert will occur at 20 ft, except in the case of autoland, where it occurs at 10 ft.' (AS file line ~263, pdf-p.120)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Visual references - decision zone",
+  "lvo": true,
+  "text": "VISUAL REFERENCES: Approaching the DH, the PF starts to look for visual references, slowly increasing external scanning. It should be highlighted that the DH is the lower limit of the decision zone. The captain should come to this zone prepared for a go-around but with no pre-established decision.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2461
+ },
+ {
+  "phase": "approach",
+  "topic": "Required conditions to continue at DH - CAT II",
+  "lvo": true,
+  "text": "Required conditions to continue - With DH: In CAT II operations, the conditions required at DH to continue the approach are: - The visual references should be appropriate to monitor the continued approach and landing - The flight path should be acceptable. If both these conditions are not satisfied, it is mandatory to initiate a go-around.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2465,
+  "note": "No specific list of visual elements (lights/segments) is given in the FCTM."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required conditions to continue at DH - CAT III with DH",
+  "lvo": true,
+  "text": "In CAT III operations, the condition required at DH is that visual references confirm that the aircraft is over the touch down zone. Go-around is mandatory if the visual references do not confirm this.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2472
+ },
+ {
+  "phase": "approach",
+  "topic": "Required conditions to continue - CAT III without DH; AUTOLAND light below AH",
+  "lvo": true,
+  "text": "Without DH: The decision to continue does not depend on visual references, although a minimum RVR is specified. The decision depends only on the operational status of the aircraft and ground equipment. It is good airmanship for the PF to acquire visual information during flare and to monitor the roll out. A go-around must however be performed if AUTOLAND warning light is triggered below AH. If a failure occurs prior to reaching the AH, a go-around will be initiated.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES. pdf-p.277, P 7/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2475
+ },
+ {
+  "phase": "approach",
+  "topic": "Loss of visual reference - with DH, before touchdown",
+  "lvo": true,
+  "text": "Loss of visual reference - With DH, before touch down: If decision to continue has been made by DH and the visual references subsequently become inappropriate, a go-around must be initiated. A late go-around may result in ground contact. If touch down occurs after TOGA is engaged, the AP remains engaged in go-around mode and A/THR remains in TOGA. The ground spoilers and auto-brake are inhibited.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES - Loss of visual reference. pdf-p.278, P 8/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2485
+ },
+ {
+  "phase": "landing",
+  "topic": "Loss of visual reference - after touchdown",
+  "lvo": true,
+  "text": "With DH or without DH, after touch down: If visual references are lost after touch down, a go-around should not be attempted. The roll-out should be continued with AP in ROLL OUT mode down to taxi speed.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - VISUAL REFERENCES - Loss of visual reference. pdf-p.278, P 8/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2492
+ },
+ {
+  "phase": "landing",
+  "topic": "LVO flare / landing / roll out; CAT II manual landing takeover",
+  "lvo": true,
+  "text": "FLARE/LANDING/ROLL OUT: During the flare, decrab and roll-out, the PF will look outside to assess that the autoland is properly carried out, considering the appropriate visual references. For CAT II approaches, autoland is recommended. If manual landing is preferred, the PF will take over at 80 ft at the latest. This ensures a smooth transition for the manual landing. Pull to REV MAX (or REV IDLE if conditions permits) at main landing gear touchdown (not before). The use of auto-brake is recommended as it ensures a symmetrical brake pressure application. However, the flight crew should be aware that the brake pressure may not be symmetrical in the case of crosswind and wet runways. The PM should make the standard callouts and advise ATC when the landing roll is completed.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - APPROACH PROCEDURE (Ident PR-NP-SOP-190-GUI-B-00019403.0001001 / 20 MAY 26, revised paragraph). pdf-p.276-278, P 6/36-8/36, 26 MAY 26 - FLARE/LANDING/ROLL OUT. pdf-p.278, P 8/36",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2495
+ },
+ {
+  "phase": "training",
+  "topic": "Autoland in CAT I or better weather conditions (practice autoland)",
+  "lvo": true,
+  "text": "AUTOLAND IN CAT I OR BETTER WEATHER CONDITIONS: The flight crew may wish to practice automatic landings in CAT I or better weather conditions for training purposes. This type of approach should be carried out only with the airline authorization. The flight crew should be aware that fluctuations of the LOC and/or GS might occur due to the fact that protection of ILS sensitive areas, which applies during LVP, will not necessarily be in force. It is essential, therefore, that the PF is prepared to take over manually at any time during a practice approach and rollout, should the performance of the AP become unsatisfactory.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING LOC G/S GUIDANCE - LOW VISIBILITY OPERATIONS - AUTOLAND IN CAT I OR BETTER WEATHER CONDITIONS (Ident PR-NP-SOP-190-GUI-B-00019405.0001001 / 20 MAR 17). pdf-p.278, P 8/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2508,
+  "note": "'Only with the airline authorization' - operator policy not in FCTM (XREF)."
+ },
+ {
+  "phase": "approach",
+  "topic": "FLS approach - cold weather operations",
+  "lvo": false,
+  "text": "COLD WEATHER OPERATIONS: The virtual FLS beam is corrected for temperature below ISA thanks to the Airport temperature entered in the MCDU PERF APPR page. The F-G/S deviations and the managed vertical mode F-G/S can therefore be used whatever the outside temperature. The altitude corrections for cold weather operation should still be applied: - During approach, before being established on the F-G/S beam - When the FLS capability is F-APP+RAW or RAW ONLY, for the altitude/distance check - On the value of the minima entered in the MCDU.",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING FLS FUNCTION - COLD WEATHER OPERATIONS (Ident PR-NP-SOP-190-GUI-C-00019389.0001001 / 20 MAR 17). pdf-p.288, P 18/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2741,
+  "note": "FLS section applicable to 9V-NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM only."
+ },
+ {
+  "phase": "approach",
+  "topic": "FLS approach - F-G/S deviations temperature corrected",
+  "lvo": false,
+  "text": "When temperature is below ISA, the F-G/S deviations are corrected in temperature (Refer to PR-NP-SP-10-10-1 General).",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING FLS FUNCTION - FLS PRINCIPLE (altimeter setting paragraph, immediately before EARTH CURVATION)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2586,
+  "note": "FLS-equipped aircraft only (9V-NCK..NCO, TNG..TNM). Ident and page stamp of this sub-paragraph not captured."
+ },
+ {
+  "phase": "approach",
+  "topic": "FINAL APP guidance - cold weather operations (minimum OAT)",
+  "lvo": false,
+  "text": "COLD WEATHER OPERATIONS: For all Non Precision Approaches, there is a minimum OAT. Below this temperature, the error on the barometric altitude is no longer acceptable, and altitude should be corrected in temperature. As it is not authorized to make these altitude corrections to the final approach segment of the FM Flight Plan (F-PLN) through the MCDU, it is not possible to use FINAL APP when OAT is below this minimum OAT. The flight crew must then use selected vertical guidance. This minimum OAT is indicated on the approach chart or must be defined by the operator based on the terrain profile (plus adequate margin).",
+  "ref": "FCTM PR-NP-SOP-190-GUI Approach - APPROACH USING FINAL APP GUIDANCE - COLD WEATHER OPERATIONS (Ident PR-NP-SOP-190-GUI-D-00019392.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.293-294, P 23/36-24/36, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2852
+ },
+ {
+  "phase": "approach",
+  "topic": "Cold weather paragraphs by approach type - survey result",
+  "lvo": false,
+  "text": "Survey of PR-NP-SOP-190-GUI: a 'COLD WEATHER OPERATIONS' sub-section exists only under (1) APPROACH USING FLS FUNCTION and (2) APPROACH USING FINAL APP GUIDANCE. No cold weather paragraph exists under APPROACH USING LOC G/S GUIDANCE (ILS / LVO) or APPROACH USING FPA GUIDANCE; for selected FPA the FPA and altitude corrections are given only in PR-NP-SP-10-10-1 In Flight - Approach - Barometer Indications.",
+  "ref": "FCTM PR-NP-SOP-190-GUI (pdf-p.271-306, 26 MAY 26) - keyword search 'cold', 'altitude correction', 'corrected in temperature'",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2741,
+  "note": "Extractor's search finding, not manual text."
+ },
+ {
+  "phase": "landing",
+  "topic": "Rollout - crosswind, reversers and contaminated runway",
+  "lvo": false,
+  "text": "CROSSWIND CONDITIONS: The flight crew will avoid setting side stick into the wind as it increases the weathercock effect (it creates a differential down force on the wheels into the wind side). The reversers have a destabilizing effect on the airflow around the rudder and thus decrease the efficiency of the rudder. Furthermore they create a side force, in case of a remaining crab angle, which increases the lateral skidding tendency of the aircraft. This adverse effect is quite noticeable on contaminated runways with crosswind. In case a lateral control problem occurs in high crosswind landing, the pilot will consider to set reversers back to REV IDLE.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - ROLLOUT (Ident PR-NP-SOP-250-00020015.0001001 / 04 NOV 20, Applicable to ALL). pdf-p.314, P 8/20, 26 MAY 26 - CROSSWIND CONDITIONS",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3391
+ },
+ {
+  "phase": "landing",
+  "topic": "Rollout - differential braking on wet and contaminated runways",
+  "lvo": false,
+  "text": "At lower speeds, the directional control of the aircraft is more problematic, more specifically on wet and contaminated runways. Differential braking is to be used if necessary. On wet and contaminated runways, the same braking effect may be reached with full or half deflection of the pedals; additionally the anti skid system releases the brake pressure on both sides very early when the pilot presses on the pedals. Thus if differential braking is to be used, the flight crew will totally release the pedal on the opposite side to the expected turn direction.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - ROLLOUT (Ident PR-NP-SOP-250-00020015.0001001 / 04 NOV 20, Applicable to ALL). pdf-p.314, P 8/20, 26 MAY 26 - CROSSWIND CONDITIONS",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3400
+ },
+ {
+  "phase": "landing",
+  "topic": "Deceleration - ROP alert",
+  "lvo": false,
+  "text": "Three systems are involved in braking once the aircraft is on the ground: the ground spoilers, the thrust reversers, the wheel brakes. In the case of ROP alert, the flight crew must immediately apply the associated operating techniques (Refer to AS-ROWROP Operating Techniques).",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3415,
+  "note": "ROP sentence only in the variant applicable to ROPS aircraft (9V-NCA..NCF, NCH..NCO, TNG..TNM)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Reverse thrust efficiency and speeds",
+  "lvo": false,
+  "text": "REVERSE THRUST EFFICIENCY: Thrust reversers are more efficient at high speeds: The flight crew must select reverse thrust immediately after main landing gear touchdown. Below 70 kt, thrust reversers efficiency rapidly decreases. Below 60 kt with REV MAX selected, engine stall may occur. Therefore, it is recommended to reduce the reverse thrust to REV IDLE at 70 kt, and keep REV IDLE until taxi speed. However in an emergency case, the flight crew must keep REV MAX until full-stop of the aircraft. At taxi speed, and not above, stow the thrust reversers before leaving the runway, in order to avoid foreign object ingestion.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - REVERSE THRUST EFFICIENCY",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3432,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "landing",
+  "topic": "Reverse thrust selection - dry / wet / contaminated",
+  "lvo": false,
+  "text": "REVERSE THRUST SELECTION: The selection of REV MAX is the standard practice for landing. LANDING ON DRY RUNWAYS: On DRY runways, the flight crew may select REV IDLE. LANDING ON WET RUNWAYS: On WET runways, the flight crew may select REV IDLE, if all the conditions described in the SOP DESCENT PREPARATION (Refer to FCOM/PRO-NOR-SOP-16 Descent Preparation - General) are satisfied. LANDING ON CONTAMINATED RUNWAYS: On contaminated runways, the flight crew must select REV MAX.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - REVERSE THRUST SELECTION",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3441,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "planning",
+  "topic": "ALD / RLD definitions (dispatch landing distance, dry and wet)",
+  "lvo": false,
+  "text": "DEFINITIONS: ALD: The Actual Landing Distance is the distance used on a dry runway from the crossing of the runway threshold at 50 ft until full-stop of the aircraft, using maximum manual braking. No reverse thrust is considered for the calculation of the ALD. The ALD is demonstrated during flight test campaign for certification purpose. RLD dry: The Required Landing Distance on a dry runway is a factored ALD. The factor is 1.67. (RLD dry = ALD x 1.67). RLD wet: The Required Landing Distance on a wet runway is a factored ALD. The factor is 1.92 (RLD wet = RLD dry x 1.15).",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - REMINDER ON LANDING DISTANCE COMPUTATION AT DISPATCH FOR DRY AND WET RUNWAYS - DEFINITIONS. pdf-p.316, P 10/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3455,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent. No RLD definition for contaminated runways is given in the FCTM."
+ },
+ {
+  "phase": "planning",
+  "topic": "Dispatch landing distance conditions (RLD)",
+  "lvo": false,
+  "text": "DISPATCH CONDITIONS: For landing distance computation at dispatch, the airline uses the RLD. Landing distances computed at dispatch for wet runways provide only reduced margins in comparison with landing distances achievable in operations with the use of REV IDLE. Sufficient margins are restored when the flight crew uses REV MAX. The runway slope is not considered for the landing distance computation at dispatch. On a destination airport with multiple runways, the landing distance computation at dispatch may be performed on the longest landing runway with no wind. The expected landing runway may be used for the landing distance computation at dispatch with forecast wind at landing. If the wind condition changes at landing, the flight crew must perform a new landing distance computation.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - REMINDER ON LANDING DISTANCE COMPUTATION AT DISPATCH - DISPATCH CONDITIONS. pdf-p.316, P 10/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3465,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "REV IDLE on wet runways - MEDIUM TO POOR check; wet may be worse than wet",
+  "lvo": false,
+  "text": "LANDING WITH REV IDLE ON WET RUNWAYS: The landing distance computation at dispatch (RLD) does not consider REV IDLE operation. Therefore, it is necessary to perform a computation to consider REV IDLE operation, as described in the SOP DESCENT PREPARATION (Refer to FCOM/PRO-NOR-SOP-16 Descent Preparation - General). This may be done before the flight. At descent preparation, if the flight crew considers the use of REV IDLE on a wet runway, they should be able to confirm a MEDIUM TO POOR landing distance computation with no reverse credit on the predicted landing runway. A MEDIUM TO POOR computation enables the flight crew to consider extreme situations where a runway reported wet is worse than wet. If a runway reported wet is water contaminated, the braking action is a function of the water depth. During active precipitation or shortly afterwards, the water depth is variable, and therefore difficult to evaluate and to report accurately. Therefore on runways reported wet, the real friction coefficient may be significantly less than expected and/or aquaplaning may occur. When REV IDLE is used, the maximum possible deceleration of the aircraft mainly depends on the runway friction coefficient.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - LANDING WITH REV IDLE ON WET RUNWAYS. pdf-p.316-317, P 10/20-11/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3476,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "landing",
+  "topic": "Wheel brakes and anti-skid",
+  "lvo": false,
+  "text": "WHEEL BRAKES: Wheel brakes contribute the most to aircraft deceleration on the ground. Many factors may affect efficient braking such as load on the wheels, tire pressure, runway pavement characteristics and runway contamination and braking technique. The only factor over which the pilot has any control is the use of the correct braking technique. ANTI-SKID: The anti-skid system adapts pilot applied brake pressure to runway conditions by sensing an impending skid condition and adjusting the brake pressure to each individual wheel as required. The anti-skid system maintains the skidding factor (slip ratio) close to the maximum friction force point. Full pedal braking with anti-skid provides a deceleration rate of 10 kt/sec.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - WHEEL BRAKES / ANTI-SKID. pdf-p.317, P 11/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3493,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "landing",
+  "topic": "Autobrake use guidelines (contaminated runway, poor visibility, autoland)",
+  "lvo": false,
+  "text": "BRAKES: The use of auto brake versus pedal braking should observe the following guidelines: - The use of A/BRAKE is usually preferable because it minimizes the number of brake applications and thus reduces brake wear. Additionally, the A/BRAKE provides a symmetrical brake pressure application which ensures an equal braking effect on both main landing gear wheels on wet or evenly contaminated runway. More particularly, the A/BRAKE is recommended on short, wet, contaminated runway, in poor visibility conditions and in Auto land. - The use of LO auto brake should be preferred on long and dry runways whereas the use of MED auto brake should be preferred for short or contaminated runways. The use of MAX auto brake is not recommended. - On very short runways, the use of pedal braking is to be envisaged since the pilot may apply full pedal braking with no delay after touch down. - On very long runways, the use of pedal braking may be envisaged if the pilot anticipates that braking will not be needed. - In case of pedal braking, do not ride the brakes but apply pedal braking when required and modulate the pressure without releasing.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - WHEEL BRAKES - BRAKES. pdf-p.317, P 11/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3504,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent. Relevant to both cold weather and LVO (autobrake recommended in poor visibility and autoland)."
+ },
+ {
+  "phase": "landing",
+  "topic": "DECEL light on contaminated runway",
+  "lvo": false,
+  "text": "The green DECEL light comes on when the actual deceleration is 80 % of the selected rate. For example the DECEL light might not appear when the autobrake is selected on a contaminated runway, because the deceleration rate is not reached with the autobrake properly functioning. Whereas the DECEL light might appear with LO selected on a dry runway while only the reversers achieve the selected deceleration rate without autobrake being actually activated. In other words, the DECEL light is not an indicator of the autobrake operation as such, but that the deceleration rate is reached. Since the auto brake system senses deceleration and modulates brake pressure accordingly, the timely application of MAX reverse thrust will reduce the actual operation of the brakes themselves, thus the brake wear and temperature. Auto-brake does not relieve the pilot of the responsibility of achieving a safe stop within the available runway length.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - WHEEL BRAKES - BRAKES. pdf-p.317-318, P 11/20-12/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3522,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent."
+ },
+ {
+  "phase": "landing",
+  "topic": "Deceleration in crosswind - drift and recovery technique",
+  "lvo": false,
+  "text": "CROSS WIND CONDITIONS: The reverse thrust side force and crosswind component can combine to cause the aircraft to drift to the downwind side of the runway if the aircraft is allowed to weathercock into wind after landing. Additionally, as the anti-skid system will be operating at maximum braking effectiveness, the main gear tire cornering forces available to counteract this drift will be reduced. To correct back to the centreline, the pilot must reduce reverse thrust to REV IDLE and release the brakes. This will minimise the reverse thrust side force component, without the requirement to go through a full reverser actuating cycle, and provide the total tire cornering forces for realignment with the runway centreline. Rudder and differential braking should be used, as required, to correct back to the runway centreline. When re-established on the runway centreline, the pilot should re-apply braking and reverse thrust as required.",
+  "ref": "FCTM PR-NP-SOP-250 Landing - DECELERATION (Ident PR-NP-SOP-250-00020013.0002001 / 04 NOV 20). pdf-p.314-318, P 8/20-12/20, 26 MAY 26 - CROSS WIND CONDITIONS. pdf-p.318-319, P 12/20-13/20",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3536,
+  "note": "Applicable to 9V-NCA..NCF, NCH..NCO, TNG..TNM (Criteria P15323, SA; Ident ...20013.0002001). The same text is repeated at line ~3555 onward for 9V-TNA..TNF, TRO, TRP, TRS..TRV (Ident ...20013.0001001), identical except that the ROP-alert sentence is absent. Figures 'Braking Force and Cornering Force vs Antiskid' and 'Directional Control During Crosswind Landing' not extractable."
+ },
+ {
+  "phase": "failures",
+  "topic": "Rejected takeoff - above 100 kt on slippery runways",
+  "lvo": false,
+  "text": "Above 100 kt, and below V1: Rejecting the takeoff at these speeds is a more serious matter, particularly on slippery runways. It could lead to a hazardous situation, if the speed is approaching V1. At these speeds, the Captain should be \"go-minded\" and very few situations should lead to the decision to reject the takeoff: 1. Fire alert, or severe damage 2. Sudden loss of engine thrust 3. Malfunctions or conditions that give unambiguous indications that the aircraft will not fly safely 4. If any ECAM alert is triggered. Exceeding the EGT red line or nose gear vibration should not result in the decision to reject takeoff above 100 kt. (Below 100 kt: the decision may be taken at the Captain's discretion; the Captain should seriously consider discontinuing the takeoff if any ECAM alert is activated. Above V1: takeoff must be continued.)",
+  "ref": "FCTM PR-AEP-MISC Rejected Takeoff - DECISION MAKING - SPEED CONSIDERATIONS (Ident PR-AEP-MISC-C-00016358.0001001 / 12 MAY 26, revised paragraph). pdf-p.470-471, P 18/32-19/32, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2085,
+  "note": "No RTO guidance specific to low visibility was found in the three FCTM files."
+ },
+ {
+  "phase": "failures",
+  "topic": "Rejected takeoff - factors: runway friction lower than expected",
+  "lvo": false,
+  "text": "Among the factors that can detract from RTO stopping margins the text lists: 'Delay in initiating the stopping procedure' and 'Runway friction coefficient lower than expected'. Thorough pre-flight preparation and a conscientious exterior inspection can eliminate the effect of some of these factors. Any change to the planned conditions requires the crew to re-calculate the takeoff data; the crew should not be pressured into accepting a takeoff clearance before being fully ready.",
+  "ref": "FCTM PR-AEP-MISC Rejected Takeoff - (preparation paragraph preceding DECISION MAKING). pdf-p.470, P 18/32, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2060,
+  "note": "Only the tail of this list was read (lines 2060-2069); the head of the list was not extracted."
+ },
+ {
+  "phase": "failures",
+  "topic": "RTO technique - DECEL light on contaminated runway; reverse; braking",
+  "lvo": false,
+  "text": "RTO TECHNIQUE notes: (1) The flight crew may use the full reverse until the aircraft is fully stopped. But, if there is enough runway available at the end of the deceleration, the flight crew should reduce reverse thrust when passing 70 kt. (2) Annunciation of the deceleration means that the flight crew feels the deceleration, and confirms it by the Vc trend on the PFD. If the autobrake is on, the DECEL light may come on when the actual deceleration is 80 % of the selected rate. However, the DECEL light is not an indicator of the proper autobrake operation and is not a criteria to confirm the deceleration. For instance, the DECEL light might not appear on a contaminated runway, with the autobrake working properly, due to the effect of the antiskid. - If a rejected takeoff is initiated and A/BRK MAX decelerates the aircraft, the captain will avoid pressing the pedals (which might be a reflex action). - If the autobrake is inoperative or if the takeoff is rejected prior to 72 kt (autobrake not active and no deployment of spoilers), the captain simultaneously reduces thrust and applies maximum pressure on both pedals. The aircraft will stop in the minimum distance, only if the brake pedals are maintained fully pressed until the aircraft comes to a stop.",
+  "ref": "FCTM PR-AEP-MISC Rejected Takeoff - RTO TECHNIQUE (Ident PR-AEP-MISC-C-00016359.0002001 / 03 MAY 23). pdf-p.472-473, P 20/32-21/32, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2123,
+  "note": "The RTO task-sharing table itself is a graphic and did not extract (only footnotes (1) and (2) survive) - verify against PDF."
+ },
+ {
+  "phase": "failures",
+  "topic": "[MEM] LOSS OF BRAKING - felt deceleration on wet/contaminated runways",
+  "lvo": false,
+  "text": "The [MEM] LOSS OF BRAKING must be applied only if the flight crew does not perceive any effect on the deceleration when applying manual braking. On wet/contaminated runways, the flight crew must keep in mind that the felt deceleration may be lower than on a dry runway. On wet/contaminated runways, the pilot may feel the antiskid cycling with a small deceleration rate. As per design, the antiskid cycling leads from time to time to short periods of brakes release to avoid wheel locking. In addition, when the reverse thrust is reduced from REV MAX to REV IDLE, the flight crew should be prepared to perceive a change in the felt deceleration. In these conditions, the undue application of the [MEM] LOSS OF BRAKING can affect the landing performance.",
+  "ref": "FCTM PR-AEP-BRK Loss of Braking - GENERAL (Ident PR-AEP-BRK-00019299.0002001 / 03 MAY 23, Applicable to ALL)",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 76,
+  "note": "Page stamp not captured."
+ },
+ {
+  "phase": "failures",
+  "topic": "Engine vibrations - icing suspected: ice shedding procedure",
+  "lvo": false,
+  "text": "Engine vibrations can be due to (among others) fan icing. High engine vibration alone does not require an engine in-flight shutdown. The flight crew first checks the engine parameters and crosschecks them with the other engine. Then the flight crew determines if icing is suspected or not. The flight crew should suspect icing if N1 vibrations occur without variation on other engine parameters. If the flight crew notices unexpected behavior on other engine parameters, the flight crew should consider that icing is not suspected. These checks take into account the cases of engine problems in icing conditions, and also the cases of vibrations due to icing, out of standard icing conditions. If the flight crew suspects icing, and if flight conditions permit, the flight crew should shed the ice with the following procedure: - The flight crew disconnects the A/THR - The flight crew performs several large thrust variations from idle to a thrust compatible with the flight phase. It may be necessary to perform several engine run-ups (decrease and then increase of thrust) to fully shed the ice. If the flight crew does not suspect icing, and if flight conditions permit, the flight crew reduces thrust to make the vibrations decrease, and stay below the ECAM alert and ECAM advisory threshold. If the vibrations do not decrease, there may be another problem with the engine. During the taxi-in phase, the flight crew may consider to shut down the engine if vibrations were experienced in flight or during taxi.",
+  "ref": "FCTM PR-AEP-ENG ENGINE VIBRATIONS (Ident PR-AEP-ENG-00018101.0002001 / 18 NOV 21; Criteria 31-1608, 31-1609, P21265, SA). pdf-p.428-429, P 22/28-23/28, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 863,
+  "note": "Applicable to all listed aircraft except 9V-TNA (ECAM alert leads to [QRH] HIGH ENGINE VIBRATION). Variant for 9V-TNA (Ident ...18101.0001001 / 20 MAR 17, line ~902): same icing logic, but entry is via ECAM advisory -> QRH ECAM ADVISORY CONDITIONS -> QRH HIGH ENGINE VIBRATION, and thrust is reduced to 'stay below the advisory threshold'."
+ },
+ {
+  "phase": "failures",
+  "topic": "Engine stall - transient stall in icing; anti-ice ON to increase bleed demand",
+  "lvo": false,
+  "text": "The flight crew can consider an engine relight if the engine stall was suspected as transient. A transient stall is a temporary engine compressor surge. It can occur for example in the case of temporary icing conditions or when operating the engine at high altitudes with low engine compressor surge margin. If the engine parameters are normal [at idle]: The flight crew selects the anti-ice on, in order to increase the bleed demand. This reduces the pressure at the exit of the compressor, and helps the airflow to circulate in the engine turbine from front to rear. Then, the flight crew slowly advances the thrust levers, as long as the engine stall does not [recur - sentence continues beyond extracted range].",
+  "ref": "FCTM PR-AEP-ENG Engine Stall. pdf-p.427, P 21/28, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 811,
+  "note": "Section Ident not captured; last sentence truncated at extraction boundary."
+ },
+ {
+  "phase": "failures",
+  "topic": "Engine failure causes - icing; EO ceiling with anti-icing off",
+  "lvo": false,
+  "text": "An engine flameout can be due to many reasons, for example: Fuel starvation; Encounter with volcanic ash, sand or dust clouds; Heavy rain, or hail, or icing; Bird strike; Engine stall; Engine control system malfunction. [Engine failure in cruise, standard strategy:] The REC MAX EO Cruise altitude, which equates to LRC Engine-Out maximum FL with anti-icing off, is displayed on the MCDU PROG page.",
+  "ref": "FCTM PR-AEP-ENG ENGINE FAILURE - GENERAL (Ident PR-AEP-ENG-00016338.0001001 / 05 MAY 26, Applicable to ALL) and Engine Failure During Cruise - STANDARD STRATEGY (pdf-p.422, P 16/28, 26 MAY 26)",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 497,
+  "note": "REC MAX EO is computed with anti-icing OFF: with anti-ice on, the actual EO ceiling will differ (FCTM gives no correction)."
+ },
+ {
+  "phase": "failures",
+  "topic": "One engine inoperative - autoland available",
+  "lvo": true,
+  "text": "ONE ENGINE INOPERATIVE - LANDING: Autoland is available with one engine inoperative, and maximum use of the AP should be made to minimise crew workload. If required, a manual approach and landing with one engine inoperative is conventional.",
+  "ref": "FCTM PR-AEP-ENG ONE ENGINE INOPERATIVE - LANDING (Ident PR-AEP-ENG-00018104.0001001 / 19 APR 17, Applicable to ALL). pdf-p.432, P 26/28, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 1014,
+  "note": "The landing capability (CAT 2 / CAT 3 SINGLE etc.) with one engine out is not stated in the FCTM; see QRH/OPS Required Equipment for CAT2 and CAT3 (XREF)."
+ },
+ {
+  "phase": "failures",
+  "topic": "A/THR use with engine failure during autoland",
+  "lvo": true,
+  "text": "AUTOTHRUST USE - SUMMARY: Use of A/THR is recommended during the entire flight. It may be used in most failures cases, including: - Engine failure, even during autoland - Abnormal configurations.",
+  "ref": "FCTM AS-FG-10-2 Autothrust - AUTOTHRUST USE - SUMMARY (Ident AS-FG-10-2-00018253.0001001 / 20 MAR 17, Applicable to ALL). pdf-p.122, P 6/8, 26 MAY 26",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 309
+ },
+ {
+  "phase": "failures",
+  "topic": "Single hydraulic failure - landing capability CAT 3 SINGLE",
+  "lvo": true,
+  "text": "Single hydraulic failures have very little effect on the handling of the aircraft but will cause a degradation of the landing capability to CAT 3 SINGLE.",
+  "ref": "FCTM PR-AEP-HYD DUAL HYDRAULIC FAILURES - PREFACE (Ident PR-AEP-HYD-00019295.0001001 / 12 NOV 20, Applicable to ALL)",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 1326,
+  "note": "Page stamp not captured. Dual hydraulic failures: loss of AP (among other consequences)."
+ },
+ {
+  "phase": "failures",
+  "topic": "One erroneous ADR - autoland capability CAT 3 SINGLE",
+  "lvo": true,
+  "text": "ONE ADR OUTPUT IS ERRONEOUS AND THE TWO REMAINING ARE CORRECT: The ELACs and the FAC and/or FMGC eliminate the erroneous ADR. If one ADR deviates, and if this ADR is used to display the speed information on either the CAPT or F/O PFD, a NAV IAS DISCREPANCY and/or a NAV ADR DISAGREE ECAM caution is triggered. Furthermore, the autoland capability is downgraded to CAT 3 SINGLE.",
+  "ref": "FCTM PR-AEP-NAV Unreliable Airspeed Indication - CONSEQUENCES OF OBSTRUCTED PITOT TUBES OR STATIC PROBES. pdf-p.487, P 3/26, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2523,
+  "note": "A second, near-identical variant of this section exists at line ~2646 (different applicability group) with the same CAT 3 SINGLE statement; applicability of each variant not captured. Page number inferred from following page stamp (pdf-p.488 = P 4/26)."
+ },
+ {
+  "phase": "failures",
+  "topic": "Unreliable airspeed - pitot icing failure cases",
+  "lvo": false,
+  "text": "EXAMPLE OF FAILURE CASES AND THEIR CONSEQUENCES (icing rows):\n- Ice accretion due to pitot heat failure, or transient pitot blocked due to severe icing. Unobstructed drain holes. -> Total pressure leaks towards static pressure. IAS drop until obstruction cleared/fluctuation, if transient erratic A/THR is transient.\n- Ice accretion due to pitot heat failure, or pitot obstruction due to foreign objects. Obstructed drain holes. -> Total pressure blocked. Constant IAS in level flight, until obstruction is cleared. In climb, IAS increases. In descent, IAS decreases. Abnormal AP/FD and A/THR behavior: a. AP/FD pitch up in OP CLB to hold target IAS. b. AP/FD pitch down in OP DES to hold target IAS.\nIN-SERVICE EXPERIENCE: The majority of unreliable speed events at low altitude are permanent situations, due to the obstruction of pitot probes by rain, severe icing, or foreign objects. At high altitude, typically above FL 250, the cases of unreliable speed situation are mostly a temporary phenomenon: usually due to contamination of the pitots, by water or ice, in particular meteorological conditions; such a contamination typically disappears after few minutes, allowing to recover normal speed indications.",
+  "ref": "FCTM PR-AEP-NAV Unreliable Airspeed Indication - EXAMPLE OF FAILURE CASES AND THEIR CONSEQUENCES / IN-SERVICE EXPERIENCE OF HIGH ALTITUDE PITOT OBSTRUCTIONS. pdf-p.488-489, P 4/26-5/26, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2553,
+  "note": "Table garbled, verify against PDF (two-column table interleaved in extract; icing rows reconstructed). A duplicate variant of the table exists at line ~2684."
+ },
+ {
+  "phase": "failures",
+  "topic": "Unreliable speed procedure - triggered by ANTI ICE PITOT alerts",
+  "lvo": false,
+  "text": "The flight crew should consider applying the \"UNRELIABLE SPEED INDICATION\" procedure when: - The \"ADR CHECK PROC... APPLY\" or the \"UNREL SPD PROC... APPLY\" is displayed on ECAM, for example due to the NAV ADR DISAGREE alert, or due ANTI ICE ALL(CAPT+F/O)(CAPT+STBY)(F/O+STBY) PITOT alert - The flight crew suspects an erroneous indication, without any ECAM alert.",
+  "ref": "FCTM PR-AEP-NAV Unreliable Airspeed Indication - WHEN TO APPLY THIS PROCEDURE?",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2903,
+  "note": "Ident/page stamp not captured."
+ },
+ {
+  "phase": "failures",
+  "topic": "Stall - effect of ice accretion; stall warning margin with contaminated wings",
+  "lvo": false,
+  "text": "Speed brake extension and ice accretion reduce the maximum lift coefficient. Flight control laws and stall warning threshold take into account these possible degradations. Loss of lift is only dependant on AOA. The AOAstall depends on: Aircraft configuration (slats, flaps, speed brakes); Mach and altitude; Wing contamination. Stall warnings: aural and visual stall warnings are designed to sound and appear on PFD when AOA exceeds a given threshold, which depends on the aircraft configuration. These warnings provide sufficient margin to alert the flight crew in advance of the actual stall even with contaminated wings.",
+  "ref": "FCTM PR-AEP-MISC Stall Recovery - (lift coefficient discussion) and STALL RECOGNITION (Ident PR-AEP-MISC-D-00016362.0002001 / 20 MAR 17). pdf-p.477-478, P 25/32-26/32, 26 MAY 26",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2199
+ },
+ {
+  "phase": "failures",
+  "topic": "Stall warning at liftoff - ice ridges as cause of spurious warning",
+  "lvo": false,
+  "text": "STALL WARNING AT LIFTOFF: If the stall warnings are triggered at liftoff, the flight crew must fly the appropriate thrust and pitch for takeoff in order to ensure a safe flight path and attempt to stop the stall warnings. The flight crew applies TOGA thrust in order to get the maximum available thrust. Simultaneously, the flight crew must target a pitch angle of 15 ° and maintain wings level in order to ensure safe climb. Then, when a safe flight path and speed are achieved, if the stall warnings are still activated the flight crew must consider that they are spurious warnings. Spurious stall warnings at liftoff may be triggered in the case of: - Damage to the AOA probes - Ice Ridges degrading pitot and AOA - Wake Vortex.",
+  "ref": "FCTM PR-AEP-MISC Stall Recovery - STALL WARNING AT LIFTOFF",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 2251,
+  "note": "Ident/page stamp not captured (between pdf-p.478 and the Volcanic Ash section)."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "ROW 'RWY TOO SHORT' wording (aircraft with ROPS runway condition selector, 9V-NCE..NCO / TNG..TNM): the extract gives two consecutive sentences for the same PFD message 'RWY TOO SHORT' - first 'the flight crew considers to perform a go-around', then 'the flight crew must perform a go-around'. As printed in the text extract these conflict; the PDF almost certainly distinguishes two different message presentations (lost in extraction). Verify against PDF before teaching.",
+  "ref": "FCTM AS-ROWROP OPERATING TECHNIQUES - ROW ALERTS DURING FINAL APPROACH (Ident AS-ROWROP-10-00018596.0003001 / 02 MAY 24). pdf-p.137",
+  "file": "FCTM AS Aircraft systems.txt",
+  "line": 604
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Reverse thrust on contaminated runway at low speed: PR-NP-SOP-250 says 'On contaminated runways, the flight crew must select REV MAX' and (general) recommends reducing to REV IDLE at 70 kt (engine stall may occur below 60 kt with REV MAX), keeping REV MAX to full stop only in an emergency. PR-NP-SP-10-10-1 Landing says 'If necessary, REV MAX can be used until the aircraft is fully stopped', but also that on dry snow reversers may reduce visibility at low speeds and 'reverse thrust should be reduced to idle, if applicable'. Not a hard contradiction, but the two sections must be read together.",
+  "ref": "FCTM PR-NP-SOP-250 Deceleration (pdf-p.315) vs PR-NP-SP-10-10-1 Landing - Braking Action (pdf-p.358)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3435
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "CAT II manual landing vs autoland: LVO general paragraph says automatic landing is 'the preferred landing technique in CAT II conditions'; the strategy table says Autoland 'Recommended' for CAT II with flying technique 'AP/FD + A/THR down to DH'; Flare/Landing paragraph allows manual landing with PF taking over 'at 80 ft at the latest'. Consistent, but note CAT 3 SINGLE definition says 'This minimum DH is 50 ft' while CAT III operations 'with or without DH' apply only with CAT 3 DUAL - no conflict, wording nuance only.",
+  "ref": "FCTM PR-NP-SOP-190-GUI LVO (pdf-p.272-278)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2301,
+  "note": "Nuance, not a true conflict."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Task assignment said the cold weather block includes an 'After start' sub-section: none exists in PR-NP-SP-10-10-1 at this revision (sub-sections are GENERAL, EXTERIOR INSPECTION, COCKPIT PREPARATION, AIRCRAFT DEICING/ANTI-ICING ON GROUND, TAXI-OUT, TAKEOFF, IN FLIGHT, LANDING, TAXI-IN). Likewise there is no separate 'Parking' heading: the cold soak sentence sits at the end of TAXI-IN.",
+  "ref": "FCTM PR-NP-SP-10-10-1 (pdf-p.353-360, P 1/8-8/8, 21 MAY 25)",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4501,
+  "note": "Structure note for the app builder; not a conflict between passages."
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/PRO-NOR-SUP-ADVWXR Before Fluid Spraying (de-icing/anti-icing procedure steps).",
+  "ref": "Referenced from FCTM PR-NP-SP-10-10-1 Aircraft Deicing/Anti-icing on Ground",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4571
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions (ice shedding run-up values/intervals).",
+  "ref": "Referenced from FCTM PR-NP-SP-10-10-1 Taxi-out",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4594
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion.",
+  "ref": "Referenced from FCTM PR-NP-SP-10-10-1 In Flight - Approach",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4645
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Holdover time tables ('applicable tables') and the pre-takeoff check - not in FCTM; operator/FCOM/OM source not named.",
+  "ref": "Referenced from FCTM PR-NP-SP-10-10-1 Aircraft Deicing/Anti-icing on Ground",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 4561
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/LIM-AFS-20 Maximum Wind Conditions for ILS/MLS CAT II or CAT III and for GLS CAT I or CAT II (autoland wind limits).",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI LVO - Approach Preparation - Limitations",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2355
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/LIM-AFS-20 Automatic Landing - Airport Elevation (autoland maximum altitude).",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI LVO - Approach Preparation - Limitations",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2358
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH/OPS Required Equipment for CAT2 and CAT3.",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI LVO - Flight Preparation / Aircraft Capability",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2361
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Airline authorization for practice autoland in CAT I or better; operator crew qualification/recency rules for CAT II/III; RVR minima - operator documents (OM-A / OM-C) not provided.",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI LVO",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2510
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/LIM-AFS-10 Autopilot Function (Minimum Use Height of AP).",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI FINAL APP guidance",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2840
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Minimum OAT for NPA: 'indicated on the approach chart or must be defined by the operator' - approach charts / operator policy.",
+  "ref": "Referenced from FCTM PR-NP-SOP-190-GUI FINAL APP - Cold Weather Operations",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 2860
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/EFB-LDG-30 Runway Condition Assessment Matrix for Landing (the RCAM itself).",
+  "ref": "Referenced from FCTM PR-NP-SOP-160 Landing Performance",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1438
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/LIM-AG-OPS Crosswind for Takeoff and Landing (maximum crosswind vs runway condition).",
+  "ref": "Referenced from FCTM PR-NP-SOP-160 Landing Performance - Crosswind",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1494
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/DSC-46-10-40-30 BRAKING ACTION (BACF function).",
+  "ref": "Referenced from FCTM PR-NP-SOP-160 Landing Performance - AIREP of Braking Action",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1566
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/PRO-NOR-SOP-16 Descent Preparation - General (conditions for REV IDLE on wet runway).",
+  "ref": "Referenced from FCTM PR-NP-SOP-250 Deceleration - Reverse Thrust Selection",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3447
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Operator policy references: crosswind limitations 'according to the operator policy'; worst-RWYCC rule 'unless a specific operator policy applies'; Specially Prepared Winter Runway RWYCC 4 'if permitted by the operator policy'.",
+  "ref": "Referenced from FCTM PR-NP-SOP-160 Landing Performance",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 1495
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM/DSC-20-30 180 degrees Turn on Runway (minimum runway width).",
+  "ref": "Referenced from FCTM PR-NP-SOP-100 Taxi",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 583
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH HIGH ENGINE VIBRATION procedure; QRH ECAM ADVISORY CONDITIONS; QRH unreliable airspeed / engine relight procedures.",
+  "ref": "Referenced from FCTM PR-AEP-ENG Engine Vibrations; AS-WXR Ice Crystals",
+  "file": "FCTM PR-AEP Abnormal & emergency procedures.txt",
+  "line": 875
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Internal FCTM cross-references not extracted in full: AS-WXR Operations in Convective Weather; PR-NP-SOP-70 Seating Position and Adjustment of Rudder Pedals (rudder pedal recommendations); AS-ALTSM / AS-TLM / AS-APPSM Operating Techniques; PR-AEP-HYD Remaining Systems.",
+  "ref": "Referenced from FCTM various",
+  "file": "FCTM PR-NP Normal procedures.txt",
+  "line": 3794
+ }
+]

@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0f5f8a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Cold Wx">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<title>Cold Weather / LVO Mind Map</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: hub card, then branch panels in flight sequence as collapsible trees; every leaf carries a reference line.
+   LVO overlay: anything marked data-lvo is hidden unless <body class="lvo-on">. */
+:root{
+  --bg:#f6f7f4; --fg:#1d2320; --muted:#5d665f; --line:#d5dad4; --panel:#ffffff;
+  --accent:#0f5f8a; --accent-ink:#ffffff; --num:#9a4a00; --num-bg:#fff2e3;
+  --warn:#8a2a1a; --warn-bg:#fbe9e5; --gap:#3f4f9a; --gap-bg:#e9ecf8; --ok:#1f6b3a; --ok-bg:#e4f2e8;
+  --lvo:#6a3d9a; --lvo-bg:#f1e9f8;
+  --display:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121614; --fg:#e6e9e4; --muted:#9aa49c; --line:#2d3531; --panel:#1b211e;
+  --accent:#6fb6dc; --accent-ink:#0b1a24; --num:#f0b070; --num-bg:#33240f; --warn:#f29a86; --warn-bg:#3a1a14; --gap:#a9b6ef; --gap-bg:#1d2238; --ok:#8fd4a4; --ok-bg:#15301f;
+  --lvo:#c9a6ec; --lvo-bg:#2a1d3a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121614; --fg:#e6e9e4; --muted:#9aa49c; --line:#2d3531; --panel:#1b211e;
+  --accent:#6fb6dc; --accent-ink:#0b1a24; --num:#f0b070; --num-bg:#33240f; --warn:#f29a86; --warn-bg:#3a1a14; --gap:#a9b6ef; --gap-bg:#1d2238; --ok:#8fd4a4; --ok-bg:#15301f;
+  --lvo:#c9a6ec; --lvo-bg:#2a1d3a; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation;overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--fg);font-family:var(--display);font-size:15px;line-height:1.45;margin:0;
+  -webkit-user-select:none;user-select:none;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-top:calc(18px + env(safe-area-inset-top,0px));padding-bottom:calc(48px + env(safe-area-inset-bottom,0px))}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-size:1.55rem;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:1.05rem;margin:0}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.sub{color:var(--muted);margin:4px 0 0;max-width:62ch}
+.hub{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.hub .thesis{font-size:1.02rem;font-weight:500;margin:6px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:.74rem;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--fg);text-decoration:none;background:var(--bg)}
+.chip:hover,.chip:focus{border-color:var(--accent);outline:none}
+.chip[data-lvo]{border-color:var(--lvo);color:var(--lvo)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input{flex:1 1 180px;min-width:0;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg)}
+.tools button{font:inherit;font-size:.85rem;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
+.tools button:focus{outline:2px solid var(--accent);outline-offset:1px}
+.branch{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0;overflow:hidden;margin-bottom:10px}
+.branch>summary{list-style:none;cursor:pointer;padding:12px 16px;display:flex;align-items:baseline;gap:10px;border-left:5px solid var(--accent)}
+.branch>summary::-webkit-details-marker{display:none}
+.branch>summary .k{font-family:var(--mono);font-size:.78rem;color:var(--accent);min-width:2ch}
+.branch>summary .n{font-size:.78rem;color:var(--muted);margin-left:auto;font-family:var(--mono);white-space:nowrap}
+.branch[data-kind="warn"]>summary{border-left-color:var(--warn)}
+.branch[data-kind="warn"]>summary .k{color:var(--warn)}
+.branch[data-kind="gap"]>summary{border-left-color:var(--gap)}
+.branch[data-kind="gap"]>summary .k{color:var(--gap)}
+.branch[data-kind="ok"]>summary{border-left-color:var(--ok)}
+.branch[data-kind="ok"]>summary .k{color:var(--ok)}
+.branch[data-lvo]>summary{border-left-color:var(--lvo)}
+.branch[data-lvo]>summary .k{color:var(--lvo)}
+.body{padding:4px 16px 14px 16px}
+.tree{list-style:none;margin:0;padding:0}
+.tree ul{list-style:none;margin:0;padding-left:14px;border-left:1px solid var(--line)}
+.tree li{margin:0;padding:5px 0 5px 10px;position:relative}
+.tree li::before{content:"";position:absolute;left:0;top:16px;width:8px;height:1px;background:var(--line)}
+.tree li[data-lvo]{border-left:3px solid var(--lvo);padding-left:10px;margin-left:-2px}
+.tree details>summary{cursor:pointer;list-style:none;font-weight:600}
+.tree details>summary::-webkit-details-marker{display:none}
+.tree details>summary::before{content:"+";display:inline-block;width:1.1em;color:var(--accent);font-family:var(--mono)}
+.tree details[open]>summary::before{content:"–"}
+.tree .leaf{display:block}
+.tree .ref{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:2px}
+.num{font-family:var(--mono);background:var(--num-bg);color:var(--num);padding:0 4px;border-radius:4px;font-size:.92em;font-variant-numeric:tabular-nums}
+.tag{font-family:var(--mono);font-size:.68rem;padding:1px 6px;border-radius:4px;vertical-align:middle;margin-left:4px;white-space:nowrap}
+.tag.warn{background:var(--warn-bg);color:var(--warn)}
+.tag.gap{background:var(--gap-bg);color:var(--gap)}
+.tag.gen{background:var(--gap-bg);color:var(--gap)}
+.tag.ok{background:var(--ok-bg);color:var(--ok)}
+.tag.lvo{background:var(--lvo-bg);color:var(--lvo);margin-left:0;margin-right:5px}
+.xn{display:block;font-size:.8rem;color:var(--muted);font-style:italic;margin-top:2px}
+.src{font-family:var(--mono);font-size:.72rem;color:var(--accent);display:block}
+.q{font-weight:600}
+.tblwrap{overflow-x:auto;margin:6px 0}
+table{border-collapse:collapse;font-size:.85rem;min-width:420px;font-variant-numeric:tabular-nums}
+th,td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+td.r{text-align:right}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0 4px}
+.flow div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:.8rem}
+.flow b{display:block;font-family:var(--mono);font-size:.7rem;color:var(--accent);margin-bottom:3px}
+.flow div[data-lvo]{border-color:var(--lvo)}
+.flow div[data-lvo] b{color:var(--lvo)}
+@media (max-width:560px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+mark{background:var(--num-bg);color:inherit;padding:0 1px}
+.hiddenli{display:none}
+a.jump{color:var(--accent);text-decoration:underline dotted;text-underline-offset:2px;font-weight:500}
+a.jump::after{content:" \2197";font-size:.8em}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{background:var(--num-bg)}100%{background:transparent}}
+@media (prefers-reduced-motion:reduce){.flash{animation:none}}
+#back{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;font:inherit;font-size:.9rem;font-weight:600;padding:10px 14px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);box-shadow:0 2px 10px rgba(0,0,0,.18);cursor:pointer}
+#back:focus{outline:2px solid var(--fg);outline-offset:2px}
+.tl{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tl ol{list-style:none;margin:10px 0 0;padding:0 0 0 22px;border-left:2px solid var(--accent)}
+.tl li{position:relative;padding:4px 0 10px 12px}
+.tl li::before{content:"";position:absolute;left:-28px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--panel)}
+.tl li[data-lvo]::before{background:var(--lvo)}
+.tl li.ph{padding-top:12px;font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.tl li.ph::before{width:14px;height:14px;left:-30px;top:14px;background:var(--panel);border:3px solid var(--accent)}
+.tl .step{display:block}
+.tl .ref{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:2px}
+
+/* PWA shell: sticky bar holds the tabs and the LVO switch */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;flex-direction:column;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px}
+.tabs{display:flex;gap:4px}
+.tabs button{flex:1 1 0;min-width:0;font:inherit;font-size:.86rem;font-weight:600;padding:9px 6px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+.tabs button:focus{outline:2px solid var(--accent);outline-offset:1px}
+.lvosw{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);cursor:pointer;font-size:.86rem}
+.lvosw input{width:20px;height:20px;margin:0;accent-color:var(--lvo);flex:none}
+.lvosw b{font-weight:600}
+.lvosw .st{margin-left:auto;font-family:var(--mono);font-size:.7rem;color:var(--muted);text-align:right}
+body.lvo-on .lvosw{background:var(--lvo-bg);border-color:var(--lvo)}
+body.lvo-on .lvosw b,body.lvo-on .lvosw .st{color:var(--lvo)}
+body:not(.lvo-on) [data-lvo]{display:none !important}
+.ac-hide{display:none !important}
+.opts{display:flex;gap:4px;flex-wrap:wrap}
+.opts .lvosw{flex:1 1 220px;min-width:0}
+.acsel{flex:1 1 200px;min-width:0;display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:.86rem}
+.acsel b{font-weight:600;white-space:nowrap}
+.acsel select{flex:1 1 auto;min-width:0;font:inherit;font-size:.86rem;padding:5px 6px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg)}
+body.ac-on .acsel{border-color:var(--accent)}
+body.ac-on .acsel b{color:var(--accent)}
+.tag.ac{background:var(--ok-bg);color:var(--ok);margin-left:0;margin-right:5px}
+@media (max-width:560px){.lvosw .st{display:none}}
+.view{display:flex;flex-direction:column;gap:18px}
+.view[hidden]{display:none}
+.ck{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.ck .ph{display:flex;align-items:baseline;gap:8px;margin:14px 0 6px;font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.ck .ph .cnt{margin-left:auto;color:var(--muted);font-weight:400;white-space:nowrap}
+.ck .ph button{font:inherit;font-size:.7rem;padding:2px 8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;text-transform:none;letter-spacing:0;white-space:nowrap}
+.ck label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;padding:7px 0;border-top:1px solid var(--line)}
+.ck label[data-lvo]{border-left:3px solid var(--lvo);padding-left:8px}
+.ck input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--accent)}
+.ck label.done .step{color:var(--muted);text-decoration:line-through}
+.ck .step{display:block}
+.ck .ref{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:2px}
+.ckbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.ckbar .prog{flex:1 1 140px;height:8px;border-radius:4px;background:var(--line);overflow:hidden;min-width:0}
+.ckbar .prog i{display:block;height:100%;background:var(--ok);width:0}
+.ckbar button{font:inherit;font-size:.85rem;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
+.offline{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
+footer{color:var(--muted);font-size:.78rem;max-width:70ch}
+@media (prefers-reduced-motion:no-preference){.branch>summary{transition:background .15s}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1>Cold Weather Ops Mind Map <span class="tag lvo" data-lvo style="font-size:.8rem;vertical-align:middle">+ LVO</span></h1>
+    <p class="sub" id="intro"></p>
+  </header>
+
+  <div class="bar">
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-view="map" aria-selected="true">Map</button>
+      <button type="button" role="tab" data-view="timeline" aria-selected="false">Timeline</button>
+      <button type="button" role="tab" data-view="checklist" aria-selected="false">Checklist</button>
+    </div>
+    <div class="opts">
+      <label class="lvosw" for="lvo"><input type="checkbox" id="lvo"><span><b>Low Visibility Ops</b></span><span class="st" id="lvost"></span></label>
+      <label class="acsel" for="ac"><b>Aircraft</b><select id="ac" aria-label="Aircraft"><option value="">All aircraft</option></select></label>
+    </div>
+  </div>
+
+  <div class="view" id="view-checklist" hidden>
+    <section class="ck">
+      <div class="eyebrow">Checklist</div>
+      <h2>Phase by phase, tick as you go</h2>
+      <p class="sub">Ticks are saved on this device. Reset all before the next winter sector. LVO rows appear only while the Low Visibility Ops box is ticked.</p>
+      <div class="ckbar"><div class="prog"><i id="ckprog"></i></div><span id="cktotal" class="offline"></span><button type="button" id="ckreset">Reset all</button></div>
+      <div id="cklist"></div>
+    </section>
+  </div>
+
+  <div class="view" id="view-timeline" hidden>
+  <section class="tl" id="timeline">
+    <div class="eyebrow">Timeline</div><h2>What to do, at which phase of flight</h2><p class="sub">One line per step, in the order you meet it from the crew room to the parking stand. Every step cites its paragraph; tap a link to open the full node in the Map.</p>
+    <ol id="tlist"></ol>
+  </section>
+  </div>
+
+  <div class="view" id="view-map">
+  <section class="hub" id="hub">
+    <div class="eyebrow">Hub</div>
+    <p class="thesis" id="thesis"></p>
+    <div class="flow" id="flow"></div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="Filter leaves (e.g. holdover, +3, RVR, ditching)" aria-label="Filter">
+    <button id="openAll" type="button">Expand all</button>
+    <button id="closeAll" type="button">Collapse all</button>
+  </div>
+
+  <div id="branches"></div>
+  </div>
+
+  <button id="back" type="button" hidden aria-label="Back to where you jumped from">↩ Back</button>
+
+  <footer><span class="offline" id="swstate"></span><br><span id="foot"></span></footer>
+</div>
+
+<script src="./data.js"></script>
+<script>
+// data.js defines CW = {eyebrow, intro, thesis, flow:[{h,t,lvo}], foot, B:[branch], T:[timeline]}
+// branch = {k, title, kind, lvo, nodes:[node]}; node = {t:text, r:ref, c:[children], id, lvo}; leaf when no c.
+// timeline entry = {ph:"phase"} or {t, r, id:jumpId, lvo}
+// Aircraft filter: node/step .ac = array of short registrations it applies to (e.g. ['TRO','TRP']), .acl = label for the tag; absent = all aircraft.
+// CW.fleet = [{g:'A320ceo (9V-TRx)', regs:['TRO',...]}]
+const J = (id, label) => `<a class="jump" href="#${id}">${label}</a>`;
+const B = CW.B, T = CW.T;
+const LVOTAG = '<span class="tag lvo">LVO</span>';
+const pre = x => (x.lvo?LVOTAG:'') + (x.ac?'<span class="tag ac">'+(x.acl||x.ac.join(' '))+'</span>':'');
+const mark = (el,x) => { if(x.lvo) el.dataset.lvo='1'; if(x.ac) el.dataset.ac=x.ac.join(' '); };
+
+document.getElementById('eyebrow').textContent = CW.eyebrow;
+document.getElementById('intro').innerHTML = CW.intro;
+document.getElementById('thesis').innerHTML = CW.thesis;
+document.getElementById('foot').innerHTML = CW.foot;
+const flow = document.getElementById('flow');
+CW.flow.forEach(f=>{ const d=document.createElement('div'); if(f.lvo) d.dataset.lvo='1'; d.innerHTML='<b>'+f.h+'</b>'+f.t; flow.appendChild(d); });
+
+// ---- Timeline ----
+const tlist=document.getElementById('tlist');
+T.forEach((x,i)=>{
+  const li=document.createElement('li'); li.id='t'+i;
+  if(x.ph){li.className='ph';li.textContent=x.ph; if(x.lvo) li.dataset.lvo='1';}
+  else{
+    mark(li,x);
+    const s=document.createElement('span');s.className='step';s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):'');li.appendChild(s);
+    const r=document.createElement('span');r.className='ref';r.textContent=x.r;li.appendChild(r);
+  }
+  tlist.appendChild(li);
+});
+
+// ---- Map ----
+let autoId = 0;
+const branches = document.getElementById('branches');
+const chips = document.getElementById('chips');
+function render(nodes){
+  const ul = document.createElement('ul');
+  nodes.forEach(n=>{
+    const li = document.createElement('li');
+    li.id = n.id || ('n' + (++autoId));
+    mark(li,n);
+    const head = pre(n) + n.t;
+    if(n.c){
+      const d = document.createElement('details');
+      const s = document.createElement('summary'); s.innerHTML = head;
+      d.appendChild(s);
+      if(n.r){const r=document.createElement('span');r.className='ref';r.textContent=n.r;d.appendChild(r);}
+      d.appendChild(render(n.c));
+      li.appendChild(d);
+    } else {
+      const sp = document.createElement('span'); sp.className='leaf'; sp.innerHTML = head;
+      li.appendChild(sp);
+      if(n.r){const r=document.createElement('span');r.className='ref';r.textContent=n.r;li.appendChild(r);}
+    }
+    ul.appendChild(li);
+  });
+  return ul;
+}
+// leaf counts follow the LVO switch and the aircraft filter
+const counters=[];
+function recount(){ counters.forEach(c=>{ let n=0; c.tree.querySelectorAll('li').forEach(li=>{ if(li.querySelector(':scope > details')) return; if(li.closest('.ac-hide')) return; if(!lvoOn && li.closest('[data-lvo]')) return; n++; }); c.el.textContent=n+(n===1?' leaf':' leaves'); }); }
+B.forEach(b=>{
+  const d = document.createElement('details'); d.className='branch'; d.id='b'+b.k; if(b.kind) d.dataset.kind=b.kind; if(b.lvo) d.dataset.lvo='1';
+  const s = document.createElement('summary');
+  s.innerHTML = `<span class="k">${b.k}</span><h2>${b.lvo?LVOTAG:''}${b.title}</h2><span class="n"></span>`;
+  d.appendChild(s);
+  const body = document.createElement('div'); body.className='body';
+  const tree = render(b.nodes); tree.className='tree'; tree.style.paddingLeft='0'; tree.style.borderLeft='none';
+  body.appendChild(tree); d.appendChild(body); branches.appendChild(d);
+  counters.push({el:s.querySelector('.n'), tree:d});
+  const a = document.createElement('a'); a.className='chip'; a.href='#b'+b.k; a.textContent = b.k+' · '+b.title; if(b.lvo) a.dataset.lvo='1';
+  a.addEventListener('click',()=>{d.open=true;});
+  chips.appendChild(a);
+});
+
+function setAll(open){document.querySelectorAll('#branches details').forEach(d=>d.open=open);}
+document.getElementById('openAll').addEventListener('click',()=>setAll(true));
+document.getElementById('closeAll').addEventListener('click',()=>setAll(false));
+
+const q = document.getElementById('q');
+q.addEventListener('input',()=>{
+  const v = q.value.trim().toLowerCase();
+  const lis = document.querySelectorAll('.tree li');
+  if(!v){lis.forEach(l=>l.classList.remove('hiddenli'));return;}
+  lis.forEach(l=>l.classList.add('hiddenli'));
+  lis.forEach(l=>{
+    const direct = l.querySelector(':scope > .leaf, :scope > details > summary');
+    const ref = l.querySelector(':scope > .ref, :scope > details > .ref');
+    const txt = ((direct?direct.textContent:'')+' '+(ref?ref.textContent:'')).toLowerCase();
+    if(txt.includes(v)){
+      let e=l; while(e && e!==branches){ if(e.tagName==='LI') e.classList.remove('hiddenli'); if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
+      l.querySelectorAll('li').forEach(x=>x.classList.remove('hiddenli'));
+    }
+  });
+});
+
+// ---- LVO switch ----
+const LVOKEY='coldwx-lvo';
+const lvoBox=document.getElementById('lvo'), lvoSt=document.getElementById('lvost');
+let lvoOn=false; try{lvoOn=localStorage.getItem(LVOKEY)==='1';}catch(e){}
+function applyLvo(){
+  document.body.classList.toggle('lvo-on',lvoOn); lvoBox.checked=lvoOn;
+  lvoSt.textContent = lvoOn ? 'LVP / LVTO / CAT II-III shown' : 'cold weather only';
+  recount(); renderCk();
+}
+lvoBox.addEventListener('change',()=>{ lvoOn=lvoBox.checked; try{localStorage.setItem(LVOKEY,lvoOn?'1':'0');}catch(e){} applyLvo(); });
+
+// ---- Aircraft filter ----
+const ACKEY='coldwx-ac';
+const acSel=document.getElementById('ac');
+(CW.fleet||[]).forEach(g=>{ const og=document.createElement('optgroup'); og.label=g.g; g.regs.forEach(r=>{ const o=document.createElement('option'); o.value=r; o.textContent='9V-'+r; og.appendChild(o); }); acSel.appendChild(og); });
+let acReg=''; try{acReg=localStorage.getItem(ACKEY)||'';}catch(e){}
+if(![...acSel.options].some(o=>o.value===acReg)) acReg='';
+const acOk = x => !acReg || !x.ac || x.ac.includes(acReg);
+function applyAc(){
+  acSel.value=acReg; document.body.classList.toggle('ac-on',!!acReg);
+  document.querySelectorAll('[data-ac]').forEach(el=>{ el.classList.toggle('ac-hide', !!acReg && !el.dataset.ac.split(' ').includes(acReg)); });
+  recount(); renderCk();
+}
+acSel.addEventListener('change',()=>{ acReg=acSel.value; try{localStorage.setItem(ACKEY,acReg);}catch(e){} applyAc(); });
+
+// in-page jumps: open every ancestor <details>, scroll, flash
+function jumpTo(id){
+  const el=document.getElementById(id); if(!el) return;
+  // an LVO target switches the overlay on so the node is visible
+  if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; try{localStorage.setItem(LVOKEY,'1');}catch(e){} applyLvo(); }
+  const v=el.closest('.view'); if(v) showView(v.id.slice(5));
+  let e=el; while(e){ if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
+  const d=el.querySelector(':scope > details'); if(d) d.open=true;
+  if(el.tagName==='DETAILS') el.open=true;
+  el.scrollIntoView({block:'center'});
+  el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+}
+// Jump trail: each jump remembers the node you left; Back returns to it (also works with the browser/phone back gesture)
+const backBtn=document.getElementById('back'); const trail=[];
+function showBack(){backBtn.hidden = trail.length===0;}
+document.addEventListener('click',ev=>{
+  const a=ev.target.closest('a.jump'); if(!a) return;
+  ev.preventDefault(); const id=a.getAttribute('href').slice(1);
+  const fromLi=a.closest('li, label'); const from=(fromLi&&fromLi.id)?fromLi.id:null;
+  if(from){trail.push(from); history.pushState({from},'','#'+id);} else {history.replaceState(null,'','#'+id);}
+  showBack(); jumpTo(id);
+});
+function goBack(){const from=trail.pop(); showBack(); if(from) jumpTo(from);}
+backBtn.addEventListener('click',()=>{ if(history.state&&history.state.from){history.back();} else goBack(); });
+window.addEventListener('popstate',()=>{ if(trail.length){goBack();} });
+
+// ---- Views (tabs) ----
+const VIEWS=['map','timeline','checklist'];
+function showView(v){
+  if(!VIEWS.includes(v)) v='map';
+  VIEWS.forEach(x=>{document.getElementById('view-'+x).hidden=(x!==v);});
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected', b.dataset.view===v?'true':'false'));
+  try{localStorage.setItem('coldwx-view',v);}catch(e){}
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{showView(b.dataset.view); history.replaceState(null,'','#'+b.dataset.view); window.scrollTo(0,0);}));
+
+// ---- Checklist (built from the timeline steps; LVO rows only while the overlay is on) ----
+const CKKEY='coldwx-check-v1';
+let ck={}; try{ck=JSON.parse(localStorage.getItem(CKKEY)||'{}')||{};}catch(e){ck={};}
+function ckSave(){try{localStorage.setItem(CKKEY,JSON.stringify(ck));}catch(e){}}
+const cklist=document.getElementById('cklist');
+function renderCk(){
+  cklist.innerHTML=''; let total=0, done=0, phaseIds=[], cntEl=null, phEl=null;
+  const flushCnt=()=>{ if(cntEl){ const d=phaseIds.filter(i=>ck[i]).length; cntEl.textContent=d+' / '+phaseIds.length; if(!phaseIds.length && phEl) phEl.hidden=true; } };
+  T.forEach((x,i)=>{
+    if(x.ph){
+      flushCnt(); phaseIds=[];
+      if(x.lvo && !lvoOn){ cntEl=null; phEl=null; return; }
+      const h=document.createElement('div'); h.className='ph'; phEl=h;
+      const t=document.createElement('span'); t.textContent=x.ph; h.appendChild(t);
+      cntEl=document.createElement('span'); cntEl.className='cnt'; h.appendChild(cntEl);
+      const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const ids=phaseIds; rb.addEventListener('click',()=>{ids.forEach(i=>delete ck[i]); ckSave(); renderCk();}); h.appendChild(rb);
+      cklist.appendChild(h); return;
+    }
+    if((x.lvo && !lvoOn) || !acOk(x)) return;
+    const id='t'+i; phaseIds.push(id); total++; if(ck[id]) done++;
+    const lab=document.createElement('label'); lab.className=ck[id]?'done':''; lab.htmlFor='ck-'+id; lab.id='row-'+id; mark(lab,x);
+    const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+id; inp.checked=!!ck[id];
+    inp.addEventListener('change',()=>{ if(inp.checked) ck[id]=1; else delete ck[id]; ckSave(); renderCk(); });
+    const box=document.createElement('span');
+    const s=document.createElement('span'); s.className='step'; s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):''); box.appendChild(s);
+    const r=document.createElement('span'); r.className='ref'; r.textContent=x.r; box.appendChild(r);
+    lab.appendChild(inp); lab.appendChild(box); cklist.appendChild(lab);
+  });
+  flushCnt();
+  document.getElementById('ckprog').style.width=(total?Math.round(100*done/total):0)+'%';
+  document.getElementById('cktotal').textContent=done+' / '+total+' done';
+}
+document.getElementById('ckreset').addEventListener('click',()=>{ck={}; ckSave(); renderCk();});
+
+applyLvo(); applyAc();
+
+function openHash(){const h=location.hash.replace('#','');if(h && !VIEWS.includes(h)) jumpTo(h);}
+window.addEventListener('hashchange',openHash);
+// initial view: hash, else last used
+(function(){
+  const h=location.hash.replace('#','');
+  if(VIEWS.includes(h)) showView(h);
+  else if(!h){ let v='map'; try{v=localStorage.getItem('coldwx-view')||'map';}catch(e){} showView(v); }
+  else openHash();
+})();
+
+// pinch-zoom guard (iOS Safari sometimes ignores the viewport flag)
+['gesturestart','gesturechange','gestureend'].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault(),{passive:false}));
+
+// ---- Service worker (offline) ----
+const swstate=document.getElementById('swstate');
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+  navigator.serviceWorker.register('./sw.js').then(()=>{ swstate.textContent='Offline copy installed on this device.'; }).catch(()=>{ swstate.textContent='Offline install unavailable in this browser.'; });
+} else { swstate.textContent='Offline install unavailable in this browser.'; }
+</script>
+
+</body>
+</html>

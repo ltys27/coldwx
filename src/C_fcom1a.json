@@ -1,0 +1,1402 @@
+[
+ {
+  "phase": "taxi",
+  "topic": "SETO not permitted - conditions list",
+  "lvo": false,
+  "text": "Conditions where SETO (Single Engine Taxi Out) shall NOT be performed include, but are not limited to:\na. Steep uphill sloping and/or slippery taxiways.\nb. Low visibility conditions, including adverse weather.\nc. An aircraft defect or abnormal that is associated with engine start.\nd. In icing conditions with OAT at +3 °C (37 °F) or below (due to ice accretion and the required engine acceleration during the ice shedding procedure).\ne. Defects with MEL stating one engine taxi is not permitted.\nf. Crossing an active runway.\nNOTE: The decision to conduct SETO is made by the Commander after due consideration of all operational conditions.\nNOTE: Refer to Airport Briefing for information on the approval of SETO for each station.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1 Operational Guidelines, 1.19 Single Engine Taxi Out (SETO) Procedures; Page 1-32; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 2968,
+  "note": "Item b (low visibility) is the LVO-relevant restriction; items a and d are the cold-weather restrictions. Other general SETO rules in 1.19: CM1 is PF for all SETO; only at aerodromes with active RFFS 4 or higher and where aircraft remains in direct line of sight with ATC during engine start."
+ },
+ {
+  "phase": "taxi",
+  "topic": "SETO not permitted in low visibility",
+  "lvo": true,
+  "text": "SETO shall NOT be performed in low visibility conditions, including adverse weather (item b of the list of conditions where SETO shall not be performed).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1 Operational Guidelines, 1.19 Single Engine Taxi Out (SETO) Procedures; Page 1-32; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 2971
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland and CAT II/III callouts - where found",
+  "lvo": true,
+  "text": "Autoland and CAT II/III callouts are found in the A320 Operational References manual. (Standard callouts and FMA calls are normally made by the PM and must be acknowledged by the PF; decision callouts to continue an approach or go-around are made by the PF.)",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.22 Standard Callouts; Page 1-38; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3250,
+  "note": "Cross-reference to A320 Operational References manual (not part of this source)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Altimeter reference for callouts - radio altimeter for CAT II/III",
+  "lvo": true,
+  "text": "\"Hundred Above\" (or monitor \"One Hundred Above\" auto altitude callout) when at 100 feet above Decision Height, Decision Altitude or Minimum Descent Altitude.\nNOTE: The pressure altimeter shall be used for all non-precision and ILS CAT I approaches. The radio altimeter shall be used for CAT II/III approaches. All height calls below 200 feet are based on the radio altimeter.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.22.6 Altitude/Height Callouts, item l and NOTE; Page 1-40; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3392
+ },
+ {
+  "phase": "takeoff",
+  "topic": "TOGA thrust mandatory conditions",
+  "lvo": false,
+  "text": "TOGA thrust shall be used under the following conditions:\na. Turbulence or thunderstorm activity is reported along the takeoff path.\nb. When runway is contaminated.\nc. Anti-icing fluid on the wings.\nd. Landing gear down operation.\ne. Wet runway with one thrust reverser unserviceable.\nf. Antiskid inoperative.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23 Dispatch Performance, 1.23.4 TOGA Thrust Takeoff; Page 1-43; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3524
+ },
+ {
+  "phase": "planning",
+  "topic": "Takeoff thrust / flap / trim / MTOW from FlySmart",
+  "lvo": false,
+  "text": "1.23.1: Depending on conditions, the Airbus FlySmart computed optimum thrust setting should normally be used for all normal takeoffs. 1.23.2: The FlySmart computed optimum flap setting should normally be used; the FlySmart computed THS CG (% MAC) value shall be used as takeoff trim setting. 1.23.3: Determination of the maximum performance limited TOW is made using the Airbus FlySmart application.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.1 to 1.23.3; Page 1-43; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3509
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Reduced thrust takeoff - general",
+  "lvo": false,
+  "text": "The use of reduced thrust is standard procedure for takeoff. If conditions are encountered where additional thrust is desired during a reduced thrust takeoff, TOGA thrust should be selected.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.5 Reduced Thrust Takeoff; Page 1-43; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3534,
+  "note": "Superseded on contaminated runway / with anti-icing fluid on wings by 1.23.4, 1.23.8 and 3.3.3 (no FLEX)."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminated runway - definition",
+  "lvo": false,
+  "text": "A contaminated runway is a runway that is partially or entirely covered with standing water of more than 3 mm, slush, snow or ice, or a wet runway with sand or dust.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3569
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminant depth limit for takeoff",
+  "lvo": false,
+  "text": "The maximum permissible depth of precipitation for takeoff is 13 mm (0.5 inch).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3572
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FlySmart Dry Snow 10 mm / 100 mm selection",
+  "lvo": false,
+  "text": "NOTE: FlySmart application only provides a selection of Dry Snow of 10mm and 100mm for RWY COND for takeoff performance calculations. Crew shall select the Dry Snow 100mm option when Dry Snow is reported to be more than 10mm and less than or equal to 13mm.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3574,
+  "note": "Added at Revision 03 (Highlights of Revision: '1.23.8 Addition: NOTE on selection of dry snow 100mm option on FlySmart'). Same NOTE repeated in 3.1.7."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminated runway - performance computation",
+  "lvo": false,
+  "text": "Airbus FlySmart shall be used to compute MTOW, takeoff speeds and the optimum flaps setting for contaminated runway conditions.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3578
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminated runway - no FLEX",
+  "lvo": false,
+  "text": "Reduced thrust takeoff using FLEX temp is not permitted on a contaminated runway.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3581
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Contaminated runway - takeoff not permitted when",
+  "lvo": false,
+  "text": "Takeoff is not permitted on a contaminated runway when:\na. There is a tailwind condition.\nb. Any thrust reverser is inoperative.\nc. The crosswind component is greater than 15 kts.\nd. Any brake is deactivated.\ne. Any antiskid is inoperative.\nf. Poor braking action is reported.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.8 Contaminated Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3583
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Wet runway - definition",
+  "lvo": false,
+  "text": "A wet runway is a runway that is well-soaked but with no standing water. Airbus FlySmart shall be used to compute MTOW, takeoff speeds and the Optimum Flaps setting for wet runway conditions.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.9 Wet Runway; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3591
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Takeoff tailwind limit table",
+  "lvo": false,
+  "text": "Takeoff Tailwind Limit (Runway Condition : Tailwind - kts)\nDry : Refer to FCOM-LIM-AG-OPS-AIRPORT OPERATIONS AND WIND LIMITATIONS\nWet : Refer to FCOM-LIM-AG-OPS-AIRPORT OPERATIONS AND WIND LIMITATIONS\nContaminated : Not Allowed",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.11 Takeoff Tailwind Limit; Page 1-44; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3601
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Takeoff crosswind limit table",
+  "lvo": false,
+  "text": "Takeoff Crosswind Limit (Runway Condition : Crosswind - kts)\nDry : 30\nWet : 30\nContaminated : 15\nIn gusty conditions, the crosswind value shall be the crosswind component of the mean of the steady wind speed and the maximum wind speed, e.g. if surface wind is reported to be 20 kts gusting to 30 kts at 90° to the runway direction, the crosswind value is ½ (20 + 30) = ½ x 50 = 25 kts.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.12 Takeoff Crosswind Limit; Page 1-45; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3622,
+  "note": "In the text extract the value 30 sits between the Dry and Wet rows (merged cell): read as 30 kts for both Dry and Wet. Verify against PDF."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi - sign call-outs and lighting in low visibility",
+  "lvo": true,
+  "text": "The PM should progressively follow the airplane taxi position on the airport chart by crosschecking with signs and markings. During taxi, call out all signs to verify position. During low visibility and night-time conditions, use appropriate levels of aircraft exterior lighting to illuminate taxiway markings and runway holding position.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.25 Taxi, 1.25.2 Taxi to Takeoff; Page 1-65; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4293
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi speed limits (general)",
+  "lvo": false,
+  "text": "Taxi speed limits: High Speed Exits 50kts (reducing to 30kts by main taxiway); Straight line on runway (at Captain's discretion dependent on environment and conditions) 50kts (reducing prior to any turns); Straight line on taxiway 30kts; Turns equal to or greater than 90° 10kts; Aprons 15kts.\nNOTE: Exercise caution when using the nose wheel steering tiller above 20 kts. Avoid over-controlling the nose wheel to prevent a possible loss of directional control.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.25.2 Taxi to Takeoff; Page 1-65; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4281,
+  "note": "General limits, not specific to contaminated surfaces; no reduced contaminated-taxiway speed is given in this document."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Static takeoff prohibition - cold weather run-up exception",
+  "lvo": false,
+  "text": "Static takeoffs are not allowed on all A320 family of aircraft. A static takeoff is defined as applying takeoff power (either FLEX or TOGA) whilst standing on the brakes with the aircraft stopped prior to the takeoff roll.\nThe following takeoff procedures are not considered as 'Static' takeoff:\na. Static engine run-ups before applying takeoff power during cold weather operations, as prescribed in Chapter 2.8.1.1 After Start.\nb. Aircraft line-up and stop on the runway, brakes released before applying takeoff power.\n(1.26.3: Rolling takeoff is permitted.)",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.26 Takeoff, 1.26.2 Static Takeoff; Page 1-67; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4381
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Holding in icing conditions - configuration",
+  "lvo": false,
+  "text": "When holding is required, this should be carried out in a clean configuration unless ATC or state holding procedures require a speed at which flaps must be extended. Maintain clean configuration if holding in turbulence. Clean configuration is also recommended for holding in icing conditions. Extended flight in icing conditions with slats extended should be avoided.\nNOTE: CONF 1 uses approximately 5% more fuel than CONFIG 0.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.29 Descent, 1.29.6 Holding - Flap Configuration; Page 1-72; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4658
+ },
+ {
+  "phase": "approach",
+  "topic": "Decelerated approach not to be used in adverse weather",
+  "lvo": false,
+  "text": "Decelerated Approach shall not be used in:\na. Abnormal and Emergency operations.\nb. Adverse weather conditions.\nc. Limiting weather conditions e.g. low cloud base, strong crosswind.\nd. Non-precision approach (except when using FINAL APP mode).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.3 Decelerated Approach; Page 1-74; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4787
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban - ILS (1000 ft / FAS)",
+  "lvo": true,
+  "text": "Flight Crew shall not commence an ILS approach or continue an ILS approach below 1000 feet (300m) above the aerodrome elevation or continue an ILS approach into the Final Approach Segment (FAS) unless the reported visibility or controlling RVR is at or above the aerodrome operating minima.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-74; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4795
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban - RVR falls below minima after 1000 ft / FAS",
+  "lvo": true,
+  "text": "If, after entering the FAS or descending below 1000 feet (300 m) above the aerodrome elevation the reported visibility or controlling RVR falls below the specified minimum, the approach may be continued to DA (H).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-74; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4800
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban - operating minima not to be infringed",
+  "lvo": true,
+  "text": "In any case, an aeroplane shall not continue its approach-to-land at any aerodrome beyond a point at which the limits of the operating minima specified for the aerodrome would be infringed.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4814
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban - when an approach is deemed commenced",
+  "lvo": true,
+  "text": "An approach is deemed to have commenced when the aircraft passes the outer marker.\na. In the absence of the outer marker, the approach is deemed to have commenced when the aircraft passes the DME height check along the approach path.\nb. If DME height check is not promulgated, the approach is deemed to have commenced when the aircraft passes 1000 feet AGL.\nILS approaches shall not be continued beyond the outer marker, unless the controlling RVR is above the landing minima.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4818,
+  "note": "Wording here is 'above the landing minima' whereas the opening paragraph of 1.30.4 says 'at or above the aerodrome operating minima' - see CONFLICT item."
+ },
+ {
+  "phase": "approach",
+  "topic": "Controlling RVR - definition",
+  "lvo": true,
+  "text": "Controlling RVR means the reported values of one or more RVR reporting locations (touchdown, mid-zone and rollout) used to determine whether operating minima are met or not met.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4829
+ },
+ {
+  "phase": "approach",
+  "topic": "Controlling RVR for CAT I; DA on pressure altimeter",
+  "lvo": true,
+  "text": "For a CAT I approach, the controlling RVR is the touchdown RVR, unless specified by the state of authority. Descent to the Decision Altitude (DA) shall be made on the pressure altimeter.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4833
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III - radio altimeter use and RADIO minimum",
+  "lvo": true,
+  "text": "For CAT II/III approaches the radio altimeter shall be used. Where a Radio Altimeter (RA) height is given on the approach chart, it shall be set as RADIO in the FMGC. All height calls below 200 feet shall be based on the radio altimeter.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.4 ILS Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4837,
+  "note": "This document does not state which RVR(s) are controlling for CAT II/III, nor any CAT II/III RVR minima."
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban - Non-Precision Approach",
+  "lvo": true,
+  "text": "A Non-Precision approach shall not be commenced or continued below 1,000 feet (300m) above the aerodrome elevation, or into the final approach segment unless the reported visibility or controlling RVR is at or above the aerodrome operating minima. If, after entering the FAS or descending below 1000 feet (300 m) above the aerodrome elevation, the reported visibility or controlling RVR falls below the specified minimum, the approach may be continued to MDA (H). In any case, an aeroplane shall not continue its approach-to-land at any aerodrome beyond a point at which the limits of the operating minima specified for the aerodrome would be infringed.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.5 Non-Precision Approach; Page 1-75; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4842
+ },
+ {
+  "phase": "approach",
+  "topic": "Missed approach triggers incl. CAT II/III specific procedures",
+  "lvo": true,
+  "text": "On all instrument approaches, where suitable visual reference has not been established and maintained, execute a missed approach when:\na. A navigation radio or flight instrument failure occurs which affects the ability to safely complete the approach.\nb. On an ILS final approach, the ILS deviation alert occurs (flashing G/S or LOC pointer and amber scale).\nc. On an MNPA final approach, either flashing of the L/DEV or V/DEV pointer and amber scale.\nd. The navigation instruments show significant disagreement.\ne. Specific procedures such as CAT II/ III call for it.\nA missed approach should also be carried out anytime a doubt exists that a safe landing can be accomplished.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.5.3 Instrument Approach using V/S or FPA (general missed-approach paragraph); Page 1-78; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5030
+ },
+ {
+  "phase": "approach",
+  "topic": "Operation below DA/DH/MDA - visual reference",
+  "lvo": true,
+  "text": "Operation below the MDA, DA/DH and/or beyond the MAP is not permitted unless the approach can be continued visually. Operation to MDA or DA/DH is not compulsory and is at the discretion of the Commander who will take all relevant operational factors into account.\nDo not declare or revert to visual, unless positive identification of visual references for the runway are distinctly visible, identifiable and can be maintained. Visual references for runway identification would include any element of the approach or runway lights or the runway itself.\nIf, at any time when below the MDA or DA/DH, visual reference cannot be maintained, a missed approach must be carried out.\n(Preceding paragraph, end of 1.30.5.3: The Commander should normally make the decision to execute a missed approach. However, below the DA / DH / MDA, the First Officer, if they are the PF, may also decide and initiate a missed approach. Crew must not reverse any decision made to execute a missed approach.)",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.30.6 Missed Approach or Go-around Procedures; Page 1-79; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5081,
+  "note": "General visual-reference rule; tagged lvo because it governs decisions at DH. No CAT II/III-specific visual reference requirements are given in this document."
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing flaps - CONF 3 considerations and prohibition",
+  "lvo": false,
+  "text": "Either CONF FULL or CONF 3 are standard flap settings for landing. When opting to use CONF 3 (requires a slightly higher VAPP), the following shall be considered: a. General weather conditions. b. Runway surface conditions. c. Existence of tail wind. d. Length of the runway.\nCONF 3 landing is prohibited for landings under the following conditions: a. When landing on runway less than 2000m and b. When promulgated via INTAM, FSI or the Airport Briefing.\nNOTE: If an abnormal condition exists, follow the Abnormal Checklist for flap settings.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31 Landing, 1.31.1 Landing Flaps; Page 1-82; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5205,
+  "note": "Source wording joins the two prohibition conditions with 'and' (a ... and b ...); read literally. For contaminated/slippery runways 1.31.11 says CONF FULL should be used."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance calculation - when mandatory",
+  "lvo": false,
+  "text": "A landing performance calculation assesses the distance required for runway vacating with autobrake and reversers selections under normal conditions. The landing performance calculation is mandatory under any of the following conditions:\na. Available Landing Distance <2000m.\nb. Runway is contaminated.\nc. CDL / MEL items impacting landing performance.\nd. NOTAMS affecting landing performance (e.g. displaced threshold, obstacles or runway exits etc).\ne. Required by abnormal procedures.\nf. Any other condition that may adversely affect approach speed and/or deceleration capability exists (e.g. Adverse Weather).\nAirbus FlySmart Landing Application shall be used for landing performance calculation. Regulatory factors for the approach climb limit and landing distance required are included in the calculations.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.2 Landing Performance Calculation (Landing - EN-ROUTE); Page 1-82; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5220
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance - reference distances and pointer to 1.31.11",
+  "lvo": false,
+  "text": "The reference distances are based on a reference landing weight and speed at sea level, standard day, zero wind, zero slope, credit for all-engine reverse thrust and autobrake. Adjustments are provided for landing weight, altitude, wind, slope, temperature, approach speed, one reverser and no reversers.\nNOTE: When a landing on a contaminated, wet or slippery runway is anticipated, refer to Chapter 1.31.11 Landing on Contaminated / Slippery Runways.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.2 Landing Performance Calculation; Page 1-83; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5266
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing tailwind limit table",
+  "lvo": false,
+  "text": "Landing Tailwind Limit (Runway Condition : Tailwind - kts)\nDry : Refer to FCOM-LIM-AG-OPS-AIRPORT OPERATIONS AND WIND LIMITATIONS\nWet : Refer to FCOM-LIM-AG-OPS-AIRPORT OPERATIONS AND WIND LIMITATIONS\nContaminated : Not Allowed",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.3 Landing Tailwind Limit; Page 1-83; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5277
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing crosswind limit table (manual landing)",
+  "lvo": false,
+  "text": "Landing Crosswind Limit - Manual Landing (Runway Condition : Crosswind - kts)\nDry : 30kts\nWet : 30kts\nContaminated : FCOM / PERFORMANCE (EFB) / LANDING / RUNWAY CONDITIONS / RUNWAY CONDITION ASSESSMENT MATRIX FOR LANDING\nIn gusty conditions, the crosswind value shall be the crosswind component of the mean of the steady wind speed and the maximum wind speed, e.g. 20 kts gusting 30 kts at 90° to the runway gives ½ (20 + 30) = 25 kts.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.4 Landing Crosswind Limit; Page 1-84; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5318,
+  "note": "Table garbled in extract (merged cells): 30kts appears between Dry and Wet rows; the RCAM reference text spans the Wet and Contaminated rows. Reading given here (Dry/Wet 30 kts, Contaminated per RCAM) is the most likely layout - verify against PDF."
+ },
+ {
+  "phase": "landing",
+  "topic": "Flare - 40 ft and 5 ft RA callouts",
+  "lvo": false,
+  "text": "To enhance Flight Crew's anticipation of the flare height and sink rate, additional 40ft and 5ft callouts have been included into the Radio Altimeter system.\nCAUTION: Flight Crew should be cognizant of the new RA callout to prevent an inadvertent flare at 40ft RA. The flare height in stabilized conditions is approximately 30ft. Flight crew need to be aware of the factors requiring an earlier flare and perform a go-around in the case of destabilization.\nNOTE: Refer to FCTM-PR-NP-SOP-250-FLARE AND TOUCHDOWN for further guidance.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.4 Landing Crosswind Limit - Manual Landing; Page 1-83/1-84; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5291,
+  "note": "Pages 1-83 (Rev 02, 01 SEP 2025) and 1-84 (Rev 01, 01 FEB 2025). General item, included because it sits in the crosswind sub-section."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland - configuration and engine status by variant",
+  "lvo": true,
+  "text": "For the A320/A321 NEO, Autoland can be accomplished using CONF 3 or FULL with both engines operative or with one engine inoperative (OEI). For the A320 CEO, Autoland can be accomplished using CONF 3 or FULL with both engines operative. For OEI, only CONF FULL shall be used.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-84; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5331,
+  "note": "Applicability: NEO (A320/A321) vs A320 CEO."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland - permitted glideslope angles",
+  "lvo": true,
+  "text": "Autolands are permitted for G/S angles for both engines operative or OEI as follows: a. A320/A321 NEO: -2.5° to -3.25°. b. A320 CEO: -2.5° to -3.15°.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-84; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5337
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland - recommended weather conditions",
+  "lvo": true,
+  "text": "Autoland is recommended if the following weather conditions exist: a. Cloud Base at or below 500 feet AAL, or b. Visibility of 2 km or less, or c. Any time RVR is quoted.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-84; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5341
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland on contaminated runways - not demonstrated",
+  "lvo": true,
+  "text": "An Autoland on contaminated runways has not been demonstrated by the manufacturer for any A320 family variant. For further information on Autoland limitations, refer to FCOM-LIM-AFS-20-AUTOMATIC LANDING.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-84; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5346,
+  "note": "Cold-weather / LVO interaction. See also ROLLOUT-mode paragraph later in 1.31.5 (page 1-85)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland wind limits table",
+  "lvo": true,
+  "text": "Autoland wind limits (TYPE : HEADWIND / CROSSWIND / TAILWIND)\nA320 Non Sharklet : 30 kts / 20 kts / 10 kts\nA320 Sharklet : 30 kts / 15 kts / 10 kts\nA320 NEO : 30 kts / 20 kts / 10 kts\nA320 NEO OEI : 30 kts / 15 kts / 10 kts\nA321 NEO : 15 kts / 10 kts / 10 kts",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland (table); Page 1-84 and 1-85; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5352,
+  "note": "Table splits across pages 1-84 (Rev 01, 01 FEB 2025) and 1-85 (Rev 03, 01 MAY 2026); the A321 NEO row is on page 1-85. Rows are unambiguous in the extract. No separate A321 NEO OEI row is given."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland - minimums to set, callouts",
+  "lvo": true,
+  "text": "The RADIO or BARO minimums to be set should be the value for which the category of approach is cleared, and Flight Crew are qualified to operate. Autoland callouts must be made.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5372
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland - localizer alignment requirement",
+  "lvo": true,
+  "text": "An Autoland should not be attempted unless the localizer final approach course is aligned with the runway centerline, except for runways that have CAT II/ III charts published.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5377
+ },
+ {
+  "phase": "landing",
+  "topic": "Overweight autoland",
+  "lvo": true,
+  "text": "Overweight Autolands are not recommended. However, should it be determined that an overweight Autoland is the safest course of action, the approach and landing should be closely monitored, and the following factors considered:\na. Touchdown may be beyond the normal touchdown zone, allow for additional landing distance.\nb. Touchdown at higher-than-normal sink rates may result in exceeding structural limits.\nc. Plan for a go-around or manual landing if Autoland performance is unsatisfactory.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5381
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland when LVP not in effect - ILS critical areas",
+  "lvo": true,
+  "text": "NOTE: When low visibility procedures are not in effect, the ILS critical areas are not protected, and ILS signal interference may occur. Flight Crew must, therefore, guard the controls and be ready to intervene throughout the approach and landing.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5392
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland ROLLOUT mode on contaminated runway",
+  "lvo": true,
+  "text": "The ROLLOUT mode performance cannot be assured when used on contaminated runways. If Autoland is accomplished on a contaminated runway, the Flight Crew must be prepared to disengage the autopilot and take over control manually, should the directional control become inadequate.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5396,
+  "note": "Key cold-weather + LVO overlap item."
+ },
+ {
+  "phase": "landing",
+  "topic": "Automatic rollout with OEI / one reverser inoperative",
+  "lvo": true,
+  "text": "For all variants, during automatic rollout with one engine inoperative or one thrust reverser inoperative, as well as other Autoland limitations, refer to FCOM-LIM-AFS-20-AUTOMATIC LANDING for specific aircraft information.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5401
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland / rollout - magnetic variation (MAGVAR) limitation",
+  "lvo": true,
+  "text": "Automatic landing and rollout operations are not permitted when the difference between the magnetic variation at a given airport, and the magnetic variation of the ADIRU installed on the aircraft is more than 3 °. All stations in our network of operations, that are equipped with CAT 2/3 approaches, are not affected by the above limitation until year 2035.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.5 Autoland; Page 1-85; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5405,
+  "note": "Added at Revision 03 (Highlights of Revision: '1.31.5 Addition: Automatic Landing and Rollout with Outdated MAGVAR')."
+ },
+ {
+  "phase": "landing",
+  "topic": "Autobrake - MED minimum conditions",
+  "lvo": false,
+  "text": "Autobrake when available, shall be used for all landings. Setting MED is the minimum setting to be used when:\na. Landing with abnormal configurations.\nb. Landing on contaminated/slippery runways.\nc. The landing distance available is less than 2,000 m.\nIt is the commander's responsibility to ensure a safe stop within the available runway length. Autobrakes should normally be cancelled between 60 kts and normal taxi speed.\nCAUTION: Flight crew shall manage the aircraft's deceleration to ensure that it can vacate the runway at a safe speed. This is especially crucial when planning to exit close to or at the end of the runway, as it prevents inadvertent ROPS aural alerts.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.6 Autobrake; Page 1-85 / 1-86; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5411,
+  "note": "Page 1-85 is Rev 03 (01 MAY 2026); continuation on page 1-86 is Rev 02 (01 SEP 2025)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Overweight landing - avoid on contaminated runway",
+  "lvo": false,
+  "text": "In deciding whether circumstances are favourable for landing overweight, consider: a. The landing distance available. b. The landing climb limit. c. Landing conditions, i.e., prevailing surface wind, turbulence, Windshear, gusts, etc. that may preclude a smooth landing. d. Weather minima. e. Higher VAPP speed and hence a flap speed schedule nearer the FLAP LIMIT placard speeds. f. Runway surface condition.\nAvoid landing overweight under any of the following conditions:\na. When the runway is contaminated.\nb. When landing gear or flaps are not in normal landing configuration.\nc. When there is any ECAM message associated with landing gear or flaps.\nd. When problems associated with flight controls exist.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.7 Overweight Landing; Page 1-86; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5449
+ },
+ {
+  "phase": "landing",
+  "topic": "Reverse thrust policy",
+  "lvo": false,
+  "text": "At touchdown, reverse thrust shall be selected without delay. If operational and weather conditions permit, idle reverse thrust may be used. Full reverse thrust shall be used if required; this includes operational considerations such as runway length and surface conditions, anticipation of hot brakes, etc.\nIf greater than idle reverse thrust is used, when stopping is assured and the airspeed approaches 70 KIAS start reducing the reverse thrust so that the reverse thrust levers are moving down at a rate commensurate with the deceleration rate of the airplane. The reverse thrust levers should be positioned to reverse idle by 70 KIAS, then stowed at taxi speed.\nNOTE: Refer to FCTM-PR-NP-SOP-250-DECELERATION for further guidance on the use of reverse thrust.\nLimiting parameters are the same as for takeoff. After reverse thrust is initiated, a go-around is not permitted.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.8 Reverse Thrust; Page 1-86 / 1-87; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5466,
+  "note": "Page 1-86 Rev 02 (01 SEP 2025); last two sentences on page 1-87 Rev 00 (01 MAY 2024). For snow-covered ground see 2.20 (reversers stowed at 25 kts)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Adverse weather operation - pointer",
+  "lvo": false,
+  "text": "Adverse Weather Operation: Refer to FCOM-PRO-NOR-SUP-Adverse Weather.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.9 Adverse Weather Operation; Page 1-87; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5497
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated runway (landing) - definition",
+  "lvo": false,
+  "text": "Definition: A contaminated runway is one that is partially or entirely covered with standing water of more than 3 mm, slush, snow or ice, or a 'wet' runway with sand or dust.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-88; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5524
+ },
+ {
+  "phase": "planning",
+  "topic": "Dispatch to contaminated destination - system serviceability",
+  "lvo": false,
+  "text": "System Serviceability: For dispatch to an airport with contaminated runway conditions, all thrust reversers and the antiskid system must be serviceable, and no brake unit deactivated.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-88; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5529
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Reported braking conditions - how reported and reliability",
+  "lvo": false,
+  "text": "Reported Braking Conditions:\na. The braking conditions of runways are generally reported by airport authorities in terms of a descriptive braking action (Good, Medium, Poor) for each third or the total length of the runway. In addition, some European airport authorities report the measured friction coefficient.\nb. Although the friction coefficient may vary slightly depending on the method employed, this measured friction coefficient may be related to the descriptive braking action terms within acceptable limits. The reported braking action or measured friction coefficient is only reliable for dry snow and compacted snow or ice contaminants.\nc. Some examples of friction measuring devices used are the Saab Friction Tester, James Brake Decelerometer, Tapley Meter and Skiddometer.\nd. Friction measurements in the presence of standing water, slush or wet snow are highly speed dependent due to aquaplaning effects, and do not necessarily reflect the braking conditions actually experienced. Under such conditions, most airport authorities do not promulgate friction coefficient/braking action. The actual state of the runway in terms of type of contamination and measured depth is reported instead.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-88; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5534
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Braking action / friction coefficient / SNOWTAM code table",
+  "lvo": false,
+  "text": "e. Braking action on each third of runway (ICAO FC : Estimated Braking Action : SNOWTAM Code)\n0.40 and above : 95 Good : 5\n0.39 to 0.36 : 94 Medium/Good : 4\n0.35 to 0.30 : 93 Medium : 3\n0.29 to 0.26 : 92 Medium/Poor : 2\n0.25 and below : 91 Poor : 1",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-88; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5553,
+  "note": "Rows are unambiguous in the extract. The two-digit figures 95/94/93/92/91 printed ahead of the braking action words are as in the source (MOTNE-style braking action codes); the source does not label them."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Runway contamination reports - SNOWTAM / MOTNE",
+  "lvo": false,
+  "text": "Runway Contamination Reports: The type and extent of contamination existing is reported for each third or the total length of the runway and the information is normally published in the SNOWTAM and MOTNE/OPMET runway reports or broadcasts, details of which are contained in the Meteorological Section of the Jeppesen Reference Manual.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-88; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5561
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Commander's consideration - contaminated / slippery runway",
+  "lvo": false,
+  "text": "Commander's Consideration:\na. Commanders should consider all pertinent factors in their decision-making process. They should also consider their personal level of experience and adhere to the limits laid down within small tolerances.\nb. Not all locally applied reporting practices for actual runway conditions can be covered by this policy. Commanders should therefore interpret all prevailing / reported conditions to accomplish a safe level of operation.\nc. Visibility / RVR may affect operational safety and should be taken into consideration.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-89; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5581
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Required landing distance - which braking value, 15% margin",
+  "lvo": false,
+  "text": "Required Landing Distance:\na. When different braking conditions are reported, the lowest value of the zone within the required runway length should be used for landing distance calculations.\nb. The additional 15% provides a safety margin for all runway conditions. These are not regulatory requirements, and within small tolerances, the Commander may exercise discretion.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-89; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5591,
+  "note": "'The additional 15%' is referred to without any earlier statement in this section defining what the 15% is added to - verify against PDF / FlySmart landing guidance."
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated / slippery runway - operating procedure",
+  "lvo": false,
+  "text": "c. Operating Procedure:\ni. CONF FULL should be used.\nii. Autobrake should be selected to at least \"MED\" if reported braking action is less than \"good\". If autobrake is inoperative, apply manual braking smoothly and symmetrically with maximum firm pedal pressure. Do not pump the brakes.\niii. Full symmetrical reverse thrust should be deployed immediately after touchdown. Reverse thrust should be used judiciously in crosswind and slippery runway conditions to maintain aircraft controllability during the landing roll.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-89; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5598
+ },
+ {
+  "phase": "after_landing",
+  "topic": "After landing - flaps not retracted after taxi through water/slush",
+  "lvo": false,
+  "text": "c.iv. After landing, if taxiing through water or slush, do not retract flaps as water or slush may freeze on the flaps and flap drives due to cold soak at altitude. A visual inspection should be accomplished before flap retraction.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-89; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5608,
+  "note": "Compare 2.21 After Landing FLAPS lever step b (different trigger and release condition) - see CONFLICT item."
+ },
+ {
+  "phase": "landing",
+  "topic": "Contaminated / slippery runway - operating limitations",
+  "lvo": false,
+  "text": "d. Operating Limitations:\ni. Tailwind not permitted for landing on contaminated runways.\nii. Landings should not be attempted when the braking action in any zone is reported to be POOR except in an emergency or as provided in the following paragraph.\n- When the braking action for both the touchdown zone and mid zone are reported to be BETTER THAN POOR, landing can be completed but crew are to ensure that the landing and rollout can be completed before the end of the mid zone.\n- To calculate the required landing distance, use the column in the table corresponding to the worse of the reported braking actions for the touchdown and mid zone.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.11 Landing on Contaminated / Slippery Runways; Page 1-89; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5612,
+  "note": "'the column in the table' - no such table is present in this section of the extract; the reference is unresolved."
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing on runway with LDA <= 2000 m",
+  "lvo": false,
+  "text": "A short runway is a runway that has a Landing Distance Available (LDA) of 2000m or less. IFLD must be performed as part of approach preparation prior to landing. The Commander shall be PF for Takeoff and Landing. Flaps Full, Autobrake MED and MAX reverse shall be selected, if available, for landings. If any of these systems are unserviceable, flight crew shall be guided by the MEL (prior to dispatch) and by the appropriate landing performance calculations, depending on the phase of flight.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.12 Landing on Runway with LDA <=2000m; Page 1-90; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5638,
+  "note": "General (short runway) - included because it combines with wet/contaminated planning. Added at Revision 03."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Preliminary takeoff performance - anti-ice decision",
+  "lvo": false,
+  "text": "Preliminary takeoff performance data should be calculated if the takeoff may be performance limited (e.g. MEL/CDL, short runway, environmental conditions, etc.).\n*PRELIMINARY TAKEOFF PERF DATA ... COMPUTE / CROSSCHECK: a. Both flight crew discuss together and decide all of the following: i. RWY to be used; ii. RWY intersection; iii. Flaps setting; iv. Use of anti-ice; v. Use of packs; vi. Takeoff thrust setting options (FLEX, TOGA). b. The PF and the PM independently compute and ensure that the computations are the same.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2 Normal Procedures, 2.2 Preliminary Cockpit Preparation, 2.2.11 Preliminary Takeoff Performance Calculation (If required); Page 2-7 / 2-8; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 6094,
+  "note": "Phase: Preliminary Cockpit Preparation. Page 2-7 is Rev 00 (01 MAY 2024); the step list is on page 2-8 Rev 03 (01 MAY 2026)."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Before walkaround - engine oil quantity at low OAT",
+  "lvo": false,
+  "text": "ENG SD page - *ENG OIL QUANTITY ... CHECK: Check that the oil quantity is at or above 11 qt (A320 CEO Aircraft) + estimated consumption (average estimated consumption ~ 0.3 qt/h) or 14 qt (NEO Aircraft). NOTE: ... If the OAT is lower than -30 °C: Check that the oil quantity is at, or above 16.5 quarts.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.2.12 Before Walkaround - ECAM Pages, item c; Page 2-9; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 6172,
+  "note": "Phase: Preliminary Cockpit Preparation / Before Walkaround. The -30 °C sentence sits inside the NOTE that begins 'For A320/A321 NEO' - applicability (NEO only vs all) is not clear from the extract; verify against PDF/FCOM."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - nacelle anti-ice valve access ports",
+  "lvo": false,
+  "text": "Nacelle anti-ice valve access ports ... CLOSED.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.3 Exterior Walkaround; Page 2-20; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 6750,
+  "note": "Phase: Exterior Walkaround. No frost/ice/snow inspection items appear in the 2.3 walkaround text of this document."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - engine warm-up",
+  "lvo": false,
+  "text": "ENG MODE selector ... NORM. a. After a shutdown period greater than 2 h, to avoid thermal shock, the pilot should operate the engine at idle or near idle for at least 5 min before advancing the thrust lever to high power. Taxi time at idle may be included in the warm-up period. b. For A320CEO, the last engine started must run for at least 2 min before takeoff initiation, to ensure that takeoff is not initiated before the center tank pumps test is finished, since takeoff on center tank is prohibited.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-52; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8412,
+  "note": "Phase: After Start. General, relevant to ice-shedding run-up timing."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - ENG ANTI ICE on ground",
+  "lvo": false,
+  "text": "ENG 1 and 2 ANTI ICE pb-sw ... AS RQRD. a. Engine anti-ice must be set to ON during all ground operations, when icing conditions exist or are anticipated.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-52; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8426,
+  "note": "Phase: After Start."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - ground ice shedding procedure (CEO / NEO)",
+  "lvo": false,
+  "text": "b. During ground operation, when in icing conditions and the OAT 3 °C or less, or if significant engine vibration occurs, the following procedure should be applied for ice shedding:\ni. If ground surface conditions and the environment permit, the Flight Crew should accelerate the engines to minimum 50 % of N1 at intervals not greater than 15 min for A320 CEO aircraft and 60% of N1 at intervals not greater than 30 min, if OAT is below +3 °C but above -9°C or 120 min if OAT is at -9°C or below, for NEO aircraft. There is no requirement to maintain the high thrust settings.\nii. In addition, this engine acceleration should also be performed just before takeoff, with particular attention to engine parameters to ensure normal engine operation.\nNOTE: For A320 CEO, when performing the static run-up, the 61-74 % N1 range should be avoided.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-53; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8443,
+  "note": "Phase: After Start. Applicability: A320 CEO = min 50% N1 every <=15 min (avoid 61-74% N1 during static run-up); NEO = 60% N1 every <=30 min (OAT below +3 °C but above -9 °C) or 120 min (OAT -9 °C or below), exactly as printed. The 2.21 After Landing version gives NEO 30 min with no temperature split - see CONFLICT item. Verify NEO intervals against FCOM PRO-NOR-SUP-ADVWXR."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - CEO ENG ANTI ICE valve not open / IGNITION memo",
+  "lvo": false,
+  "text": "c. For A320 CEO, if ENG ANTI ICE is selected ON and the valve(s) do not open (Fault light(s) remain on), increase the N2 of the associated engine by about 5 %. When the valves are open, retard the thrust lever(s) to idle. d. For A320 CEO, if ENG ANTI ICE is switched on, the IGNITION memo appears on the ECAM because continuous ignition is automatically selected.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-53; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8458,
+  "note": "Phase: After Start. Applicability: A320 CEO."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - WING ANTI ICE ground self-test",
+  "lvo": false,
+  "text": "WING ANTI ICE pb-sw ... AS RQRD. a. On ground when wing anti ice is switched on, the wing anti-ice opens for about 30 s for the self-test sequence, then closes as long as the aircraft is on ground.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-53; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8464,
+  "note": "Phase: After Start."
+ },
+ {
+  "phase": "start",
+  "topic": "After Start - flaps: delay when taxiing in icing with rain/slush/snow",
+  "lvo": false,
+  "text": "FLAPS lever ... SET FOR TAKEOFF. FLAPS ... CHECK POSITION. a. Check the position of the flaps on the flap lever selection and ECAM upper indication corresponds to the FMS-PERF-TAKE OFF flap setting.\nb. If taxiing in icing conditions with rain, slush or snow: i. Maintain the flaps retracted until the aircraft reaches the holding point of the takeoff runway. This action prevents contamination of the slats/flap.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8 Engine Start, 2.8.1.1 After Start; Page 2-53; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8481,
+  "note": "Phase: After Start. Compare 3.3.3 e and f (flap selection delayed on slush/snow covered taxiways; Before Takeoff Down to The Line checklist at holding point)."
+ },
+ {
+  "phase": "start",
+  "topic": "SETO After Start (Engine 1 started) - anti-ice steps",
+  "lvo": false,
+  "text": "ENG 1 ANTI-ICE pb-sw ... AS RQRD. WING ANTI-ICE pb-sw ... AS RQRD.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.8.2.1 After Start (SETO Procedures - Engine 1 Started); Page 2-56 / 2-57; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8660,
+  "note": "Phase: After Start (SETO). Page 2-56 Rev 02 (01 SEP 2025), page 2-57 Rev 03 (01 MAY 2026). Highlights of Revision 03 for 2.8.2.1: 'Amendment to refine of statement on checking of flap positions and deletion of conditions to taxi in icing situation'. Note SETO itself is not permitted in icing with OAT +3 °C or below (1.19)."
+ },
+ {
+  "phase": "taxi",
+  "topic": "SETO start of Engine 2 during taxi - anti-ice step",
+  "lvo": false,
+  "text": "ENG 2 Anti Ice ... AS RQRD (after APU BLEED OFF / APU OFF, before ECAM Status CHECK and SETO Checklist COMPLETE).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.9 Taxi and Before Takeoff, 2.9.2 SETO Procedures for starting of Engine No. 2; Page 2-60; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8879,
+  "note": "Phase: Taxi (SETO)."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Before Takeoff - ENG MODE selector / continuous ignition",
+  "lvo": false,
+  "text": "ENG MODE selector ... AS RQRD. a. Select IGN START if: i. The runway has standing water, or ii. Heavy rain is falling, or iii. Heavy rain or severe turbulence is expected after takeoff. NOTE: For A320 CEO aircraft only, continuous ignition is automatically selected if the ENG 1 ANTI ICE pb or ENG 2 ANTI ICE pb are ON.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.9.5 Before Takeoff - Engine Mode selector; Page 2-64; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9068,
+  "note": "Phase: Before Takeoff. Applicability of NOTE: A320 CEO only."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "After Takeoff - ENG and WING anti-ice",
+  "lvo": false,
+  "text": "Anti-ice:\nENG Anti-Ice pb-sw ... AS RQRD. a. Engine anti-ice must be set to ON when icing conditions exist or are anticipated, except during climb and cruise when SAT is below -40°C. NOTE: For CEO family aircraft, with ENG ANTI ICE ON the FADEC automatically selects continuous ignition. The IGNITION memo appears on ECAM.\nWING Anti-Ice pb-sw ... AS RQRD. a. The Flight Crew may turn on the wing anti-ice to prevent ice accretion on the wing leading edge. The Flight Crew must turn on the wing anti-ice if there is evidence of ice accretion, such as on the visual indicator, or on the wipers. This is to remove any ice accumulation from the wing leading edge.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.10 Takeoff and After Takeoff - After Takeoff: Anti-ice; Page 2-71; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9451,
+  "note": "Phase: After Takeoff."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Climb - ENG ANTI-ICE",
+  "lvo": false,
+  "text": "ENG ANTI-ICE pb-sw ... AS RQRD. a. Engine anti-ice must be set to ON when icing conditions (Refer to FCOM LIM-ICE_RAIN Definition of Icing Conditions) exist or are anticipated, except during climb and cruise when the SAT is below -40°C (-40°F).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.11 Climb; Page 2-76; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9693,
+  "note": "Phase: Climb."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Cruise - HYD quantity and cold soak",
+  "lvo": false,
+  "text": "ECAM SD PAGES ... REVIEW. a. Periodically review system display pages and, in particular: ... iv. HYD: A slight decrease in quantity is normal. 1. Fluid contraction during cold soak can be expected. 2. Green system is lower than on ground, following landing gear retraction.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.12 Cruise; Page 2-79; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9786,
+  "note": "Phase: Cruise."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - cold weather altitude correction; ice shedding on taxi-in",
+  "lvo": false,
+  "text": "WEATHER AND LANDING INFORMATION ... OBTAIN. a. Check weather report at DESTINATION and ALTERNATE airport. Airfield data should include runway in use for arrival.\nNOTE: When operating in cold weather conditions, consider altitude correction. Refer to FCTM-PR-NP-SP-10-10-1-IN FLIGHT-APPROACH BAROMETRIC INDICATIONS.\nWhen icing conditions with OAT at +3 °C or below are expected at destination or alternate airports, consider to perform engine ice shedding on ground during taxi-in (Refer to FCOM-PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - Weather and Landing Information; Page 2-83; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9967,
+  "note": "Phase: Descent Preparation. No altitude-correction table is in this document (FCTM reference)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - second landing distance calculation / reverser selection",
+  "lvo": false,
+  "text": "NOTE: If the weather conditions are expected to change at the landing airport, or in the event of significant precipitation, the Flight Crew should consider a second calculation of the in-flight landing distance with the worst possible runway condition. The selection of REV MAX is the standard practice for landing. However, on DRY runways the flight crew may select REV IDLE. On WET runways (runway surface condition GOOD), the flight crew may select REV IDLE, if all the following conditions are satisfied: [list follows in source, not extracted here].",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - landing performance; Page 2-84; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10019,
+  "note": "Phase: Descent Preparation. Only the first part read; the WET-runway REV IDLE condition list continues in the source after line 10026."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - RWY COND selector (ROW/ROP)",
+  "lvo": false,
+  "text": "RWY COND selector* ... WET/DRY (*Applicable to affected A320NEO and A321NEO aircraft only). a. Select the appropriate runway condition between WET and DRY according to weather information. For more information, Refer to FCTM/AS-ROW/ROP. NOTE: If the performance credit is approved on a PFC/GROOVED runway, then the runway condition may be set on DRY for WET PFC/GROOVED runway.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - RWY COND selector; Page 2-87; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10199,
+  "note": "Phase: Descent Preparation. Applicability: affected A320NEO / A321NEO only. Selector offers only WET/DRY; no contaminated setting is described."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - AUTO BRK selection",
+  "lvo": false,
+  "text": "AUTO BRK ... AS RQRD. a. Use of MAX mode is not recommended at landing. b. On short or contaminated runways, use MED mode. c. On long runways, LO mode is recommended. d. For more information, Refer to FCTM-PR-NP-SOP-LANDING-DECELERATION. e. Firmly press the appropriate pushbutton, according to the runway length and condition, and check that the related 'ON' light comes on.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - AUTO BRK; Page 2-87; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10209,
+  "note": "Phase: Descent Preparation."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - ENG ANTI-ICE before and during descent",
+  "lvo": false,
+  "text": "ENG 1 and ENG 2 ANTI-ICE pb-sw ... AS RQRD.\na. Engine anti-ice must be set to ON before and during descent, even If the SAT is below -40 °C (-40°F).\nb. When ENG ANTI ICE is ON the FADEC automatically controls continuous ignition and selects a higher idle thrust which gives better protection against flame-out. For A320 CEO family aircraft, the IGNITION memo appears on the ECAM.\nCAUTION: In icing conditions (Refer to FCOM-LIM-ICE_RAIN-DEFINITION OF ICING CONDITIONS), the Flight Crew must turn on the engine anti-ice and should not wait until seeing ice building up.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - ENG ANTI-ICE; Page 2-87; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10228,
+  "note": "Phase: Descent Preparation. Step a as printed does not state the trigger condition (header is AS RQRD; presumably when icing conditions exist/are anticipated per the CAUTION) - wording appears abbreviated; verify against FCOM."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation - WING ANTI ICE in descent",
+  "lvo": false,
+  "text": "WING ANTI ICE pb-sw ... AS RQRD.\na. When icing conditions are encountered:\nb. The Flight Crew may turn on the wing anti-ice to prevent the ice accretion on the wing leading edge.\nc. The Flight Crew must turn on the wing anti-ice if there is evidence of ice accretion, such as ice on the visual indicators, or on the wipers, or with the SEVERE ICE DETECTED (if installed) alert. This is to remove any ice accumulation on the wing leading edge.\nd. ANTI ICE ON reduces the descent path angle (when the engines are at idle). The pilot can compensate for this by increasing the descent speed, or by extending up to half Speedbrakes.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13 Descent Preparation - WING ANTI ICE; Page 2-87 / 2-88; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10241,
+  "note": "Phase: Descent Preparation. Lettering as printed (a. is a lead-in line, not a step)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent Preparation task sharing - review CAT II/III procedure and checklist",
+  "lvo": true,
+  "text": "Task Sharing Table - Descent Preparation (PF column): ... Complete Approach/Landing briefing (a. C.A.P.T. Briefing tool). Review RNAV or CAT II/ III procedure (if applicable) and complete checklist. Check that fuel reserves are adequate and fuel management is correct. ...",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.13.1 Task Sharing Table - Descent Preparation; Page 2-89; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10312,
+  "note": "Phase: Descent Preparation. Table columns are interleaved in the extract; attribution to PF column is the most likely reading - verify against PDF. The CAT II/III procedure/checklist itself is not in this document."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Descent - speedbrakes with engine anti-ice",
+  "lvo": false,
+  "text": "In the OP DES mode, the Flight Crew can use the Speedbrakes to increase the rate of descent. The Flight Crew can also use the Speedbrakes to maintain the required rate of descent when engine anti-ice is used.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.14 Descent Initiation, 2.14.2 Descent Adjustment; Page 2-92; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10441,
+  "note": "Phase: Descent."
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach - AUTO BRK confirm if runway conditions changed",
+  "lvo": false,
+  "text": "RWY COND selector (If installed) ... CONFIRM. AUTO BRK ... CONFIRM. a. If the runway conditions have changed from the approach briefing, consider another braking mode.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.15 Approach; Page 2-94; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10539,
+  "note": "Phase: Approach."
+ },
+ {
+  "phase": "approach",
+  "topic": "Flap extension - avoid extended flight in icing with slats extended",
+  "lvo": false,
+  "text": "CAUTION: The Flight Crew should avoid extended flight in icing conditions with the slats extended.\nCAUTION: The slat/flap operating speeds are different for the A321 NEO as compared with the A320 CEO/NEO, refer to FCOM-LIM-AG-SPD for details.\nNOTE: During manoeuvring for an approach, when the situation necessitates an earlier than normal speed reduction, the use of Flaps 2 with the gear up is acceptable.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.16 Flap Extension Schedule; Page 2-97; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10639,
+  "note": "Phase: Approach (Flap Extension Schedule)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing (final configuration) - WING ANTI ICE OFF",
+  "lvo": false,
+  "text": "WING ANTI ICE pb-sw ... OFF. a. Switch the WING ANTI ICE pb-sw to ON only in severe icing conditions.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.18 Landing; Page 2-100; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10789,
+  "note": "Phase: Landing (2.18, landing configuration steps before 'Once FULLY CONFIGURED for landing')."
+ },
+ {
+  "phase": "approach",
+  "topic": "Final Approach - LAND mode at 350 ft RA",
+  "lvo": true,
+  "text": "AT 350 ft RA: LAND mode ... CHECK ENGAGED / ANNOUNCE. NOTE: If no LAND mode, Autoland is not authorized. (Preceding step: FLIGHT PARAMETERS ... MONITOR - the PM calls out if excessive deviation occurs: i. LOC: ½ dot; ii. GLIDE: ½ dot.)",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.18.2 Final Approach; Page 2-101; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10840,
+  "note": "Phase: Final Approach (Standard ILS)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Final Approach - CAT I / CAT II / CAT III with DH: minimum calls and decision",
+  "lvo": true,
+  "text": "For CAT I, CAT II, CAT III with DH Approach.\nAt Entered Minimum +100 ft: ONE HUNDRED ABOVE ... MONITOR OR ANNOUNCE.\nAt Entered Minimum: MINIMUM ... MONITOR OR ANNOUNCE. a. Below minimum, the visual references must be the primary reference until landing. For more information regarding transition to visual references, refer to FCTM-PR-NP-SOP-250 Transition to Visual References.\nIf visual references are sufficient: CONTINUE ... ANNOUNCE. AP ... AS RQRD. A/THR ... CHECK IN SPEED Mode / OFF.\nIf visual references are NOT sufficient: GO AROUND ... ANNOUNCE. a. Initiate a go around.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.18.2 Final Approach; Page 2-101; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10850,
+  "note": "Phase: Final Approach. No 'CAT III without DH' sequence is given in this document."
+ },
+ {
+  "phase": "failures",
+  "topic": "Early / untimely FLARE mode engagement - actions and effects (AUTOLAND warning light)",
+  "lvo": true,
+  "text": "Management of Degraded Navigation - Early/Untimely Flare Mode Engagement:\na. Perform a go-around (thrust levers set to TOGA), or\nb. Disconnect AP, set both FDs to OFF and continue the approach using raw data or external visual references.\nIn association to an early/untimely FLARE mode engagement on the FMA, the following effects may occur:\na. On the PFD: i. The RA height indication may be frozen at a positive or negative value. ii. Discrepancies between both PFDs may happen on: RA heights, FD orders, FMA indications when both APs are engaged.\nb. Warnings and/or Callouts: i. Untimely activation of the AUTOLAND warning light. Refer to FCOM-DSC-22_30-80-10 Autoland Warning Light. ii. Untimely Terrain Awareness and Warning System (TAWS) alerts. iii. Untimely or absence of \"RETARD\" callout. iv. Untimely ECAM L/G GEAR NOT DOWN alert. v. Absence or interruption of RA automatic callout (height announcement).\nc. On the SD: i. A pulsing cabin differential pressure advisory may appear on the CAB PRESS SD page. NOTE: This ECAM advisory has no consequence on the real cabin pressure.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.18.2 Final Approach - Management of Degraded Navigation; Page 2-101 / 2-102; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10872,
+  "note": "Phase: Final Approach. Page 2-101 Rev 02 (01 SEP 2025); page 2-102 Rev 00 (01 MAY 2024)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Approach using FINAL APP guidance - low OAT restriction",
+  "lvo": false,
+  "text": "Descent Preparation - WEATHER AND LANDING INFORMATION ... OBTAIN. a. The FMS vertical profile does not consider the effect of low OAT. Therefore, vertical managed guidance:\ni. Must not be used when the actual OAT is below the minimum temperature indicated on the approach chart or defined by the Operator, or\nii. May not be used when temperature corrections are required (FINAL APP mode may not engage).\nFor RNAV (GNSS) approach with LNAV / VNAV minima, use of QNH from a remote station is prohibited.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.18.3 Approach Using Final App Guidance - Descent Preparation; Page 2-105; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 11052,
+  "note": "Phase: Descent Preparation for RNAV(GNSS) / FINAL APP approaches."
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing roll - reversers on snow-covered ground",
+  "lvo": false,
+  "text": "AT TAXI SPEED: REVERSERS ... STOW. a. When the aircraft reaches the taxi speed, and before it leaves the runway, stow the reversers. b. On snow-covered grounds, the reversers should be stowed when the aircraft speed reaches 25 kts. c. When deselecting the reversers, be careful not to apply forward thrust by moving the thrust levers beyond the FWD IDLE position.\nCAUTION: Except in an emergency, do not use the reverse thrust to control the aircraft speed while on taxiways.\nd. On taxiways, the use of reversers, even restricted to idle thrust, would have the following effects: i. The engines may ingest fine sand and debris that may be detrimental to the engines and airframe systems. ii. On snow-covered areas, snow will recirculate into the air inlet, and may cause an engine flameout or rollback.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.20 Manual Landing - landing roll; Page 2-131; Issue 4, Revision 01, 01 FEB 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12305,
+  "note": "Phase: Landing roll."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "After Landing - flaps/slats not retracted after icing approach or slush/snow runway",
+  "lvo": false,
+  "text": "FLAPS lever ... RETRACT. a. Select FLAPS lever to position 0. b. If the approach was made in icing conditions, or if the runway was contaminated with slush or snow, do not retract the flaps and slats until after engine shutdown and after the ground crew has confirmed that flaps and slats are clear of obstruction due to ice.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.21 After Landing - Procedure; Page 2-133; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12428,
+  "note": "Phase: After Landing."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "After Landing - ANTI-ICE and taxi-in ice shedding",
+  "lvo": false,
+  "text": "ANTI-ICE pb ... AS RQRD.\na. If engine anti-ice is used, take care to control taxi speed, especially on wet or slippery surfaces. (N1 ground idle is increased).\nCAUTION: In icing conditions, the Flight Crew must turn on the engine anti-ice and should not wait until seeing ice build-up.\nb. During ground operation, when in icing conditions and the OAT is plus 3 °C or less, the following procedure should be applied for ice shedding:\nCAUTION: If during thrust increase, the aircraft starts to move, immediately retard the thrust levers to IDLE.\ni. A320 CEO: If ground surface and environmental conditions permit, the Flight Crew should accelerate the engines to minimum 50 % of N1 at intervals not greater than 15 min. There is no requirement to maintain the high thrust settings.\nii. A320/A321 NEO: If ground surface and environmental conditions permit, the Flight Crew should accelerate the engines to minimum 60 % of N1 at intervals not greater than 30 min. There is no requirement to maintain the high thrust settings.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.21 After Landing - ANTI-ICE; Page 2-134; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12463,
+  "note": "Phase: After Landing. Applicability CEO vs NEO as stated. Differs from 2.8.1.1 NEO wording - see CONFLICT."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "One engine taxi at arrival - slippery taxiways; ENG 2 anti-ice off",
+  "lvo": false,
+  "text": "In some conditions such as uphill slopes, slippery taxiways or high gross weight, it is advisable to taxi with 2 engines. ... When taxiing in a straight line: ENG 2 SHUTDOWN ... ORDER PF; ... ENG 2 ANTI ICE pb-sw ... OFF; ENG 2 MASTER lever ... OFF.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.21.1 One Engine Taxi at Arrival; Page 2-135 / 2-136; Issue 4, Revision 02, 01 SEP 2025",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12534,
+  "note": "Phase: After Landing (SETI)."
+ },
+ {
+  "phase": "parking",
+  "topic": "Parking - Anti-Ice OFF",
+  "lvo": false,
+  "text": "Anti-Ice ... OFF (after ECAM MEMO PARK BRK check and pause to ensure aircraft is not moving; before APU Bleed pb-sw ON).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.22 Parking; Page 2-138; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12701,
+  "note": "Phase: Parking."
+ },
+ {
+  "phase": "parking",
+  "topic": "Parking - parking brake on slippery tarmac",
+  "lvo": false,
+  "text": "Parking brake ... AS RQRD. a. The parking brake should be released after chocks are in place, if one brake temperature is above 300 °C (or above 150 °C with brake fans ON). CAUTION: Obtain verbal confirmation that wheel chocks are in place before releasing the parking brake. b. Leave the parking brake set in conditions of high winds. c. Releasing the parking brake prevents the critical structures from being exposed to high temperature levels for an extended time. However, if operational conditions dictate (e.g. slippery tarmac), the parking brake may remain applied.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.22 Parking - Parking brake; Page 2-142; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12858,
+  "note": "Phase: Parking. Same slippery-tarmac allowance also appears in 2.4.2 Cockpit Preparation (line ~7169)."
+ },
+ {
+  "phase": "parking",
+  "topic": "Parking - ice accumulation on engine fans at idle",
+  "lvo": false,
+  "text": "NOTE: When the engines are running on ground at idle in icing conditions and OAT +3 °C (37 °F) or below, ice may accumulate on the engine fans.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2, 2.22 Parking; Page 2-142; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12874,
+  "note": "Phase: Parking."
+ },
+ {
+  "phase": "other",
+  "topic": "Task sharing tables - anti-ice lines",
+  "lvo": false,
+  "text": "Anti-ice entries in the Chapter 2 task sharing tables: 2.8.1.2 Pushback / Engine Start / After Start: \"Anti-Ice - AS RQRD\"; 2.8.2.2 SETO Engine 1 Start/After Start: \"ENG Anti Ice 1 - AS RQRD\", \"WING Anti Ice - AS RQRD\"; 2.9.3 SETO start of Engine No. 2: \"ENG 2 ANTI ICE - AS RQRD\"; 2.10.1 Takeoff and After Takeoff: \"ENG/Wing Anti-Ice sw - AS RQRD\"; 2.21.2 After Landing: \"ANTI-ICE - AS RQRD\" and (SETI) \"ENG 2 ANTI ICE pb sw - OFF\"; 2.22.1 Parking: \"ANTI-ICE - OFF\".",
+  "ref": "FCOM Vol 1A (OM-B) Ch 2 task sharing tables 2.8.1.2, 2.8.2.2, 2.9.3, 2.10.1, 2.21.2, 2.22.1; Issue 4",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8585,
+  "note": "Lines 8585, 8741-8742, 8913, 9574, 12604, 12642, 12904. PF/PM column attribution not reliable in the extract."
+ },
+ {
+  "phase": "planning",
+  "topic": "Dispatch landing distance check - contaminated / wet short runway",
+  "lvo": false,
+  "text": "Dispatch Landing Distance Check: RLD (if required) ... COMPUTE (BOTH).\na. Whenever the destination runway is forecasted to be contaminated upon arrival or wet for runways with an LDA <= 2000m the Flight Crew must check during the pre-flight briefing the Dispatch LD (Landing Distance) using the FlySmart Landing app. MEL items shall be previously selected in the OLB to ensure penalties are considered for this computation.\nb. For information on landing results for dispatch refer to the Performance App-Landing User Guide available in the SCL EFB folder.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3 Supplementary Procedures, 3.1 Electronic Flight Bag, 3.1.4 Pre-flight - Dispatch Landing Distance Check; Page 3-5; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 13286
+ },
+ {
+  "phase": "preflight",
+  "topic": "EFB takeoff performance - entries incl. RWY COND, anti-ice; Dry Snow note",
+  "lvo": false,
+  "text": "TAKEOFF PERFORMANCE ... COMPUTE (BOTH). a. In the Takeoff application, enter the selections in accordance with the estimated departure conditions:\ni. Select the runway. Modify the runway, as appropriate. Any NOTAM affecting the airport data should be considered. NOTE: Flight Crews are responsible to check NOTAMs specifically to runways physical characteristics or surrounding obstacles.\nii. Enter the weather conditions (WIND, OAT, QNH, RWY COND), check or enter the aircraft TOW, the aircraft T.O CG and the aircraft configuration (e.g. CONF, anti-ice, air conditioning, etc). NOTE: FlySmart application only provides a selection of Dry Snow of 10mm and 100mm for RWY COND for takeoff performance calculations. Crew shall select the Dry Snow 100mm option when Dry Snow is reported to be more than 10mm and less than or equal to 13mm. Refer to Contaminated Runway.\niii. For the aircraft status: If the flight has selected MEL/MCDL items in the OLB, check the MEL/MCDL items. If not, select MEL/MCDL items, if any.\nb. Launch the computation and check the results within the applicable performance limitations.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.1.7 Take Off Performance; Page 3-9; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 13477,
+  "note": "NOTE added at Revision 03. 'Refer to Contaminated Runway' = 1.23.8."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Takeoff data changes - recompute when runway/weather conditions change",
+  "lvo": false,
+  "text": "TAKEOFF DATA CHANGES (if necessary) ... CONFIRM AND RECOMPUTE (BOTH). a. If there is a change (>500kg) to the e-Loadsheet or if there is a change in the conditions that warrant a re-computation of takeoff performance - i.e. runway or weather conditions change - both pilots must re-compute the takeoff performance and enter the new results in the FMGS. NOTE: Both pilots shall crosscheck the new EFB results against the FMGS to mitigate any possible data insertion errors.\n3.1.8 EFB Taxi Procedures: if after dispatch and prior to takeoff there is a change in takeoff conditions that warrants re-computation, the PF shall take over the radios to allow the PM to use the EFB; new calculations shall always be computed and crosschecked by both pilots before takeoff; the PM inserts the new data in the FMGS and assumes controls and radios to allow the PF to crosscheck; this action shall always be delayed to periods of low workload or until the aircraft is no longer taxiing.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.1.7 Take Off Performance (Data Confirmation) and 3.1.8 EFB Taxi Procedures; Page 3-10; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 13531,
+  "note": "General; relevant when runway contamination state changes during taxi/de-icing."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "In-flight landing distance (IFLD) assessment - when required",
+  "lvo": false,
+  "text": "AIRFIELD DATA ... OBTAIN (PM). a. Obtain ATIS info for the In-Flight Landing Distance (IFLD) computation. b. Flight Crews shall perform an in-flight landing performance assessment IFLD if:\ni. the destination runway length is less than 2000m. or;\nii. When the destination runway is very wet and active moderate or heavy precipitation exist.\niii. The destination runway Estimated Surface Friction (ESF) or Pilot Report of Braking Action (PIREP) is below GOOD. Refer to the QRH Runway Condition Assessment Matrix for Landing, or experiencing an in-flight aircraft system failure affecting performance, or when required by QRH checklist (e.g. Overweight Landing).\nNOTE: during adverse meteorological conditions, consider performing an in-flight landing performance assessment associated with the worst likely runway condition.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.1.12 Landing Performance Assessment IFLD; Page 3-12; Issue 4, Revision 03, 01 MAY 2026",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 13653
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "IFLD computation - entries, max manual braking, conservative in precipitation",
+  "lvo": false,
+  "text": "LANDING PERFORMANCE ... COMPUTE (PM). a. In the Landing application, modify the selections in accordance with the estimated arrival conditions: i. Select the runway (consider NOTAMs). ii. Enter the weather conditions (WIND, OAT, QNH, RWY COND), check or enter the aircraft LW, the aircraft LDG CG and the aircraft configuration (e.g. CONF, anti-ice, air conditioning, etc). iii. For the aircraft status, check or select the MEL/MCDL items, if any. iv. Crew are to use the maximum braking available, i.e. Manual Braking, when computing IFLD.\nb. Launch the computation and check the results versus Airline policy or applicable regulations. NOTE: During moderate or heavy precipitation, crew should be conservative and consider delaying the approach.\nLANDING PERFORMANCE ... CROSSCHECK (PF).",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.1.12 Landing Performance Assessment IFLD; Page 3-13; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 13687,
+  "note": "A CEO-only CAUTION about FlySmart INOP SYS display (Green HYD failure / LGCIU 1+2 fault) sits in this step; not cold-weather related, omitted."
+ },
+ {
+  "phase": "policy",
+  "topic": "Supplementary Cold Weather Operations - scope",
+  "lvo": false,
+  "text": "The procedures prescribed in this chapter are established by The Company to supplement the Airbus Adverse Weather Operations in FCOM-PRO-NOR-SUP-Adverse Weather.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14272
+ },
+ {
+  "phase": "deice",
+  "topic": "Post de-icing/anti-icing check - Commander's visual inspection",
+  "lvo": false,
+  "text": "a. After completion of de-icing/anti-icing, the Commander must ensure that a visual inspection of the aircraft is accomplished to confirm that there is no frost, ice or snow adhering to any critical surface of the aircraft. If circumstances permit, this should be done by a qualified Flight Crew member.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.1 Post De-Icing/Anti-Icing Check, para a; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14279
+ },
+ {
+  "phase": "deice",
+  "topic": "Post de-icing check - de-icing after boarding with doors closed",
+  "lvo": false,
+  "text": "b. Whenever de-icing/anti-icing operations are carried out after all passengers have boarded and the doors closed, the Commander must obtain a verification from qualified ground personnel on completion of de-icing/anti-icing, that there is no frost, ice or snow adhering to any critical surface of the aircraft.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.1 Post De-Icing/Anti-Icing Check, para b; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14283
+ },
+ {
+  "phase": "deice",
+  "topic": "Post De-icing/Anti-icing Check Certificate / verbal information",
+  "lvo": false,
+  "text": "c. A copy of the Post De-icing/Anti-icing Check Certificate must be handed to the Commander. If this is not possible, then the type of fluid used, its fluid/water ratio and the start time of final fluid application must be verbally conveyed to the Commander.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.1 Post De-Icing/Anti-Icing Check, para c; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14288
+ },
+ {
+  "phase": "deice",
+  "topic": "Remote bay de-icing just prior to takeoff",
+  "lvo": false,
+  "text": "d. When the aircraft is de-iced/anti-iced at a remote bay just prior to takeoff, only a visual Before Takeoff Contamination Check and a flight controls check are required to be accomplished.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.1 Post De-Icing/Anti-Icing Check, para d; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14292
+ },
+ {
+  "phase": "deice",
+  "topic": "Technical Log entry after de-icing (CAAS requirement)",
+  "lvo": false,
+  "text": "e. Irrespective of whether a Post De-icing/Anti-icing Certificate has been issued, CAAS requires the Commander to record the following information into the Technical Log:\ni. Type of fluid used.\nii. Fluid/water ratio.\niii. Start time of final fluid application.\niv. The result of the post application check \"Aircraft critical parts are clean\".",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.1 Post De-Icing/Anti-Icing Check, para e; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14295
+ },
+ {
+  "phase": "taxi",
+  "topic": "Before Takeoff Contamination Check - requirement",
+  "lvo": false,
+  "text": "a. During ground operations in icing conditions, a visual Before Takeoff Contamination Check must be accomplished by a qualified Flight Crew member.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.2 Before Takeoff Contamination Check, para a; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14306
+ },
+ {
+  "phase": "taxi",
+  "topic": "Before Takeoff Contamination Check - how and when (5 minutes)",
+  "lvo": false,
+  "text": "b. This check should be accomplished from the cabin through windows overlooking the wings within five minutes prior to takeoff. To prevent undue concern to the passengers, it would be appropriate for the Commander to make a PA announcement prior to making the check.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.2 Before Takeoff Contamination Check, para b; Page 3-25; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14309
+ },
+ {
+  "phase": "taxi",
+  "topic": "Before Takeoff Contamination Check - fluid failure signs",
+  "lvo": false,
+  "text": "c. The wing surface should appear glossy, smooth and wet. If the surfaces are losing their gloss or turning white, or snowflakes remain on the surfaces without melting, the fluid is not providing anti-icing protection and takeoff shall not be attempted.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.2 Before Takeoff Contamination Check, para c; Page 3-26; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14327
+ },
+ {
+  "phase": "deice",
+  "topic": "Re-application of fluid - de-ice again first",
+  "lvo": false,
+  "text": "NOTE: Should it become necessary to apply another coating of de-icing/anti-icing fluid, the aircraft surfaces must again be de-iced before the next coating of anti-icing fluid is applied.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.2 Before Takeoff Contamination Check, NOTE; Page 3-26; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14332
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Residual fluid effect on takeoff",
+  "lvo": false,
+  "text": "Testing of de-icing/anti-icing fluids has shown that some of the fluid remains on the wing during takeoff rotation and initial climb. The residual fluid causes a temporary decrease in lift and increase in drag; however, the effects are temporary.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, intro",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14337
+ },
+ {
+  "phase": "takeoff",
+  "topic": "After de-icing/anti-icing - no FLEX",
+  "lvo": false,
+  "text": "a. Do not use FLEX for takeoff.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para a",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14340
+ },
+ {
+  "phase": "takeoff",
+  "topic": "After de-icing/anti-icing - rotation rate",
+  "lvo": false,
+  "text": "b. Use the normal takeoff rotation rate.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para b",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14341
+ },
+ {
+  "phase": "takeoff",
+  "topic": "After de-icing/anti-icing - runway choice",
+  "lvo": false,
+  "text": "c. Use the longest suitable runway available for takeoff, taking reported braking action into consideration.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para c",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14342
+ },
+ {
+  "phase": "takeoff",
+  "topic": "After de-icing/anti-icing - flight controls re-check",
+  "lvo": false,
+  "text": "d. The flight controls (including stabiliser trim) should be checked again for full and free movement just before takeoff.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para d",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14344
+ },
+ {
+  "phase": "taxi",
+  "topic": "Slush / snow covered taxiways - delay flap selection",
+  "lvo": false,
+  "text": "e. On slush / snow covered taxiways, flap selection shall be delayed until reaching the holding point.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para e",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14346
+ },
+ {
+  "phase": "taxi",
+  "topic": "Before Takeoff Down to The Line checklist at holding point",
+  "lvo": false,
+  "text": "f. The \"Before Takeoff Down to The Line\" checklist shall be performed upon reaching the holding point.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para f",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14348
+ },
+ {
+  "phase": "takeoff",
+  "topic": "DO NOT take off conditions (cold weather)",
+  "lvo": false,
+  "text": "g. DO NOT take off under the following conditions:\ni. In freezing rain, hail, ice pellets, heavy snow, heavy snow grains or heavy snow pellets.\nii. When holdover time is exceeded, and icing conditions exist.\niii. It cannot be satisfactorily determined by visual inspection that the wing surface is free of frost, ice or snow.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para g",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14350
+ },
+ {
+  "phase": "policy",
+  "topic": "Commander's ultimate responsibility - aircraft free of frost, ice, snow",
+  "lvo": false,
+  "text": "h. The ultimate responsibility for determining that the aircraft is free of frost, ice or snow and thus safe for takeoff rests with the Commander.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.3 Supplementary Cold Weather Operations, 3.3.3 Takeoff Limitations and Requirements; Page 3-26; Issue 4, Revision 00, 01 MAY 2024, para h",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14356
+ },
+ {
+  "phase": "approach",
+  "topic": "5G RA interference NOTAM (USA) - prohibited approaches incl. CAT 2/3 and autoland",
+  "lvo": true,
+  "text": "FAA has issued an AD that prohibits certain operations requiring the use of the RAs, in the presence of 5G interference in US airspace. If such a NOTAM on radio altimeter unreliability due to the presence of 5G wireless broadband interference is issued by an USA airport, the following instrument approaches are prohibited:\na. Instrument Landing System (ILS) approaches for Special Authorization (SA) CAT 1, SA CAT 2, CAT 2 and CAT 3. NOTE: Scoot does not have authorisation to conduct SA CAT1, SA CAT2 approaches.\nb. Required Navigation Performance (RNP) Procedures with Authorization Required (AR), RNP AR IAP. NOTE: Scoot does not have authorisation to conduct RNP AR approaches.\nc. Automatic Landing Operations.\nIn addition to the above FAA AD, as each country uses a varied frequency spectrum for their 5G transmissions, Flight Crew are reminded to pay particular attention to any information promulgated by each state through NOTAMS. Such NOTAMs may indicate the specific airports where the RAs may be unreliable due to the presence of 5G interference and might significantly affect the approach and landing capability and can be issued without prior notice.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.9 Potential Adverse Effects of 5G Telecommunications Network on Aircraft System, 3.9.3 Impact on Operations; Page 3-81; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 16956
+ },
+ {
+  "phase": "failures",
+  "topic": "5G - potential effects of RA misbehaviour (table)",
+  "lvo": true,
+  "text": "Potential effects due to RA misbehaviours:\nFlight Instruments: The RA height indication on the PFDs may be inconsistent, coupled with untimely RA callouts (unusual or untimely sequence of RA audio messages and/or indications: e.g. abrupt decrease in height or exhibiting erratic behaviour). An untimely \"MINIMUM\" callout may occur (if Radio Decision Height is selected in the FMS). The AUTOLAND warning light may flash. The Ground Reference on the PFD altitude scale may be erroneous.\nAuto Flight System: For A320/A321 NEO, the tail strike protection may be inoperative, or operate prematurely during the Takeoff or Go-Around phase. However, the pilots retain full authority on aircraft pitch control. The THS may freeze due to untimely activation of the Flare mode; in the event of a Go-Around, the pilot flying may temporarily require additional sidestick input, as the auto-trim function is inhibited by flare law mode. During Autoland, very small pitch oscillations may be observed in Flare mode. Untimely RETARD callouts may occur. With AP engaged, LAND/FLARE/THR IDLE modes may engage in an untimely or early juncture. NOTE: When AP is OFF, the pilot flying retains full authority on thrust reduction (automatic engagement of RETARD mode is inhibited).\nSurveillance Systems: Untimely GPWS/TAWS alerts may occur. Windshear detection systems (Predictive and Reactive) may be inoperative. Aural TCAS alerts (\"TRAFFIC\" messages) may be inoperative.\nNOTE: 1. These effects may not necessarily occur in every instance of an erroneous Radio Altimeter height indication. 2. The ground spoilers and thrust reversers are not affected by 5G interference.",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.9 Potential Adverse Effects of 5G Telecommunications Network on Aircraft System, 3.9.3 Impact on Operations (table); Pages 3-81 / 3-82; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 16983
+ },
+ {
+  "phase": "approach",
+  "topic": "5G NOTAM airports - operating instructions (autoland prohibited, CAT 1 handling)",
+  "lvo": true,
+  "text": "When operations are planned to any airport where a NOTAM is issued for 5G interference:\na. Dispatch with the following MEL items is prohibited: LGCIU 2 (32-31-01A / 32-31-02A); LGCIU 2 RH L/G Shock Absorber Proximity Detector (32-32-02A / B); LGCIU 2 LH L/G Shock Absorber Proximity Detector (32-32-03A / B); Tachometer (32-42-06 / 32-42-05); Brake and Steering Control Unit (BSCU) (32-42-03 / 32-42-04).\nb. Automatic Landing Operations are prohibited.\nc. Monitor and cross-check the barometric and radio altitude indications for any early indication of 5G interference.\nd. As per SOPs, in case of autoflight misbehaviour while flying ILS CAT 1 approaches using AP/FDs, Flight Crew must: i. Be ready to discontinue the approach and attempt a second approach without AP/FD, or ii. Disconnect AP and FD and continue flying the ILS manually, or iii. Disconnect AP and FD and continue the flying approach using external visual references. Note: ILS raw data (i.e. LOC and GLIDE signals) and GPS signals are not affected by potential 5G interferences. As per SOPs, ILS CAT 1 and RNAV-GNSS approaches can be flown to DA/MDA, followed by manual landing.\ne. As per FCTM Golden Rules (FCTM-AOP-40-Golden Rules For Pilots), take action if the aircraft does not follow the desired vertical or lateral flight path, or the selected targets.\nf. Should the Flight Crew have insufficient time to analyse/solve the situation, Flight Crew must immediately take appropriate actions: PF - change the level of automation (from managed guidance to selected guidance, or from selected guidance to manual flying); PM - in sequence: communicate with the PF; challenge the actions of the PF, when necessary; take over, when necessary.\nFlight Crew who experienced radio altimeter anomalies should notify ATC as soon as practical, report any observed or suspected anomalous RA behaviour in an iSMS Report (even if there is no ECAM message), and annotate the anomalies in the technical log.\n(Also 3.9.4: CIC reminds passengers to turn off/disable 5G functionality of PEDs when the aircraft is at 10,000 feet or lower, all flights; ensure mobile data on all Company and personal devices is off prior to pushback.)",
+  "ref": "FCOM Vol 1A (OM-B) Ch 3, 3.9 Potential Adverse Effects of 5G Telecommunications Network on Aircraft System, 3.9.4 Operating Instructions; Pages 3-82 to 3-84; Issue 4, Revision 00, 01 MAY 2024",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 17037,
+  "note": "MEL table rows read unambiguously, but the mixed item-number formats (e.g. '32-42-06 / 32-42-05') should be verified against the PDF."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Engine ice shedding interval for NEO: 2.8.1.1 After Start (page 2-53, Rev 03) gives 60% N1 at intervals not greater than 30 min if OAT is below +3 °C but above -9 °C, 'or 120 min if OAT is at -9°C or below'; 2.21 After Landing (page 2-134, Rev 03) gives A320/A321 NEO 60% N1 at intervals not greater than 30 min with no temperature split. Also 2.8.1.1 triggers on 'OAT 3 °C or less, or if significant engine vibration occurs', while 2.21 triggers on OAT 'plus 3 °C or less' only. CEO values (50% N1, 15 min) agree; the CEO 61-74% N1 avoidance note appears only in 2.8.1.1.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8443,
+  "note": "Resolve against FCOM PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Flap retraction after landing: 1.31.11 c.iv says if taxiing through water or slush after landing do not retract flaps; a visual inspection should be accomplished before flap retraction. 2.21 After Landing says if the approach was made in icing conditions, or the runway was contaminated with slush or snow, do not retract flaps and slats until after engine shutdown and after ground crew has confirmed they are clear of obstruction due to ice. Triggers and release conditions differ (2.21 is the more restrictive).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5608
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Delay of flap selection for taxi-out: 2.8.1.1 After Start - 'If taxiing in icing conditions with rain, slush or snow: maintain the flaps retracted until the aircraft reaches the holding point of the takeoff runway'; 3.3.3 e - 'On slush / snow covered taxiways, flap selection shall be delayed until reaching the holding point'. Different trigger wording (precipitation in icing conditions vs taxiway surface state). Not contradictory, but apply the wider of the two.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 8486
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Reverser stow speed: 1.31.8 - reverse levers to reverse idle by 70 KIAS, then stowed at taxi speed; 2.20 - on snow-covered grounds the reversers should be stowed when aircraft speed reaches 25 kts. 1.31.11 requires full symmetrical reverse immediately after touchdown on contaminated/slippery runways. The snow-specific 25 kts figure appears only in 2.20.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 12310
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Autobrake on contaminated runway: 1.31.6 - MED is the minimum setting (mandatory wording) when landing on contaminated/slippery runways; 1.31.11 c.ii - autobrake 'should be selected to at least MED if reported braking action is less than good'; 2.13 - 'On short or contaminated runways, use MED mode' and 'Use of MAX mode is not recommended at landing'; 3.1.12 - compute IFLD with maximum manual braking. Strength of wording differs between sections.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5415
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Landing with POOR braking action: 1.31.11 d.ii says landings should not be attempted when braking action in ANY zone is reported POOR, except in an emergency or where touchdown zone and mid zone are both better than POOR (landing and rollout to be completed before end of mid zone). 1.23.8 f prohibits takeoff outright when poor braking action is reported. Note the asymmetric treatment and that the landing-distance 'table' referred to in 1.31.11 is not in this document.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5614
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Approach ban wording inside 1.30.4: first paragraph - do not commence/continue an ILS approach below 1000 ft (300 m) AAL or into the FAS unless reported visibility or controlling RVR is 'at or above' the aerodrome operating minima; later paragraph - 'ILS approaches shall not be continued beyond the outer marker, unless the controlling RVR is above the landing minima'. Two different gates (1000 ft / FAS vs outer marker, with DME height check or 1000 ft AGL as substitutes) and 'at or above' vs 'above'.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4795,
+  "note": "Verify against OM-A approach ban policy."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Autoland on contaminated runway: 1.31.5 states autoland on contaminated runways has not been demonstrated by the manufacturer for any A320 family variant, yet the same section gives guidance 'If Autoland is accomplished on a contaminated runway...' (ROLLOUT mode performance cannot be assured; be prepared to disconnect). The document neither prohibits nor expressly permits it; refers to FCOM-LIM-AFS-20.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5346
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Contaminated-runway crosswind: takeoff limit is a fixed 15 kts (1.23.8 c and 1.23.12); landing limit is not a fixed value but refers to the FCOM/EFB Runway Condition Assessment Matrix for Landing (1.31.4). Autoland crosswind limits (1.31.5 table) are stated without runway-condition qualification.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5318
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Descent anti-ice wording: 2.13 step a reads 'Engine anti-ice must be set to ON before and during descent, even if the SAT is below -40 °C' with no icing-conditions qualifier, whereas 2.10/2.11 say ON when icing conditions exist or are anticipated except during climb and cruise when SAT is below -40 °C. 2.13 appears to be an abbreviated sentence rather than a requirement to always select ON.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - internal comparison",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 10229
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM PRO-NOR-SUP-Adverse Weather (Airbus Adverse Weather Operations) - parent procedures that 3.3 supplements; also cited by 1.31.9. FCOM-PRO-NOR-SUP-ADVWXR 'Engine Operations on Ground in Icing Conditions' cited by 2.13 for ice shedding. Holdover time tables, fluid types and de-icing procedures are NOT in FCOM Vol 1A.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 14274
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM LIM-ICE_RAIN 'Definition of Icing Conditions' - cited by 2.11 Climb and 2.13 Descent Preparation; the definition itself is not reproduced in FCOM Vol 1A.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9694
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM-LIM-AG-OPS 'Airport Operations and Wind Limitations' - dry/wet tailwind limits for takeoff (1.23.11) and landing (1.31.3). FCOM-LIM-AG-SPD - slat/flap speeds (2.16).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3604
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM / PERFORMANCE (EFB) / LANDING / RUNWAY CONDITIONS / Runway Condition Assessment Matrix for Landing, and QRH Runway Condition Assessment Matrix for Landing - contaminated-runway landing crosswind limits (1.31.4) and ESF/PIREP assessment (3.1.12).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5322
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "FCOM-LIM-AFS-20 AUTOMATIC LANDING - autoland limitations, automatic rollout with OEI / one reverser inoperative (1.31.5). FCOM-DSC-22_30-80-10 Autoland Warning Light (2.18.2).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5349
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "A320 Operational References manual - Autoland and CAT II/III callouts (1.22). CAT II/III procedure and checklist referred to in 2.13.1 task sharing table. LVP/LVTO procedures, RVR minima and crew qualification for LVO are not contained in FCOM Vol 1A (expected in OM-A / Operational References).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 3250
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCTM references: FCTM-PR-NP-SP-10-10-1 In Flight - Approach Barometric Indications (cold temperature altitude correction, 2.13); FCTM-PR-NP-SOP-250 Flare and Touchdown / Deceleration / Transition to Visual References (1.31.4, 1.31.8, 2.18.2); FCTM-PR-NP-SOP-LANDING-DECELERATION (2.13 AUTO BRK); FCTM AS-ROW/ROP (RWY COND selector); FCTM-AOP-40 Golden Rules (3.9.4).",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 9971
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Jeppesen Reference Manual, Meteorological Section - SNOWTAM and MOTNE/OPMET runway report decoding (1.31.11). Performance App - Landing User Guide in SCL EFB folder (3.1.4). Airport Briefing - SETO approval per station and CONF 3 prohibitions (1.19, 1.31.1); INTAM / FSI (1.31.1). MEL - contaminated-runway dispatch items and one-engine-taxi restrictions.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 5565
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Internal references inside FCOM Vol 1A: 1.26.2 -> 2.8.1.1 After Start (static run-up for cold weather); 1.31.2 NOTE -> 1.31.11; 3.1.7 NOTE -> 1.23.8 Contaminated Runway; 1.23.10 -> 3.2 Noise abatement.",
+  "ref": "FCOM Vol 1A (OM-B), Issue 4 Rev 03 - outbound reference",
+  "file": "A320 FCOM1A Issue 4 Rev 3.txt",
+  "line": 4388
+ }
+]

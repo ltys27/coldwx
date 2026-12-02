@@ -1,0 +1,1490 @@
+[
+ {
+  "phase": "policy",
+  "topic": "Purpose of LVP",
+  "lvo": true,
+  "text": "Low Visibility Procedures (LVP) are applied to ensure safe operations during Low Visibility Take-off and CAT II/III approach and landing. NOTE: E190 is prohibited from conducting all LVO operations.",
+  "ref": "OM-A 12.19.1 General, para 1, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11161
+ },
+ {
+  "phase": "policy",
+  "topic": "CAT II/III only at approved aerodromes/runways",
+  "lvo": true,
+  "text": "CAT II/III Approach and Landing shall only be conducted at Aerodromes/Runways that are in the list of Approved CAT II/III Aerodromes/Runways, or as promulgated in the respective Airport briefings and/or INTAMS.",
+  "ref": "OM-A 12.19.1 General, para 2, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11165,
+  "note": "List is at OM-A 12.19.13."
+ },
+ {
+  "phase": "policy",
+  "topic": "CAAS approved minima",
+  "lvo": true,
+  "text": "The Company has approval from CAAS to operate to the following minima: a. CAT II: RVR 300m, DH 100ft. b. CAT IIIA: RVR 200m, DH 50ft. c. CAT IIIB: RVR 100m, DH B787 - 20ft / A320 - 25ft.",
+  "ref": "OM-A 12.19.1 General, para 3, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11168
+ },
+ {
+  "phase": "policy",
+  "topic": "Unpublished or lower published minima: use CAAS minima",
+  "lvo": true,
+  "text": "At some of the approved aerodromes, the authorities do not publish the minima. There are also aerodromes with published minima that are below the CAAS approved minima. For such aerodromes, the minima approved by CAAS shall be used for the relevant CAT II/III approaches.",
+  "ref": "OM-A 12.19.1 General, para 4, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11172
+ },
+ {
+  "phase": "policy",
+  "topic": "Higher published minima govern",
+  "lvo": true,
+  "text": "For those approved aerodromes with higher published minima than the CAAS approved minima, the higher published minima shall be used.",
+  "ref": "OM-A 12.19.1 General, para 5, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11176
+ },
+ {
+  "phase": "policy",
+  "topic": "Continuous monitoring of LVO",
+  "lvo": true,
+  "text": "Low Visibility Operations shall be monitored continuously by the Flight Crew.",
+  "ref": "OM-A 12.19.1 General, para 6, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11178
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition: Low Visibility Take-off",
+  "lvo": true,
+  "text": "Low Visibility Take-off: A take-off when the Runway Visual Range (RVR) is less than 400m.",
+  "ref": "OM-A 12.19.2 Definitions, para 1, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11182
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition: Fail Passive auto-pilot system",
+  "lvo": true,
+  "text": "Fail Passive Auto-pilot system: A flight control system is Fail-Passive, i.e. CAT 3 SINGLE or LAND 2 (where appropriate for each aircraft type), if in the event of a failure, the autoland system is no longer operational. There is no significant out-of-trim condition or deviation of flight path or attitude, but the landing cannot be completed automatically.",
+  "ref": "OM-A 12.19.2 Definitions, para 2, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11185,
+  "note": "A320 annunciation: CAT 3 SINGLE (LAND 2 is B787)."
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition: Fail-Operational auto-pilot system",
+  "lvo": true,
+  "text": "Fail-Operational Auto-pilot system: A flight control system is Fail-Operational, i.e. CAT 3 DUAL or LAND 3 (where appropriate for each aircraft type), the autoland system is still operational and the approach, flare, landing can still be completed automatically, but in a degraded mode.",
+  "ref": "OM-A 12.19.2 Definitions, para 3, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11192,
+  "note": "A320 annunciation: CAT 3 DUAL (LAND 3 is B787). Sentence is worded as in source (no explicit 'in the event of a failure' clause)."
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition: Alert Height (not applicable to A320)",
+  "lvo": true,
+  "text": "Alert Height (AH) (Not applicable to A320): Alert Height is the height above runway based on the characteristics of the aircraft and its Fail Operational Automatic Landing System, above which a CAT III approach would be discontinued and a missed approach initiated, if a failure occurred in one of the required redundant operational systems in the aircraft, or in the relevant ground equipment.",
+  "ref": "OM-A 12.19.2 Definitions, para 4, p.12-59, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11198
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition: Decision Height",
+  "lvo": true,
+  "text": "Decision Height (DH): The wheel height above the runway elevation at which a go-around must be initiated unless adequate visual reference is established and the aircraft position and approach path assessed as satisfactory to continue the approach and land safely.",
+  "ref": "OM-A 12.19.2 Definitions, para 5, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11218
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off minima (A320 150m)",
+  "lvo": true,
+  "text": "Departure Minima: The take-off minima for the respective aircraft type is provided in the table below or the value published in the Jeppesen Aerodrome charts; whichever is higher. Aircraft / Takeoff Minima: A320 - 150m; B787 - 150m.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 1.a, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11227
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off RVR reporting points / governing RVR",
+  "lvo": true,
+  "text": "The required RVR must be achieved for all relevant RVR reporting points (touchdown, mid-point and roll-out), except that TDZ RVR can be replaced by Flight Crew's assessment from the takeoff position. The governing RVR shall be the lowest of the RVRs.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 1.b, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11234
+ },
+ {
+  "phase": "qualification",
+  "topic": "LVTO only by LVO-trained crew",
+  "lvo": true,
+  "text": "Only Flight Crew who have completed Low Visibility Operations training are permitted to take-off when the RVR is less than 400 meters.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 1.c, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11238
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVP for take-off below RVR 400m",
+  "lvo": true,
+  "text": "Some aerodromes require LVP to be in force for take-off when RVR is less than 400 meters.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 1.d, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11241
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach/landing minima table (CAT II / IIIA / IIIB)",
+  "lvo": true,
+  "text": "Approach/Landing minima are provided in the table below, and are subjected to any higher runway minima or RVR requirement. CAT II: DH 100 ft; minimum RVR 300m / 1000 ft (Refer NOTE 3). CAT IIIA: AH 200ft, DH 50ft; minimum RVR 200m / 700ft (Refer NOTE 4). CAT IIIB: AH 200ft, DH 20ft (B787); AH N.A, DH 25ft (A320); minimum RVR 100m (Refer NOTE 5).",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 2.a, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11243,
+  "note": "The CAT IIIA row prints 'AH 200ft' with no type qualifier; 12.19.2 para 4 states Alert Height is not applicable to A320."
+ },
+ {
+  "phase": "approach",
+  "topic": "Minima table NOTES 1-2: lighting required for CAT II",
+  "lvo": true,
+  "text": "NOTE 1: Approach lights are required only for CAT II landings. NOTE 2: Runway Centre Line Lights, TDZ Lights, High Intensity Runway Lights and all weather runway markings are required for CAT II landings.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 2.a NOTE 1-2, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11257,
+  "note": "NOTE 2 names only CAT II; see the failed/downgraded equipment table (para 3) for the effect of centreline/TDZ light failures on CAT III."
+ },
+ {
+  "phase": "approach",
+  "topic": "Minima table NOTES 3-5: controlling RVR by category",
+  "lvo": true,
+  "text": "NOTE 3 (CAT II): TDZ RVR is controlling. Rollout RVR is advisory. Mid RVR may be substituted for Rollout RVR. NOTE 4 (CAT IIIA): TDZ and Mid RVR are controlling. Rollout RVR is advisory. NOTE 5 (CAT IIIB): RVR for all three zones are controlling.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 2.a NOTE 3-5, p.12-60, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11261,
+  "note": "China differs: see 12.20.2.2 (TDZ + Mid controlling for CAT II; all 3 zones for all CAT III)."
+ },
+ {
+  "phase": "failures",
+  "topic": "Failed/downgraded ground lighting: effect on landing minima",
+  "lvo": true,
+  "text": "Failed or downgraded equipment have an effect on approach/landing minima (Effect on Landing Minima / Restriction). Reconstruction of the table: Approach Lights - CAT IIIB and CAT IIIA: Not Required; CAT II: Not Allowed. Runway Edge Lights - Day only: Night not allowed. Centreline Lights - CAT IIIB / CAT IIIA: Day: min RVR 300m, Night: Not allowed; CAT II: Day: min RVR 300m, Night: min RVR 550m. Touchdown Zone Lights - CAT IIIB: Day: min RVR 200m, Night: min RVR 300m; CAT IIIA / CAT II: Day: min RVR 300m, Night: min RVR 550m. RAW LINES: 'Approach Lights | Not Required | Not Allowed' ; 'Runway Edge Lights | Day only: Night not allowed' ; 'Centreline Lights | Day: min RVR 300m Night: Not allowed | Day: min RVR 300m Night: min RVR 550m' ; 'Touchdown Zone Lights | Day: min RVR 200m Night: min RVR 300m | Day: min RVR 300m Night: min RVR 550m'.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 3 (table), p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11278,
+  "note": "table garbled, verify against PDF. Column spans (which cells are merged across CAT IIIB / IIIA / II) are inferred from text position only."
+ },
+ {
+  "phase": "policy",
+  "topic": "LVO not permitted: windshear, turbulence, poor braking action",
+  "lvo": true,
+  "text": "Operations in Low Visibility are NOT permitted in windshear or turbulent conditions or when braking action is reported to be \"poor\" for any part of the runway.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 4, p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11297
+ },
+ {
+  "phase": "approach",
+  "topic": "Wind limits for CAT II/III autoland: see FCOM",
+  "lvo": true,
+  "text": "The maximum surface wind components for CAT II/III automatic approach, landing and rollout are found in the respective aircraft type FCOMs.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 5, p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11300,
+  "note": "No wind figures are given in OM-A; XREF FCOM."
+ },
+ {
+  "phase": "failures",
+  "topic": "Fail Passive: manual landing prohibited after subsequent failure",
+  "lvo": true,
+  "text": "Crew are to note that in an event of a subsequent failure in Fail Passive mode, manual landing is prohibited under CAT II/III conditions.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 6, p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11302
+ },
+ {
+  "phase": "policy",
+  "topic": "Autoland mandatory in actual CAT II/III conditions",
+  "lvo": true,
+  "text": "It is the Company's policy that all approaches and landings in actual CAT II/III conditions shall be completed using Autoland.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 7, p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11304
+ },
+ {
+  "phase": "failures",
+  "topic": "Autoland malfunction in actual CAT II/III: go-around",
+  "lvo": true,
+  "text": "In actual CAT II/III conditions, if the landing cannot be completed due to a malfunction of the autoland system, a go-around is required.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 8, p.12-61, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11306
+ },
+ {
+  "phase": "qualification",
+  "topic": "Certificate of Competence: issue requirements",
+  "lvo": true,
+  "text": "Flight Crew who have completed the Low Visibility Training program will be issued with a Certificate of Competence after the completion of conversion line training or the release of safety pilot, once the following requirements have been achieved: i. 3 practice autolands on the aircraft during base and IOE (except that only 1 autoland is required on the aircraft if the Low Visibility training is conducted in a Level D/VII Full Flight Simulator); ii. 6 manual landings on the aircraft, of which at least 3 must be as PF (including landings achieved during IOE and OLC); iii. 100 hours on aircraft type (including hours achieved during IOE). NOTE: The above requirements must be achieved within 6 months of completion of the Low Visibility Training program. Crew shall email ta@flyscoot.com to arrange for collection of the Certificate of Competence.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 1.a, p.12-62, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11324
+ },
+ {
+  "phase": "qualification",
+  "topic": "LV procedures during qualifying autolands",
+  "lvo": true,
+  "text": "Low visibility operating procedures must be used during these autoland operations.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 1.b, p.12-62, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11343
+ },
+ {
+  "phase": "qualification",
+  "topic": "Instructor Certificate of Competence",
+  "lvo": true,
+  "text": "Flight Crew who have completed the LIP training program will be issued with a Certificate of Competence as an Instructor.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 1.c, p.12-62, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11345
+ },
+ {
+  "phase": "qualification",
+  "topic": "Crew recency: Captain",
+  "lvo": true,
+  "text": "To ensure continued validity of the Certificate of Competence, a Captain must accomplish: 2 Low Visibility Take-offs; and 8 CAT II/III autolands, actual or practice, in the aircraft and/or the simulator in the preceding year. NOTE: An Instructor must complete 1 Take-off and 4 approaches of the above requirements in the RHS as PF in the preceding year.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.a.i, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11361
+ },
+ {
+  "phase": "qualification",
+  "topic": "Crew recency: Co-Pilot",
+  "lvo": true,
+  "text": "To ensure continued validity of the Certificate of Competence, a Co-Pilot must accomplish: 2 Low Visibility Take-offs; and 8 CAT II/III autolands as PM, actual or practice, in the aircraft and/or the simulator in the preceding year.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.a.ii, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11371
+ },
+ {
+  "phase": "qualification",
+  "topic": "Regaining expired Certificate of Competence",
+  "lvo": true,
+  "text": "If the validity of the Certificate of Competence expires, it can be regained by accomplishing a practice CAT II/III autoland in the simulator or aircraft.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.b, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11376
+ },
+ {
+  "phase": "qualification",
+  "topic": "Practice CAT II/III autolands for recency: callouts and minima",
+  "lvo": true,
+  "text": "Practice CAT II/III autolands accomplished for Recency requirements must be conducted with the appropriate CAT II/III callouts. CAT I minimas shall apply with the MINS selector set to BARO.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.c, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11379
+ },
+ {
+  "phase": "approach",
+  "topic": "Practice Autoland: conditions and minima",
+  "lvo": true,
+  "text": "Practice Autoland may be conducted in CAT 1 or better conditions. The minima for the actual approach being flown must be used.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.d.i, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11382
+ },
+ {
+  "phase": "approach",
+  "topic": "Practice Autoland: advise ATC / ILS area protection",
+  "lvo": true,
+  "text": "Crew must advise ATC of their intention to conduct a practice autoland. If ATC cannot provide protection of the ILS critical and sensitive areas, crew must ensure vigilance is maintained against any sudden flightpath divergence.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.d.ii, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11386
+ },
+ {
+  "phase": "approach",
+  "topic": "Practice Autoland: be ready to take over",
+  "lvo": true,
+  "text": "Crew must be prepared to take over manually should the performance of the autopilot become unsatisfactory during the approach, landing and rollout. NOTE: All Scoot E190 aircraft are not Autoland capable.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.d.iii, p.12-63, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11390
+ },
+ {
+  "phase": "station",
+  "topic": "Aerodromes/runways NOT approved for automatic landing",
+  "lvo": true,
+  "text": "The following Aerodromes (Runways) are NOT approved for automatic landing: WMKL RWY 03; VOMM RWY 07 and 25; RPLL RWY 06 and 24; WADD RWY 27; VTSG RWY 32; VTSP RWY 27; VTSS RWY 26; WMKI RWY 04; ZYTL RWY 10; ZPLJ RWY 02 and 20.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 2.e, p.12-63 (Issue 3 Rev 05, 01 APR 2024) continued p.12-64 (Issue 3 Rev 06, 01 JUN 2025)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11396,
+  "note": "Table runs across a page break; runway-to-aerodrome pairing inferred from row layout, verify against PDF."
+ },
+ {
+  "phase": "qualification",
+  "topic": "Operational restriction: +100m RVR for newly certified / new crew",
+  "lvo": true,
+  "text": "Flight Crew who have been issued with the Certificate of Competence but who have not been previously certified for CAT II or CAT III operations, or who are new to the Company, shall add 100m to the applicable CAT II or CAT III RVR minima, until a total of 100 hours or 40 sectors (including line training) have been achieved on the aircraft type.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 3.a, p.12-64, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11430
+ },
+ {
+  "phase": "qualification",
+  "topic": "Captain in RHS as Co-Pilot in actual CAT II/III",
+  "lvo": true,
+  "text": "A Captain may only operate as Co-Pilot in the RHS in actual CAT II/III conditions if he has been trained for CAT II/III PM duties and has a Certificate of Competence.",
+  "ref": "OM-A 12.19.4 Certification of Flight Crew, para 3.b, p.12-64, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11437
+ },
+ {
+  "phase": "training",
+  "topic": "Recurrent training content",
+  "lvo": true,
+  "text": "Low Visibility take-off and landing exercises shall be conducted during Recurrent Training. These shall comprise at least one take-off, one go-around and two autolands.",
+  "ref": "OM-A 12.19.5 Recurrent Training and Proficiency Checks, para 1.a, p.12-64, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11443
+ },
+ {
+  "phase": "training",
+  "topic": "Proficiency check content (Base Check)",
+  "lvo": true,
+  "text": "Flight Crew shall be checked for proficiency in Low Visibility procedures during each Base Check. The following exercises shall be accomplished to proficiency: i. Take-off in Low Visibility conditions; and ii. Two CAT II/III approaches and landings; and iii. One CAT II/III approach, which shall result in a Go-Around. NOTE: A failure requiring appropriate crew actions shall be introduced on at least one of the approaches.",
+  "ref": "OM-A 12.19.5 Recurrent Training and Proficiency Checks, para 2.a, p.12-64, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11447
+ },
+ {
+  "phase": "preflight",
+  "topic": "Aircraft autoland recency: 28 days",
+  "lvo": true,
+  "text": "A successful autoland must be accomplished at least once in the preceding 28 days for each aircraft. If this is not accomplished, the autopilot for the said aircraft shall be deemed unsuitable for autoland in CAT II/III condition, until a successful autoland is accomplished in CAT 1 conditions or better.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 1.a, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11472
+ },
+ {
+  "phase": "preflight",
+  "topic": "Check aircraft autoland recency expiry; 5-day rule",
+  "lvo": true,
+  "text": "Flight Crew are required to check the expiry date of the aircraft autoland recency. Commanders operating an aircraft in the 5 days immediately preceding its autoland recency expiry date shall conduct an autoland if conditions allow.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 1.b, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11478
+ },
+ {
+  "phase": "approach",
+  "topic": "Recency autoland: LVO procedures apply",
+  "lvo": true,
+  "text": "When conducting an autoland to maintain or regain aircraft recency, LVO procedures shall apply. NOTE: All Scoot E190 aircraft are not Autoland capable.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 1.c, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11482
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Tech Log annotation after any autoland",
+  "lvo": true,
+  "text": "After conducting an autoland, Flight Crew shall annotate in the Technical Log either \"AUTOLAND SUCCESSFUL\" or \"AUTOLAND FAILED\", to clearly report the status of the autoland system whenever an autoland is attempted.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 2, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11486
+ },
+ {
+  "phase": "after_landing",
+  "topic": "AUTOLAND FAILED: entries and re-certification",
+  "lvo": true,
+  "text": "If an \"AUTOLAND FAILED\" is annotated, an appropriate entry, describing any malfunction, shall be made in the Technical Log and Voyage Report. After rectification, the aircraft needs to be re-certified for CAT II/III operations by accomplishing a satisfactory autoland in CAT I conditions or better.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 2.a, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11489
+ },
+ {
+  "phase": "preflight",
+  "topic": "Aircraft below CAT II/III equipment standard: placard",
+  "lvo": true,
+  "text": "An aircraft that does not meet the minimum equipment requirement for CAT II/III operations shall be placarded with an appropriate decal.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 2.b, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11494
+ },
+ {
+  "phase": "after_landing",
+  "topic": "AUTOLAND SUCCESSFUL: LAST SATIS AUTOLAND box",
+  "lvo": true,
+  "text": "If an \"AUTOLAND SUCCESSFUL\" is annotated, the date of this autoland shall be entered in the \"LAST SATIS AUTOLAND\" box of the Technical Log. This is to facilitate the tracking of aircraft recency.",
+  "ref": "OM-A 12.19.6 Aircraft Status, para 2.c, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11496
+ },
+ {
+  "phase": "approach",
+  "topic": "Autopilot: CAT II/III completed using Autoland",
+  "lvo": true,
+  "text": "Approaches and landings in CAT II/III conditions shall be completed using Autoland.",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 1.a, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11503
+ },
+ {
+  "phase": "approach",
+  "topic": "LOC capture by FAF; fully configured by 1500 ft AAL",
+  "lvo": true,
+  "text": "Auto-coupled approaches shall be conducted such that localizer capture would occur no later than the Final Approach Fix (FAF) and the aircraft shall be fully configured for landing by 1500 ft. AAL.",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 1.b, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11505
+ },
+ {
+  "phase": "landing",
+  "topic": "Autopilot disengagement after landing",
+  "lvo": true,
+  "text": "The autopilot should normally be disengaged after landing on reaching a safe taxi speed.",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 1.c, p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11508
+ },
+ {
+  "phase": "approach",
+  "topic": "Auto-thrust requirement by category",
+  "lvo": true,
+  "text": "Auto-thrust/throttle (ATHR): A320 - CAT II: If Available; CAT IIIA: Mandatory; CAT IIIB: Mandatory. (B787 - CAT II: If Available; CAT IIIA: If Available; CAT IIIB: Mandatory.)",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 2 (table), p.12-65, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11510
+ },
+ {
+  "phase": "landing",
+  "topic": "Autobrake requirement by category (A320 MED)",
+  "lvo": true,
+  "text": "The appropriate autobrake setting, as below, should be selected to expedite stopping when landing in low visibility. Autobrakes setting A320 (Med) - CAT II: If Available; CAT IIIA: If Available; CAT IIIB: Mandatory. (B787 (3 or 4) - CAT II: If Available; CAT IIIA: If Available; CAT IIIB: If Available.)",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 3.a (table), p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11528
+ },
+ {
+  "phase": "policy",
+  "topic": "HUD not required for LVO",
+  "lvo": true,
+  "text": "HUD is not required for Low Visibility Operations. However, due to the advantages it offers, it should be used during all LVO when it is available.",
+  "ref": "OM-A 12.19.8 Head Up Display (HUD) (If applicable), para 1, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11539
+ },
+ {
+  "phase": "policy",
+  "topic": "No HUD minima credit",
+  "lvo": true,
+  "text": "Whilst a lower minimum visibility/RVR and/or MDA/DH may be available for takeoff and certain approaches for HUD equipped aircraft, the Company does not have CAAS approval for this and the non-HUD minima shall apply even if HUD is used. As such, unserviceability of the HUD has no impact on the aircraft's LVO capability.",
+  "ref": "OM-A 12.19.8 Head Up Display (HUD) (If applicable), para 2, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11541
+ },
+ {
+  "phase": "policy",
+  "topic": "Commander is PF in LVO",
+  "lvo": true,
+  "text": "The Commander shall be PF when Low Visibility Operations are in use.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 1.a, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11550
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Charts without CAT II/III DH: Company minima apply",
+  "lvo": true,
+  "text": "Some approach charts do not list CAT II/III DH. The Company minima listed in Para 12.19.3 above shall apply.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 1.b, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11552
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "DH vs RA on chart: use RA value",
+  "lvo": true,
+  "text": "When approach charts list both DH and RA, the RA value must be used.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 1.c, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11554
+ },
+ {
+  "phase": "approach",
+  "topic": "Fly to the category permitting the lowest DH",
+  "lvo": true,
+  "text": "Approaches in Low Visibility shall be flown to the available approach category that permits the lowest DH.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 1.d, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11556
+ },
+ {
+  "phase": "approach",
+  "topic": "Required FMA landing capability annunciations",
+  "lvo": true,
+  "text": "The categories of approaches below can only be flown if the associated annunciations are displayed. A320 - CAT II: CAT 2, CAT 3 SINGLE or CAT 3 DUAL; CAT IIIA: CAT 3 SINGLE or CAT 3 DUAL; CAT IIIB: CAT 3 DUAL. (B787 - CAT II: LAND 2 or LAND 3; CAT IIIA: LAND 2 or LAND 3; CAT IIIB: LAND 3.)",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 2.a (table), p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11558,
+  "note": "Table cells are vertically offset in the text extract; reconstruction is by column position, verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III with one engine inoperative",
+  "lvo": true,
+  "text": "CAT II and CAT III approaches are permitted with one engine inoperative.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 2.b, p.12-66, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11570
+ },
+ {
+  "phase": "taxi",
+  "topic": "Low Visibility Taxi: general",
+  "lvo": true,
+  "text": "In Low Visibility conditions, specific runways may be designated for take-offs and landings, and associated taxi routes, to and from these runways, are to be used. All holding positions and stop bar lights must be strictly complied with. Taxi with extreme caution, and in addition to the normal taxi procedures, comply with the following (items a to e).",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11586
+ },
+ {
+  "phase": "taxi",
+  "topic": "LV Taxi a: call out signs",
+  "lvo": true,
+  "text": "Monitor the taxi route closely and call out all taxiway and runway signs to verify position.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3.a, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11593
+ },
+ {
+  "phase": "taxi",
+  "topic": "LV Taxi b: delay checklist until stopped",
+  "lvo": true,
+  "text": "Delay the checklist until the aircraft is stopped.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3.b, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11595
+ },
+ {
+  "phase": "taxi",
+  "topic": "LV Taxi c: monitor ATC for other traffic",
+  "lvo": true,
+  "text": "Monitor ATC closely to be aware of the position of other aircraft.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3.c, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11596
+ },
+ {
+  "phase": "taxi",
+  "topic": "LV Taxi d: CAT II/III holding positions",
+  "lvo": true,
+  "text": "Observe CAT II/III holding positions.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3.d, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11597
+ },
+ {
+  "phase": "taxi",
+  "topic": "LV Taxi e: uncertain of position",
+  "lvo": true,
+  "text": "If uncertain of position, stop the aircraft immediately and inform ATC. Request for a follow-me-vehicle if necessary.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 3.e, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11598
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVTO a: positive runway identification",
+  "lvo": true,
+  "text": "In Low Visibility conditions, ensure that the aircraft is on the correct runway via positive identification of the runway designation sign and runway designation markings.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 4.a, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11601
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVTO b: line-up on centreline, verify with ILS / ND",
+  "lvo": true,
+  "text": "Ensure that the aircraft is lined up with the runway centreline. This can be verified by tuning the runway ILS. Check that the aircraft symbol is on the selected runway on the ND.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 4.b, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11604
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVTO NOTE: centreline light colour coding",
+  "lvo": true,
+  "text": "NOTE: Centreline lights alternate red and white at the last 900m of the runway and change to all reds at the last 300m.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 4 NOTE, p.12-67, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11608
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation: lead-in",
+  "lvo": true,
+  "text": "In addition to the normal approach briefing, the Commander shall include the following for CAT II/III operations (items a to o).",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11624
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item a",
+  "lvo": true,
+  "text": "Verify crew qualifications;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.a, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11628
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item b",
+  "lvo": true,
+  "text": "Review Technical Log and verify aircraft recency;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.b, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11629
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item c",
+  "lvo": true,
+  "text": "Verify Low Visibility Procedures in force;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.c, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11630
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item d",
+  "lvo": true,
+  "text": "Check that the Aerodrome/Runway is in the List of Approved CAT II/III Aerodromes/Runways;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.d, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11631
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item e",
+  "lvo": true,
+  "text": "Verify RVR for the runway is adequate for the approach;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.e, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11632
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item f",
+  "lvo": true,
+  "text": "Verify braking action reported is not \"Poor\";",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.f, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11633
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item g",
+  "lvo": true,
+  "text": "Verify status of aerodrome facilities i.e. ILS, approach and runway lighting;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.g, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11634
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item h",
+  "lvo": true,
+  "text": "Verify aircraft systems serviceability and check the applicable Required Equipment List (for Commencement of Approach);",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.h, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11635
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item i",
+  "lvo": true,
+  "text": "Set the correct applicable minima;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.i, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11636
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item j",
+  "lvo": true,
+  "text": "Review individual crew approach procedures;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.j, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11637
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item k",
+  "lvo": true,
+  "text": "Review CAT II/III callouts;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.k, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11638
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item l",
+  "lvo": true,
+  "text": "Review additional ATC calls;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.l, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11639
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item m",
+  "lvo": true,
+  "text": "Review CAT II/III turn-offs and expected taxi route;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.m, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11640
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item n",
+  "lvo": true,
+  "text": "Familiarize with Automation malfunctions and warnings;",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.n, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11641
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III Approach Preparation item o",
+  "lvo": true,
+  "text": "Set seat position for correct eye level reference.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5.o, p.12-68, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11642
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III crew duties: Commander",
+  "lvo": true,
+  "text": "The crew duties during CAT II/III approaches are shared as follows. The Commander shall: i. Have one hand on the flight controls and the other on the thrust levers throughout the approach and landing (or go-around) and be ready to take immediate manual control if the autopilot or auto-thrust/throttle performance is unsatisfactory; ii. Monitor flight instruments; iii. Progressively increase external scanning for visual references below 500 feet; iv. Continue to monitor the flight path by flight instruments, whilst looking out for Runway Centre Line lights and/or Touchdown Zone lights; v. At the minima, continue to monitor the flight path.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 6.a, p.12-69, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11660
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III crew duties: Co-Pilot",
+  "lvo": true,
+  "text": "The Co-Pilot shall: i. Monitor flight instruments throughout the approach and landing until rollout to a safe taxi speed; ii. Call out any deviations, warnings or failures; iii. Monitor Flight Mode and Autoland Status annunciations and make all required call-outs; iv. At or above 200 ft., if no response is received from the Commander, announce and initiate Go-Around.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 6.b, p.12-69, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11675
+ },
+ {
+  "phase": "failures",
+  "topic": "Change (downgrade) of approach category before 1000 ft AAL",
+  "lvo": true,
+  "text": "After commencement of a CAT II/III approach, the Commander may downgrade the approach category should the quality of any element of the approach requirements be degraded e.g. failure of mid zone RVR equipment, provided the following are performed before 1000 ft. AAL: i. Decision to downgrade the approach category; ii. Non-normal checklist for the failure as required; iii. RVR is confirmed to be at least equal to the downgraded approach category minima; iv. The minima is reset for the downgraded category.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 7.a, p.12-69, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11684
+ },
+ {
+  "phase": "failures",
+  "topic": "Go-around criteria below 1000 ft AAL (all fleets)",
+  "lvo": true,
+  "text": "Initiate the go-around, below 1000 ft. AAL. if: a. hydraulic system failure occurs (recommended to continue if in a Fail Operational condition); b. any equipment required for the approach category fails; c. the rate of descent exceeds 1000 ft./min; d. speed deviation exceeds -5/+10 knots; e. there are insufficient visual references at the minima to continue to a safe landing; f. loss of visual references occurs after minima.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 1.a-f, p.12-70, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11710
+ },
+ {
+  "phase": "failures",
+  "topic": "Go-around criteria below 1000 ft AAL (A320 fleet)",
+  "lvo": true,
+  "text": "g. For A320 fleet: i. Crew incapacitation is evident (recommended to continue if below DH); ii. An engine failure occurs (recommended to continue below DH); iii. The Autoland Status changes to below that required; iv. The AUTOPILOT disconnects or the AUTOLAND warning flashes; v. When the LOC or G/S scale turns amber and the pointer flashes. NOTE: The above indication occurs at: LOC: 1/4 Dot; GS: 1 Dot.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 1.g, p.12-70, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11719,
+  "note": "B787 list (para 1.h) omitted as not A320. See the NOTE item that follows para 1.h for applicability doubt."
+ },
+ {
+  "phase": "failures",
+  "topic": "Unsatisfactory autopilot performance: go-around, no manual landing",
+  "lvo": true,
+  "text": "NOTE: In the event of unsatisfactory autopilot performance during the approach, a go-around must be executed. A manual landing from a CAT II/III approach is not permitted.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 1 NOTE, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11767,
+  "note": "In the extract this NOTE is printed directly after the B787 sub-list (para 1.h.vii) across a page break; its indentation suggests it may belong to the B787 list or to para 1 as a whole. Verify against PDF. Content is consistent with 12.19.3 paras 6-8."
+ },
+ {
+  "phase": "approach",
+  "topic": "Visual references required: CAT II",
+  "lvo": true,
+  "text": "Visual references required to continue the approach, CAT II: At least 3 consecutive lights of: Centreline of approach lights, or Touchdown zone lights, or Runway centreline lights, or Runway edge lights, and an approach light crossbar or the runway threshold of the touchdown zone lighting.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 2 (table), p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11771,
+  "note": "Final phrase is as printed in source ('the runway threshold of the touchdown zone lighting')."
+ },
+ {
+  "phase": "approach",
+  "topic": "Visual references required: CAT IIIA",
+  "lvo": true,
+  "text": "Visual references required to continue the approach, CAT IIIA: At least 3 consecutive lights of: Centreline of approach lights, or Touchdown zone lights, or Runway centre line lights, or Runway edge lights.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 2 (table), p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11780
+ },
+ {
+  "phase": "approach",
+  "topic": "Visual references required: CAT IIIB",
+  "lvo": true,
+  "text": "Visual references required to continue the approach, CAT IIIB: At least one centreline light is attained and maintained.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 2 (table), p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11786
+ },
+ {
+  "phase": "landing",
+  "topic": "Visual reference lost after touchdown",
+  "lvo": true,
+  "text": "NOTE: If visual reference is lost after touchdown, a go-around should not be attempted. The roll-out should be continued with the autopilot in ROLLOUT mode, down to taxi speed.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 2 NOTE, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11788
+ },
+ {
+  "phase": "approach",
+  "topic": "After a go-around, before another approach",
+  "lvo": true,
+  "text": "After a go-around, if another approach is planned: i. Re-assess the status of the aircraft i.e. refer to the Required Equipment List; ii. Re-assess the weather and runway conditions; iii. Consider another approach at a different category if available e.g. downgrading from CAT II to CAT I.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 3, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11792
+ },
+ {
+  "phase": "approach",
+  "topic": "Radio altimeter for all call-outs",
+  "lvo": true,
+  "text": "The Radio Altimeter (RA) shall be used for all call-outs, when conducting approaches in Low Visibility.",
+  "ref": "OM-A 12.19.11 Autoland and CAT II/III Call-Outs, para 1, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11801
+ },
+ {
+  "phase": "approach",
+  "topic": "Call-outs: refer Operational References (A320)",
+  "lvo": true,
+  "text": "Refer to respective aircraft type Operational References (A320) and QRH (B787) for the call-outs that are required for all autolands (which include CAT II/III landings) in addition to the Standard Call-outs.",
+  "ref": "OM-A 12.19.11 Autoland and CAT II/III Call-Outs, para 2, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11803,
+  "note": "The call-outs themselves are not in OM-A; XREF A320 Operational References."
+ },
+ {
+  "phase": "policy",
+  "topic": "LVO only when LVP in force",
+  "lvo": true,
+  "text": "ATC Clearance: Low Visibility operations shall only be performed when Low Visibility Procedures for the runway are in force. LVP ensures that the sensitive areas are protected from incursion by ground vehicles or other aircrafts.",
+  "ref": "OM-A 12.19.12 ATC Requirements, para 1, p.12-71, Issue 3 Rev 07, 01 JUN 2026",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11809
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Additional ATC calls by PM",
+  "lvo": true,
+  "text": "The following additional ATC calls, as appropriate, should be made by the PM: a. \"ON GROUND\"; b. \"GOING-AROUND\"; c. \"RUNWAY ___VACATED\" when clear of the ILS critical/sensitive area.",
+  "ref": "OM-A 12.19.12 ATC Requirements, para 2, p.12-72, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11824
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Exit taxiway centreline light colour coding",
+  "lvo": true,
+  "text": "NOTE: Taxiway centreline lights on an exit taxiway are alternate green and yellow from the runway centreline to the perimeter of the ILS critical/sensitive area, and thereafter will be green.",
+  "ref": "OM-A 12.19.12 ATC Requirements, para 2 NOTE, p.12-72, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11832
+ },
+ {
+  "phase": "station",
+  "topic": "Approved CAT II/III Airports list",
+  "lvo": true,
+  "text": "Approved CAT II/III Airports* (Aerodrome - ILS CAT): LGAV/ATH - II; LOWW/VIE - III; RCTP/TPE - II; RJAA/NRT - III; RJBB/KIX - II; RJCC/CTS - III; RKPC/CJU - II; RKSI/ICN - III; VHHH/HKG - III; VIAR/ATQ - III; VMMC/MFM - II; VTBS/BKK - II; VVNB/HAN - II; WSSS/SIN - II; YMML/MEL - III; YPPH/PER - III; YSSY/SYD - II; ZHCC/CGO - II; ZHHH/WUH - II; ZJHK/HAK - II; ZLXY/XIY - II; ZPPP/KMG - II; ZSHC/HGH - II; ZSNJ/NKG - II; ZSQD/TAO - II. *Newly approved CAT II/III Airports in the Company Network will be updated in the INTAM and/or Airport Briefing.",
+  "ref": "OM-A 12.19.13 Approved CAT II/III Airports, p.12-73, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11849,
+  "note": "List is by aerodrome and ILS category only; no runway designators are given in this table. It is a whole-company list (includes B787 destinations)."
+ },
+ {
+  "phase": "station",
+  "topic": "India: Normal vs Restricted AOM (CAT I or better)",
+  "lvo": false,
+  "text": "Operations in CAT I conditions or better: a. There are two sets of Aerodrome Operating Minima (AOM) for application at Indian aerodromes; Normal Aerodrome Operating Minima and Restricted Aerodrome Operating Minima. b. A Commander requires 100 hours of command experience on type to conduct operations under Normal AOM. If a Commander does not possess 100 hours of command experience on type, Restricted AOM applies. This requirement does not apply to the co-pilot. c. Restricted AOM requires the following increments from published Jeppesen minima: d. Normal AOM DA(H) / MDA(H) + 100 feet and Normal AOM Visibility/RVR + 400 m.",
+  "ref": "OM-A 12.20.1 Low Visibility Operations (India), para 1, p.12-74, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11897,
+  "note": "Source numbering prints the increments as a separate sub-item 'd.' although it reads as the continuation of 'c.'. Marked lvo:false because it applies in CAT I or better, but it is directly relevant to a new commander (<100 h command on type)."
+ },
+ {
+  "phase": "station",
+  "topic": "India: Commander to ensure LVP in force and crew qualified",
+  "lvo": true,
+  "text": "Low Visibility Operations: The Commander must ensure that LVP is in force at the aerodrome before commencing CAT II / III approach or LVTO. The Commander shall also ensure that the flight crew members are properly qualified.",
+  "ref": "OM-A 12.20.1 Low Visibility Operations (India), para 2.a, p.12-74, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11909
+ },
+ {
+  "phase": "qualification",
+  "topic": "India: Commander experience for CAT II/III",
+  "lvo": true,
+  "text": "Flight Crew who are qualified and recent in Low Visibility Operations are subjected to the additional requirements. a. Flying Experience Requirements for a Commander for CAT II/III approaches: Total Flying Experience: 2500hrs inclusive of 100hrs of Night Flying. With no previous CAT II/III authorisation - Command experience on type: 500hrs. With previous CAT II/III authorisation - FO upgraded to Commander on the same aircraft type: 400hrs; Command experience on a different design type: 400hrs; Command experience on a similar design type: 100hrs.",
+  "ref": "OM-A 12.20.1.1 Crew Qualifications (India), para 1.a (table), p.12-75, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11929,
+  "note": "table garbled, verify against PDF. Column-to-value pairing (500 / 400 / 400 / 100 hrs) taken from left-to-right order in the extract."
+ },
+ {
+  "phase": "qualification",
+  "topic": "India: Co-Pilot experience for CAT II/III",
+  "lvo": true,
+  "text": "b. Flying Experience Requirements for a qualified Co-Pilot for CAT II/III operations: Total Flying Experience: 500hrs. With no previous CAT II/III authorisation - Experience on type: 300hrs. With previous CAT II/III authorisation on - Experience on a different design type: 100hrs; Experience on a similar design type: 100hrs. NOTE: Similar design types are aeroplanes that have similar displays and procedures for CAT II/III operations such as fail operational A320 family/A330 and fail operational B737/B747/B777/B787.",
+  "ref": "OM-A 12.20.1.1 Crew Qualifications (India), para 1.b (table), p.12-75, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11944,
+  "note": "table garbled, verify against PDF. Column-to-value pairing (300 / 100 / 100 hrs) taken from left-to-right order in the extract."
+ },
+ {
+  "phase": "qualification",
+  "topic": "India: LVTO experience",
+  "lvo": true,
+  "text": "LVTO: The Commander and Co-pilot shall have 100 hours experience on the aircraft type for LVTO.",
+  "ref": "OM-A 12.20.1.1 Crew Qualifications (India), para 1.c.i, p.12-75, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11958
+ },
+ {
+  "phase": "preflight",
+  "topic": "India: additional serviceable equipment for LVO",
+  "lvo": true,
+  "text": "In addition to Scoot low visibility requirements, the following equipment shall be serviceable for low visibility operations in India: a. Windshield wipers during actual or forecast precipitation conditions; b. Window heat system for all heated cockpit windows; c. Anti-skid system; d. Thrust reversers for all engines.",
+  "ref": "OM-A 12.20.1.2 Aircraft Status (India), para 1, p.12-75, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11965
+ },
+ {
+  "phase": "planning",
+  "topic": "India: preferred Return Alternates",
+  "lvo": true,
+  "text": "The preferred order of Return Alternates: Amritsar (VIAR/ATQ): 1. Delhi (VIDP/DEL), 2. Jaipur (VIJP/JAI), 3. Ahmedabad (VAAH/AMD). Chennai (VOMM/MAA): 1. Bangalore (VOBL/BLR). Jaipur (VIJP/JAI): 1. Delhi (VIDP/DEL), 2. Amritsar (VIAR/ATQ), 3. Ahmedabad (VAAH/AMD).",
+  "ref": "OM-A 12.20.1.3 List of Return Alternates, para 1, p.12-76, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11987
+ },
+ {
+  "phase": "planning",
+  "topic": "India: Return Alternate in ATC flight plan item 18 (TALT/)",
+  "lvo": true,
+  "text": "Return Alternates will be annotated in item 18 of the ATC Flight plan, for example: PBN/A1B1C1D1L1O1S2 DOF/140131 REG/9VOFE EET/VECF0048 VYYF0200 VTBB0317 WMFC0403 WSJC0456 SEL/GPCS CODE/76CF2A OPR/SCO TALT/VAAH RMK/ACASII EQUIPPED). This is usually transmitted to ATC centres by IOCC Dispatch, and for certain stations where the ATC Flight Plan is filed by the local handling agent, it will be done based on the copy of the ATC Flight Plan sent to them by IOCC Dispatch.",
+  "ref": "OM-A 12.20.1.3 List of Return Alternates, paras 2-3, p.12-76, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11999
+ },
+ {
+  "phase": "station",
+  "topic": "China: CAAC LVO standards differ / more conservative",
+  "lvo": true,
+  "text": "CAAC - Civil Aviation Administration of China prescribe LVO standards that differ in some areas from Scoot low visibility requirements. These differences mainly impact required take-off minima, landing minima for Category II operations, and associated airport infrastructure requirements. China's LVO operational standards generally impose more conservative takeoff and landing minima compared to ICAO guidance. Full understanding and proactive planning are essential to mitigate operational disruptions and ensure regulatory compliance.",
+  "ref": "OM-A 12.20.2 Low Visibility Operations (China), p.12-76, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 12014
+ },
+ {
+  "phase": "takeoff",
+  "topic": "China: departure minima table",
+  "lvo": true,
+  "text": "Departure minima (Runway Environment requirements - RVR (M)): During daytime (without any runway lights): 500 (Refer to NOTE 1). Runway End Lights (RENL) & Centre Line (CL): 400 (Refer to NOTE 1 & 2 & 6). RENL & Centre Line Lights (CLL): 200 / 250 - For CAT D only (Refer to NOTE 2 & 3 & 5 & 6). RENL & CLL & Multiple RVR reporting points: 150 / 200 - For CAT D only (Refer to NOTE 2 & 3 & 4 & 5 & 6).",
+  "ref": "OM-A 12.20.2.1 Departure minima (China), table, p.12-77, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 12039,
+  "note": "Source does not define 'Centre Line (CL)' as distinct from 'Centre Line Lights (CLL)', and labels RENL as 'Runway End Lights'. The second figure in each pair is for CAT D aircraft only (NOTE 3). Verify against PDF."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "China: departure minima NOTES 1-6",
+  "lvo": true,
+  "text": "NOTE 1: TDZ RVR is controlling, but it can be replaced by Flight crew assessment from the take-off position. NOTE 2: Runway End Lighting is required for take-off at night during low visibility conditions. NOTE 3: CAT D aircraft shall use the higher RVR minima, of the two values. NOTE 4: CAT C aircraft requires TDZ and Mid-point RVR reports. CAT D aircraft requires all 3 zone RVR reports. The governing RVR shall be the lowest of the RVRs. NOTE 5: Require LVP to be in force and Runway Centre Line Lights (RCLL) spaced no more than 15m apart. NOTE 6: Daytime and Nightime.",
+  "ref": "OM-A 12.20.2.1 Departure minima (China), NOTES, p.12-77, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 12051,
+  "note": "OM-A does not state the A320's approach category in this section."
+ },
+ {
+  "phase": "approach",
+  "topic": "China: landing RVR requirement",
+  "lvo": true,
+  "text": "1. TDZ and Mid-point RVR are controlling for CAT II approaches. The governing RVR shall be the lowest of the RVRs. 2. All 3 zones RVRs are controlling for ALL CAT III approaches, regardless of CAT IIIA or CAT IIIB approaches. 3. Centreline Lights and Touchdown Zone Lights are COMPULSORY for CAT II and CAT III approaches.",
+  "ref": "OM-A 12.20.2.2 Landing RVR requirement (China), paras 1-3, p.12-77, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 12062
+ },
+ {
+  "phase": "planning",
+  "topic": "Definition of weather minima; source of minima",
+  "lvo": false,
+  "text": "a. 'Weather minima' defines the ceiling (i.e. height of base of BKN or OVC cloud) and visibility or Runway Visual Range (RVR) for take-off, landing and filing as Alternate. b. Weather minima for each aerodrome is on the appropriate Navigation Chart. c. Meteorological information for specific areas is contained in the Meteorological section of the Jeppesen Reference Manual. SNOWTAM information is also contained in the Tables & Codes section. e. The methods for determining aerodrome operating minima can be found in Jeppesen Reference Manual.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.a-c, 1.e, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14712
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing not authorised below 800m visibility unless RVR provided",
+  "lvo": true,
+  "text": "Landing is not authorized when aerodrome visibility is below 800m, unless RVR is provided.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.d, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14722
+ },
+ {
+  "phase": "policy",
+  "topic": "LVP: when put into effect and purpose",
+  "lvo": true,
+  "text": "Low Visibility Procedures are put into effect by ATC when the visibility drops below an established value, for the purpose of ensuring safe operations during CAT II/III approaches and Low Visibility Takeoffs.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.f.i, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14727
+ },
+ {
+  "phase": "policy",
+  "topic": "LVP: ILS critical and sensitive areas protected",
+  "lvo": true,
+  "text": "When LVP are in effect, vehicle or aircraft operations in or over the ILS critical and sensitive areas are prohibited, to prevent interference of the localizer and glide slope signals.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.f.ii, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14731
+ },
+ {
+  "phase": "taxi",
+  "topic": "LVP: designated runways, LV taxi routes, SMR",
+  "lvo": true,
+  "text": "Specific runways may be designated for takeoff and landing, and associated low visibility taxi routes, to and from these runways must be used. Surface movement radar monitors aircraft position on the ground.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.f.iii, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14734
+ },
+ {
+  "phase": "taxi",
+  "topic": "LVP: signs, holding positions, stop bars",
+  "lvo": true,
+  "text": "All aerodrome signs, holding positions and stop bar lights shall be strictly complied with.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.f.iv, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14738
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off weather minima: basic rule",
+  "lvo": true,
+  "text": "a. Take-off shall not commence unless the RVR / visibility along the runway is equal to or better than the required RVR / visibility. b. The take-off minimums are found on the Jeppesen Aerodrome charts.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 2.a-b, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14742
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off minima: JAR-OPS charts",
+  "lvo": true,
+  "text": "JAR-OPS charts: The minimums in the appropriate column will apply, but not less than: 150 metres RVR (A320/B787). Multiple RVRs are required except that TDZ RVR can be replaced by Flight Crew assessment.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 2.c, p.12-132, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14745,
+  "note": "Source spelling: '150 meteres RVR'."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off minima: Worldwide charts",
+  "lvo": true,
+  "text": "Worldwide charts: The minimums in the appropriate column under AIR CARRIER will apply but not less than: 150 meters RVR (A320/B787). The RVR in parentheses apply only if TDZ RVR is supplemented by RVR reports at mid-runway and/or roll-out end. TDZ RVR can be determined by the Flight Crew from the take-off position. NOTE: AIR CARRIER (FAR 121) is not applicable.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 2.d, p.12-132 continued p.12-133, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14753
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off minima: all other charts",
+  "lvo": true,
+  "text": "For all other charts, the minimums in the appropriate column will apply but not less than 200m RVR. Refer to Jeppesen Reference Manual for details.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 2.e-f, p.12-133, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14776
+ },
+ {
+  "phase": "planning",
+  "topic": "Take-off / Return Alternate when departure below landing minima",
+  "lvo": true,
+  "text": "Takeoff shall not commence unless the weather at the Departure Aerodrome is equal to, or better than, the Landing Minima at that aerodrome, unless a Takeoff or Return Alternate Aerodrome is filed. It must be within the distance specified below for each aircraft type and must be forecast to be above Alternate Minima from 1 hour before to 1 hour after ETA. Distance from Departure Aerodrome - A320ceo/neo, A321neo: 409 nm (flights NOT exceeding EDTO Threshold Time); 798 nm (flights exceeding EDTO Threshold Time). (B787: 423 nm / 1231 nm. E190: 395 nm / Not applicable.)",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 2.g (table), p.12-133, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14779
+ },
+ {
+  "phase": "planning",
+  "topic": "Destination landing weather minima for flight initiation",
+  "lvo": false,
+  "text": "a. For flight initiation, the basic weather forecast at the Destination must not be below the Landing Minima for the expected approach/runway in use from 1 hour before to 1 hour after ETA at the Destination. The Landing Minima are published in the relevant Jeppesen Charts. b. If the basic forecast weather for the Destination for the relevant 2 hour period is below the applicable Landing Minima, the flight may be initiated provided there are at least 2 Alternates available for the Destination. The higher of the two alternate fuel quantities must be carried. c. If the basic weather forecast for the relevant 2-hour period includes any 'Tempo' period or 'Probability' that reduces the visibility or RVR below Landing Minima due to fog, mist, haze, dust/sand storm or continuous precipitation, the Destination should be considered to be below Landing Minima. d. A 'Tempo' period or 'Probability' due to TS/RA or RA SH are considered transient conditions and do not affect the Landing Minima.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 3.a-d, p.12-133, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14794
+ },
+ {
+  "phase": "planning",
+  "topic": "Alternate filing minima: basic rule",
+  "lvo": false,
+  "text": "At flight planning stage, the forecast ceiling and visibility (or RVR) for an aerodrome to be filed as an Alternate must not be below that specified under \"For Filing As Alternate\" on the Jeppesen Aerodrome Plan View chart from 1 hour before to 1 hour after ETA at the Alternate.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 4.a, p.12-133 (Issue 3 Rev 05, 01 APR 2024) continued p.12-134 (Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14812
+ },
+ {
+  "phase": "planning",
+  "topic": "Alternate planning minima table (CAT II/III -> CAT I)",
+  "lvo": true,
+  "text": "Where this is not available in the relevant Navigation chart, the Alternate Planning Minima will be based on the following table. The Planning Minima is based on the best available approach procedure for the expected runway in use, taking into account forecast conditions and availability of approach aids and lighting systems. Additionally, consideration may be given to selecting an operationally preferred runway. TYPE OF APPROACH -> PLANNING MINIMA: CAT II/III -> CAT I (RVR or Vis); CAT I -> Non-precision (See Note); Non-precision -> Non-precision (See Note) plus 200 ft / 1000 m; Circling -> Circling. NOTE: Ceiling and RVR/Visibility. NOTE: Alternate planning minima for E190 aircraft shall only be based on CAT I or a lower type of approach as applicable.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 4.b (table), p.12-134, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14828,
+  "note": "Same table also appears at 12.22-series fuel policy para 11.a.iii (Fuel ERA aerodrome, B787 only), p.12-85, line ~12436."
+ },
+ {
+  "phase": "planning",
+  "topic": "Alternate disqualified by TEMPO/PROB of persistent conditions",
+  "lvo": false,
+  "text": "c. Forecast TEMPO / PROB of persistent conditions such as fog, mist, haze, dust/sand storm and continuous precipitation reducing visibility or RVR below the Alternate Planning Minima during the relevant period, will disqualify an aerodrome from being nominated as an Alternate. d. However, TEMPO / PROB of transient conditions e.g. thunderstorms, showers are NOT applicable.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 4.c-d, p.12-134, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14849,
+  "note": "Source prints 'dust/s and storm' (extract artefact for dust/sand storm)."
+ },
+ {
+  "phase": "policy",
+  "topic": "Captain as PF: CAT II/III and autoland",
+  "lvo": true,
+  "text": "The Captain shall be the PF in the following situations: i. Adverse weather conditions; ii. Contaminated/slippery runway; Slippery taxiway operations; iii. CAT II/III operations (A320 and B787 only); iv. Whenever an Autoland is required to be accomplished (A320 and B787 only); v. Circling approaches; vi. Visual and non-precision approaches without visual glide path guidance (PAPI, VASI); vii. Diversion to an unfamiliar aerodrome; viii. Anytime he deems it necessary to assume control of the aircraft. NOTE: 180 degree turn on the runway shall be accomplished by the Captain, where a turning node associated with the runway is not available.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 5.a, p.12-134, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14856,
+  "note": "Items i and ii also apply to cold weather / contaminated runway operations."
+ },
+ {
+  "phase": "policy",
+  "topic": "First Officer as PF: visibility limits",
+  "lvo": false,
+  "text": "A Commander may, at his absolute discretion, permit First Officers to carry out route flying under his supervision. He should take into account (among others): iv. for take-off, the visibility is 800m or better; the crosswind component is 20 knots or less; v. for landing, the visibility is 3 km or better; the ceiling is 500ft or higher; the crosswind component is 15 knots or less; vi. Prevailing weather - thunderstorms, gusts, turbulence etc.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 6.a.iv-vi, p.12-135, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14884,
+  "note": "Only the weather/visibility sub-items are extracted here; para 6 has further items (i-iii, vii, b-e) not related to visibility."
+ },
+ {
+  "phase": "training",
+  "topic": "SO/JFO: Handling and LVO Simulator gate (IOE 1 to IOE 2)",
+  "lvo": false,
+  "text": "Upon successful completion of the \"SO/JFO Handling and LVO Simulator\" and the \"Progress Evaluation Flight\" at the end of IOE 1, SO/JFO will be cleared to operate as per limits stated in 12.24.2.6 in IOE 2.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 7.c, p.12-136, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14940,
+  "note": "Passing mention of LVO only."
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach ban: 1000 ft / Final Approach Segment",
+  "lvo": true,
+  "text": "An instrument approach shall not be continued below 1000 ft (300 m) above the aerodrome elevation or into the Final Approach Segment unless the reported visibility or controlling RVR is at or above the aerodrome operating minima.",
+  "ref": "OM-A 12.27.1 Instrument Approach Conditions, para 1, p.12-222, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 19216
+ },
+ {
+  "phase": "approach",
+  "topic": "RVR falls below minima after 1000 ft / FAS: may continue",
+  "lvo": true,
+  "text": "If after entering the Final Approach Segment or after descending below 1000 ft (300m) above aerodrome elevation, the reported visibility of controlling RVR falls below the specified minimum, the approach may be continued to DA(H) or MDA(H).",
+  "ref": "OM-A 12.27.1 Instrument Approach Conditions, para 2, p.12-222, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 19220,
+  "note": "Source prints 'visibility of controlling RVR' (probably 'or')."
+ },
+ {
+  "phase": "approach",
+  "topic": "Operating minima not to be infringed",
+  "lvo": true,
+  "text": "In any case, an aeroplane shall not continue its approach-to-land to any aerodrome beyond a point at which the limits of the operating minima specified for that aerodrome would be infringed.",
+  "ref": "OM-A 12.27.1 Instrument Approach Conditions, para 3, p.12-222, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 19224
+ },
+ {
+  "phase": "policy",
+  "topic": "Wind limits still apply in reduced visibility; Commander may apply lower",
+  "lvo": true,
+  "text": "Whenever visibility is reduced (e.g. in fog, dust haze, rain, etc.) or when the aircraft stopping capability is degraded (e.g. Brake deactivated, manual speed brakes, inoperative thrust reverser, etc.), the maximum wind components for take-off and landing as listed under Operational Limitations and the Operational Policy will still be applicable. Similarly, any other wind limitation that might be required by a non-normal checklist will also apply in these circumstances. The Commander may at his absolute discretion, apply lower limits, taking into consideration the prevailing runway surface conditions and the reported visibility or RVR.",
+  "ref": "OM-A 12.1.1 General (Operational Policy), para 9, p.12-2, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8699
+ },
+ {
+  "phase": "policy",
+  "topic": "Commander may apply greater margins",
+  "lvo": false,
+  "text": "The Commander may apply greater margins (e.g. aerodrome operating minima, fuel reserves and terrain clearance standards) than the prescribed minima, in order to secure the safety of a particular flight.",
+  "ref": "OM-A 12.1.1 General (Operational Policy), para 10, p.12-2, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8708
+ },
+ {
+  "phase": "policy",
+  "topic": "Special Authorisation (SA / SAAR) approaches not permitted",
+  "lvo": true,
+  "text": "The Company has not obtained approval for Special Authorisation (SA) approaches. Crew are not permitted to conduct SA approaches or use minima with the condition \"Requires SAAR (Special Aircraft and Authorisation Required), specific OPSPEC, MSPEC, or LOA approval and use of HUD to DH\".",
+  "ref": "OM-A 12.1.1 General (Operational Policy), para 24, p.12-5, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8850
+ },
+ {
+  "phase": "qualification",
+  "topic": "SAAC approaches: LVO-certified crew are qualified",
+  "lvo": true,
+  "text": "Some stations require \"Special Aircrew and Aircraft Certification\" (SAAC) for low visibility operations. These are annotated on Jeppesen approach charts. Company aircraft are registered with the respective authorities and are certified compliant of the requirement. Crew who are certified for Company Low Visibility Operations are qualified to conduct SAAC approaches. No additional training is required. NOTE: Do not confuse approaches requiring SAAR with SAAC.",
+  "ref": "OM-A 12.1.1 General (Operational Policy), para 25, p.12-5, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8855
+ },
+ {
+  "phase": "qualification",
+  "topic": "Personal documents: CAT II/III certificate validity",
+  "lvo": true,
+  "text": "Flight Crew must ensure that Passports, VISAs, Licenses and CAAS Regulatory checks are valid before commencement of a Flying Duty Period and for the duration of the COP. These include, but are not limited to, Aircraft Rating (AR), Instrument Rating (IR), Operator Proficiency Check (OPC), Operator Line Check (OLC), SEP, Medical Certificates, CAT II/III certificate, Recent Type Experience and Route Qualifications.",
+  "ref": "OM-A 5.1.1 Required Personal Documents, paras 1-2, p.5-1, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 4152
+ },
+ {
+  "phase": "training",
+  "topic": "OLC may be completed with an autoland",
+  "lvo": false,
+  "text": "During the OLC of a Captain: conditions permitting, the approach shall be flown manually and completed with a manual landing. However, an OLC may be deemed to have been completed if an autoland was accomplished in accordance with Company Policy. Notwithstanding the aforesaid, an OLC for a First Officer is only deemed to be completed if his PF sector includes a manual landing.",
+  "ref": "OM-A 5.3.3 Operator Line Check (OLC), paras 4-5, p.5-7, Issue 3 Rev 06, 01 JUN 2025",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 4453
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Departure and Approach Briefings: per FCOM Vol 1A",
+  "lvo": false,
+  "text": "Flight Crew shall conduct detailed Departure and Approach briefings found in the respective aircraft type FCOM Vol 1A, under Operational Guidelines - Briefings.",
+  "ref": "OM-A 12.9 Departure and Approach Briefings, para 1.1, p.12-21, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9556
+ },
+ {
+  "phase": "policy",
+  "topic": "Runway excursion prevention: adherence to AWO/LVO procedures",
+  "lvo": true,
+  "text": "Runway Excursion - Management and Prevention: This manual and FCOM 1A provide guidance and procedures in the management and prevention of runway excursions. These include: i. Conduct of briefing prior to departure and arrival. ii. Independent crosscheck of performance calculations for take-off and landing performance. iii. Adherence to promulgated weather and approach minima, as well as crosswind and tailwind limitations. iv. Adherence to stabilisation criteria. v. Adherence to operational policy on wet / contaminated runway. vi. Adherence to All Weather Operations (AWO) / Low Visibility Operations (LVO) procedures. vii. Use of Runway Overrun Protection System (ROPS) where installed.",
+  "ref": "OM-A 12.9 Departure and Approach Briefings, para 3.3.a (Runway Excursion), p.12-22 continued p.12-23, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9646,
+  "note": "Items iii and v are also relevant to the cold-weather base content."
+ },
+ {
+  "phase": "policy",
+  "topic": "Runway incursion prevention measures (relevant to LV taxi)",
+  "lvo": false,
+  "text": "Runway Incursion - Management and Prevention (this manual and FCOM 1A): i. Conduct of briefing and workload management prior to departure and arrival. ii. Deferment of non-critical tasks (such as filling up of CFP) until non-critical phases of flight. iii. Accomplishment of the necessary checklist in the event of a runway change. iv. Maintenance of a \"sterile flight deck\" during critical phases of flight. v. Usage of standard R/T phraseology. vi. Mandatory clearance read-back and confirmation of changes. vii. Adherence to standard call-out. viii. Obtaining directions or progressive taxi instructions when taxi route is in doubt. ix. Take-off and landing runway verification and crosscheck. x. Take-off and landing clearance verification. xi. Questioning clearances when lined up for take-off on the runway but take-off clearance has not been received within an expected period of time. xii. Utilising the appropriate aircraft lighting during ground movement. xiii. Ensure appropriate transponder mode during ground movement.",
+  "ref": "OM-A 12.9 Departure and Approach Briefings, para 2.3.a (Runway Incursion), p.12-21 continued p.12-22, Issue 3 Rev 05, 01 APR 2024",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9586,
+  "note": "General (not LVO-specific); included because it supports the Low Visibility Taxi items."
+ },
+ {
+  "phase": "other",
+  "topic": "Functional Check Flight reason: auto-land regulatory requirement",
+  "lvo": false,
+  "text": "Some reasons for a Functional Check Flight (FCF) are: ... e. Regulatory requirements e.g. auto-land.",
+  "ref": "OM-A 12.11.1 General (Functional Check Flights), para 1.e, p.12-28, Issue 3 Rev 04, 01 OCT 2023",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9916,
+  "note": "Passing mention only."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Controlling RVR by category differs between the Company table and the China section. 12.19.3 para 2.a NOTES 3-5: CAT II - TDZ controlling, rollout advisory (mid may substitute for rollout); CAT IIIA - TDZ and Mid controlling, rollout advisory; CAT IIIB - all three zones controlling. 12.20.2.2 (China): CAT II - TDZ and Mid-point controlling; ALL CAT III (IIIA or IIIB) - all 3 zones controlling. This is a stated regional difference (China more restrictive), not an error, but the app must present both.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 12062
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Take-off RVR reporting points: 12.19.3 para 1.b requires the RVR at all relevant reporting points (touchdown, mid-point and roll-out), TDZ replaceable by crew assessment. 12.20.2.1 NOTE 4 (China) says CAT C aircraft require TDZ and Mid-point RVR reports only (CAT D all 3 zones), and NOTE 1 says TDZ RVR is controlling. 12.24.2 para 2.d (Worldwide charts) says the RVR in parentheses apply only if TDZ RVR is supplemented by mid-runway and/or roll-out reports.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11234
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Alert Height: 12.19.2 para 4 states AH is 'Not applicable to A320', and the CAT IIIB row prints 'AH N.A, DH 25ft (A320)'; but the CAT IIIA row of the same minima table (12.19.3 para 2.a) prints 'AH 200ft, DH 50ft' with no aircraft-type qualifier.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11251
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Lighting requirements: 12.19.3 para 2.a NOTE 2 says Runway Centre Line Lights, TDZ Lights, HIRL and all weather runway markings 'are required for CAT II landings' (CAT III not mentioned) and NOTE 1 says approach lights are required 'only for CAT II landings'. The failed/downgraded equipment table (12.19.3 para 3) nevertheless gives restrictions for CAT IIIA/IIIB when centreline, TDZ or edge lights fail, and 12.20.2.2 para 3 (China) makes centreline and TDZ lights COMPULSORY for CAT II and CAT III. Read together, NOTE 2 appears incomplete rather than exclusive.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11257
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Incapacitation / go-around height: 12.19.9 para 6.b.iv says the Co-Pilot shall announce and initiate a go-around 'At or above 200 ft., if no response is received from the Commander'. 12.19.10 para 1.g.i (A320) says go around if crew incapacitation is evident, 'recommended to continue if below DH' (DH is 100 / 50 / 25 ft). The two passages use different thresholds (200 ft vs DH) and neither says what the Co-Pilot does between 200 ft and DH.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11681
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Minimum take-off RVR floor: 12.19.3 para 1.a gives A320 take-off minima 150m (or Jeppesen value if higher) without reference to chart type; 12.24.2 para 2 gives 150m for JAR-OPS and Worldwide charts but 'not less than 200m RVR' for all other charts. 12.20.2.1 (China) gives 150m only with RENL + CLL + multiple RVR reporting points and LVP in force with RCLL spaced no more than 15m; otherwise 200 / 400 / 500m.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14776
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Altimeter reference for autoland call-outs/minima: 12.19.11 para 1 says the Radio Altimeter shall be used for all call-outs when conducting approaches in Low Visibility; 12.19.4 para 2.c says practice CAT II/III autolands for recency use CAT II/III callouts but CAT I minima with the MINS selector set to BARO, and para 2.d.i says the minima for the actual approach being flown must be used. Not contradictory (practice vs actual) but easily confused.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11379
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Go-around NOTE placement: the NOTE 'In the event of unsatisfactory autopilot performance during the approach, a go-around must be executed. A manual landing from a CAT II/III approach is not permitted' is printed after the B787 sub-list (12.19.10 para 1.h.vii) in the extract. Whether it is fleet-wide or B787-only cannot be told from the text; 12.19.3 paras 6-8 state the equivalent rule fleet-wide.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11767
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "A320 FCOM: maximum surface wind components for CAT II/III automatic approach, landing and rollout (OM-A 12.19.3 para 5). No figures in OM-A.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11300
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "A320 'Operational References': call-outs required for all autolands incl. CAT II/III (OM-A 12.19.11 para 2). Not in OM-A.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11803
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "'Required Equipment List (for Commencement of Approach)': aircraft systems required per approach category (OM-A 12.19.9 para 5.h and 12.19.10 para 3.i). Document location not stated in OM-A.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11637
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "Airport briefings / INTAMs: newly approved CAT II/III aerodromes/runways (OM-A 12.19.1 para 2 and 12.19.13 footnote).",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11877
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "Jeppesen Aerodrome charts and Jeppesen Reference Manual: take-off minima columns (JAR-OPS / Worldwide AIR CARRIER / other), CAT II/III DH and RA values, 'For Filing As Alternate' minima, SAAC annotations (OM-A 12.19.3 para 1.a, 12.19.9 para 1.b-c, 12.24.2 paras 1-4, 12.1.1 para 25).",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14744
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "FCOM Vol 1A, Operational Guidelines - Briefings: detailed Departure and Approach briefings (OM-A 12.9 para 1.1); FCOM 1A also cited for runway incursion/excursion prevention.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9557
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "'Operational Limitations and the Operational Policy': maximum wind components for take-off and landing that remain applicable in reduced visibility (OM-A 12.1.1 para 9). Exact section not identified in the assigned ranges.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 8702
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "OM-A Para 1.9.8 First Officer Route Flying (cited by 12.24.2 para 6.a.vii); not read in this extraction.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14897
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "Technical Log 'LAST SATIS AUTOLAND' box and Voyage Report entries (OM-A 12.19.6 para 2); MEL / placard decal for aircraft not meeting CAT II/III equipment requirement (12.19.6 para 2.b).",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11494
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "Low Visibility Training program / LIP training program syllabus (OM-A 12.19.4 para 1) - content presumably in the training manual, not in OM-A.",
+  "ref": "OM-A (see passages cited in text)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11325
+ }
+]

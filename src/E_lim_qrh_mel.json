@@ -1,0 +1,1963 @@
+[
+ {
+  "phase": "policy",
+  "topic": "Definition of icing conditions",
+  "lvo": false,
+  "text": "Icing conditions exist when the OAT (on ground or after takeoff) or the TAT (in flight) is at or below 10 °C and visible moisture in any form is present (such as clouds, fog with visibility of 1 sm (1 600 m) or less, rain, snow, sleet or ice crystals).",
+  "ref": "FCOM LIM-ICE_RAIN (Ice and Rain Protection), LIM-ICE_RAIN P 1/2, pdf-p.5143, 18 JUN 18 - Definition of Icing Conditions, Ident LIM-ICE_RAIN-00020608.0001001 / 05 JUN 18",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1850,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition of icing conditions (ground / takeoff contamination)",
+  "lvo": false,
+  "text": "Icing conditions also exist when the OAT on the ground and for takeoff is at or below 10 °C and operating on ramps, taxiways or runways where surface snow, standing water or slush may be ingested by the engines, or freeze on engines, nacelles or engine sensor probes.",
+  "ref": "FCOM LIM-ICE_RAIN (Ice and Rain Protection), LIM-ICE_RAIN P 1/2, pdf-p.5143, 18 JUN 18 - Definition of Icing Conditions, Ident LIM-ICE_RAIN-00020608.0001001 / 05 JUN 18",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1853,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition of severe ice accretion",
+  "lvo": false,
+  "text": "Ice accretion is considered severe when the ice accumulation on the airframe reaches approximately 5 mm (0.2 in) thick or more.",
+  "ref": "FCOM LIM-ICE_RAIN (Ice and Rain Protection), LIM-ICE_RAIN P 1/2, pdf-p.5143, 18 JUN 18 - Definition of Severe Ice Accretion, Ident LIM-ICE_RAIN-00020609.0001001 / 17 MAR 17",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1861,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition of thin hoarfrost",
+  "lvo": false,
+  "text": "Thin hoarfrost is typically a white crystalline deposit which usually develops uniformly on exposed surfaces on cold and cloudless nights. It is so thin that surface features (lines or markings) can be distinguished beneath it.",
+  "ref": "FCOM LIM-ICE_RAIN (Ice and Rain Protection), LIM-ICE_RAIN P 1/2, pdf-p.5143, 18 JUN 18 - Definition of Thin Hoarfrost, Ident LIM-ICE_RAIN-00020610.0001001 / 17 MAR 17",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1868,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "other",
+  "topic": "Rain repellent limitation",
+  "lvo": false,
+  "text": "The flight crew should only use the rain repellent in the case of moderate to heavy rain.",
+  "ref": "FCOM LIM-ICE_RAIN (Ice and Rain Protection), LIM-ICE_RAIN P 1/2, pdf-p.5143, 18 JUN 18 - Rain Repellent, Ident LIM-ICE_RAIN-00020224.0001001 / 17 MAR 17",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1876,
+  "note": "Applicable to: ALL. Title carries the optional-equipment marker (rain repellent if installed)."
+ },
+ {
+  "phase": "other",
+  "topic": "Wipers maximum operating speed",
+  "lvo": false,
+  "text": "Wipers maximum operating speed: Maximum speed 230 kt. Note: This limitation is applicable when the wipers are sweeping. It is not applicable if the wipers are not sweeping for any reasons.",
+  "ref": "FCOM LIM-AG-SPD Wipers Maximum Operating Speed, Ident LIM-AG-SPD-00001903.0001001 / 17 MAR 17 (LIM-ICE_RAIN-00020225.0001001 refers to it), near pdf-p.5060",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 487,
+  "note": "Applicable to: ALL. Page stamp for the LIM-AG-SPD page not read; LIM-ICE_RAIN entry at line 1878 only says 'Refer to LIM-AG-SPD Wipers Maximum Operating Speed'."
+ },
+ {
+  "phase": "other",
+  "topic": "Cockpit window open maximum speed",
+  "lvo": false,
+  "text": "Cockpit window open maximum speed: Maximum speed 200 kt.",
+  "ref": "FCOM LIM-AG-SPD Cockpit Window Open Maximum Speed, Ident LIM-AG-SPD-00001904.0001001 / 17 MAR 17, LIM-AG-SPD P 1/6, pdf-p.5055, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 348,
+  "note": "Applicable to: ALL. Relevant to QRH 'PF SLIDING WINDOW OPEN / MAX SPEED 200 kt' when autoland is not available with windshield damage."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autopilot minimum use heights",
+  "lvo": true,
+  "text": "The autopilot can be used with the following minimum values: At takeoff: 100 ft AGL and at least 5 s after liftoff. In approach with F-G/S mode: 200 ft AGL. In approach with FINAL APP, V/S or FPA mode: 250 ft AGL. In circling approach: 500 ft AGL for aircraft category C (600 ft AGL for aircraft category D). ILS/MLS approach when CAT1 is displayed on the FMA: 160 ft AGL. ILS/MLS approach when CAT2 or CAT3 SINGLE or CAT3 DUAL is displayed on the FMA: 0 ft AGL if autoland. GLS approach when CAT1 is displayed on the FMA: 160 ft AGL. GLS approach when AUTO LAND is displayed on the FMA: 0 ft AGL if autoland. LPV approach (with SLS) when APPR1 is displayed on the FMA: 160 ft AGL. PAR approach (Precision Approach Radar): 250 ft AGL. Note: The use of the AP and/or FD is authorized in PAR approach, with HDG V/S or TRK FPA. PAR approaches may be subject to operational approval. After a manual go-around: 100 ft AGL. In all other phases: 500 ft AGL. The AP or FD in OP DES or DES mode can be used in approach. However, its use is only permitted if the FCU selected altitude is set to, or above, the higher of the two: MDA/MDH or 500 ft AGL.",
+  "ref": "FCOM LIM-AFS-10 General - Autopilot Function, Idents LIM-AFS-10-10-00019567/00019753/00019568/00019746/00019747/00019748/00019750/00019751.0001001, LIM-AFS-10 P 1/8, pdf-p.5075, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 647,
+  "note": "Applicable to: 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. F-G/S, MLS, GLS, SLS/LPV lines carry optional-equipment markers in the source. Marked lvo because of the CAT2/CAT3 autoland 0 ft line; the rest is general."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autopilot minimum use heights",
+  "lvo": true,
+  "text": "The autopilot can be used with the following minimum values: At takeoff: 100 ft AGL and at least 5 s after liftoff. In approach with F-G/S mode: 200 ft AGL. In approach with FINAL APP, V/S or FPA mode: 250 ft AGL. In circling approach: 500 ft AGL for aircraft category C (600 ft AGL for aircraft category D). ILS/MLS approach when CAT1 is displayed on the FMA: 160 ft AGL. ILS/MLS approach when CAT2 or CAT3 SINGLE or CAT3 DUAL is displayed on the FMA: 0 ft AGL if autoland. GLS approach when CAT1 is displayed on the FMA: 160 ft AGL. GLS approach when AUTO LAND is displayed on the FMA: 0 ft AGL if autoland. LPV approach (with SLS) when APPR1 is displayed on the FMA: 160 ft AGL. After a manual go-around: 100 ft AGL. In all other phases: 500 ft AGL. The AP or FD in OP DES or DES mode can be used in approach. However, its use is only permitted if the FCU selected altitude is set to, or above, the higher of the two: MDA/MDH or 500 ft AGL.",
+  "ref": "FCOM LIM-AFS-10 General - Autopilot Function, LIM-AFS-10 P 2/8, pdf-p.5076, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 690,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF. No PAR approach line is shown in this airframe block."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autopilot minimum use heights",
+  "lvo": true,
+  "text": "The autopilot can be used with the following minimum values: At takeoff: 100 ft AGL and at least 5 s after liftoff. In approach with F-G/S mode: 200 ft AGL. In approach with FINAL APP, V/S or FPA mode: 250 ft AGL. In circling approach: 500 ft AGL for aircraft category C (600 ft AGL for aircraft category D). ILS/MLS approach when CAT1 is displayed on the FMA: 160 ft AGL. ILS/MLS approach when CAT2 or CAT3 SINGLE or CAT3 DUAL is displayed on the FMA: 0 ft AGL if autoland. GLS approach when CAT1 is displayed on the FMA: 160 ft AGL. GLS approach when AUTO LAND is displayed on the FMA: 0 ft AGL if autoland. LPV approach (with SLS) when APPR1 is displayed on the FMA: 160 ft AGL. PAR approach (Precision Approach Radar): 250 ft AGL. Note: The use of the AP and/or FD is authorized in PAR approach, with HDG V/S or TRK FPA. PAR approaches may be subject to operational approval. After a manual go-around: 100 ft AGL. In all other phases: 900 ft AGL. The AP or FD in OP DES or DES mode can be used in approach. However, its use is only permitted if the FCU selected altitude is set to, or above, the higher of the two: MDA/MDH or 900 ft AGL.",
+  "ref": "FCOM LIM-AFS-10 General - Autopilot Function, Ident LIM-AFS-10-10-00019751.0004001 / 21 NOV 17 for the 900 ft line, LIM-AFS-10 P 2/8 to 3/8, pdf-p.5076-5077, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 724,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO. Differs from the 9V-TN*/9V-TR* blocks: 'all other phases' is 900 ft AGL (not 500 ft AGL)."
+ },
+ {
+  "phase": "approach",
+  "topic": "ILS Category II limitations",
+  "lvo": true,
+  "text": "ILS CATEGORY II: Minimum decision height 100 ft. At least one autopilot must be engaged in APPR mode, and CAT 2 or CAT 3 SINGLE or CAT 3 DUAL must be displayed on the FMA. For manual landing, AP should be disconnected no later than 80 ft AGL.",
+  "ref": "FCOM LIM-AFS-20 Automatic Approach, Landing and Rollout - ILS Category II, Ident LIM-AFS-20-00020136.0001001 / 18 SEP 18, LIM-AFS-20 P 1/10, pdf-p.5083, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 955,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "approach",
+  "topic": "Special Authorization CAT II (SA CAT II) limitations",
+  "lvo": true,
+  "text": "SPECIAL AUTHORIZATION CAT II (SA CAT II): Minimum decision height 100 ft. At least one autopilot must be engaged in APPR mode, and CAT 2 or CAT 3 SINGLE or CAT 3 DUAL must be displayed on the FMA. With HUD, the flight crew must use the HUD to monitor the approach and perform an automatic landing or a manual landing. If the flight crew performs an automatic approach without automatic landing, the autopilot must be disengaged no later than at 80 ft AGL. Without HUD, the flight crew must perform an automatic landing.",
+  "ref": "FCOM LIM-AFS-20 - Special Authorization CAT II (SA CAT II), Ident LIM-AFS-20-00020138.0001001 / 18 SEP 18, LIM-AFS-20 P 1/10, pdf-p.5083, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 964,
+  "note": "Applicable to: ALL. HUD carries the optional-equipment marker in the source."
+ },
+ {
+  "phase": "approach",
+  "topic": "Other Than Standard CAT II (OTS CAT II) limitations",
+  "lvo": true,
+  "text": "OTHER THAN STANDARD CAT II (OTS CAT II): Minimum decision height 100 ft. At least one autopilot must be engaged in APPR mode, and CAT 2 or CAT 3 SINGLE or CAT 3 DUAL must be displayed on the FMA. With HUD, the flight crew must use the HUD to monitor the approach and perform an automatic landing or a manual landing. If the flight crew performs an automatic approach without automatic landing, the autopilot must be disengaged no later than at 80 ft AGL. Without HUD, the flight crew must perform an automatic landing.",
+  "ref": "FCOM LIM-AFS-20 - Other Than Standard CAT II (OTS CAT II), Ident LIM-AFS-20-00020139.0001001 / 18 SEP 18, LIM-AFS-20 P 1/10, pdf-p.5083, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 976,
+  "note": "Applicable to: ALL. HUD carries the optional-equipment marker in the source."
+ },
+ {
+  "phase": "approach",
+  "topic": "ILS Category III fail passive (single) limitations",
+  "lvo": true,
+  "text": "ILS CATEGORY III FAIL PASSIVE (SINGLE): Minimum decision height 50 ft. A/THR must be used in selected or managed speed. At least one autopilot must be engaged in APPR mode, and CAT 3 SINGLE or CAT 3 DUAL must be displayed on the FMA.",
+  "ref": "FCOM LIM-AFS-20 - ILS Category III Fail Passive (Single), Ident LIM-AFS-20-00020140.0001001 / 18 SEP 18, LIM-AFS-20 P 1/10, pdf-p.5083, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 988,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "approach",
+  "topic": "ILS Category III fail operational (dual) limitations",
+  "lvo": true,
+  "text": "ILS CATEGORY III FAIL OPERATIONAL (DUAL): Alert height 100 ft AGL. A/THR must be used in selected or managed speed. Both autopilots must be engaged in APPR mode, and CAT 3 DUAL must be displayed on the FMA. CAT III without DH: Minimum Runway Visual Range 75 m.",
+  "ref": "FCOM LIM-AFS-20 - ILS Category III Fail Operational (Dual), Ident LIM-AFS-20-00020141.0001001 / 17 MAR 17, LIM-AFS-20 P 2/10, pdf-p.5084, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 998,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. No 'CAT III with DH' line is shown for this group (contrast 9V-TR* block)."
+ },
+ {
+  "phase": "approach",
+  "topic": "ILS Category III fail operational (dual) limitations",
+  "lvo": true,
+  "text": "ILS CATEGORY III FAIL OPERATIONAL (DUAL): Alert height 100 ft. A/THR must be used in selected or managed speed. Both autopilots must be engaged in APPR mode, and CAT 3 DUAL must be displayed on the FMA. CAT III with DH: Minimum Decision Height 25 ft. CAT III without DH: Minimum Runway Visual Range 75 m.",
+  "ref": "FCOM LIM-AFS-20 - ILS Category III Fail Operational (Dual), Ident LIM-AFS-20-00020141.0004001 / 18 SEP 18, LIM-AFS-20 P 2/10, pdf-p.5084, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1010,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "failures",
+  "topic": "Engine-out CAT II / CAT III autoland approval",
+  "lvo": true,
+  "text": "ENGINE-OUT: CAT II and CAT III fail passive autoland are only approved in configuration FULL, and if engine-out procedures are completed before reaching 1 000 ft in approach.",
+  "ref": "FCOM LIM-AFS-20 - Engine-Out, Ident LIM-AFS-20-00020142.0001001 / 17 MAR 17, LIM-AFS-20 P 2/10, pdf-p.5084, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1022,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "failures",
+  "topic": "Engine-out CAT II / CAT III autoland approval",
+  "lvo": true,
+  "text": "ENGINE-OUT: CAT II and CAT III fail passive autoland are only approved in configuration 3 and FULL, and if engine-out procedures are completed before reaching 1 000 ft in approach.",
+  "ref": "FCOM LIM-AFS-20 - Engine-Out, Ident LIM-AFS-20-00020142.0003001 / 17 MAR 17, LIM-AFS-20 P 2/10, pdf-p.5084, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1029,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "approach",
+  "topic": "Maximum wind for ILS/MLS CAT II or CAT III and GLS CAT I",
+  "lvo": true,
+  "text": "MAXIMUM WIND CONDITIONS FOR ILS/MLS CAT II OR CAT III AND FOR GLS CAT I: Headwind 15 kt. Tailwind 10 kt. Crosswind 10 kt.",
+  "ref": "FCOM LIM-AFS-20 - Maximum Wind Conditions for ILS/MLS CAT II or CAT III and for GLS CAT I, Ident LIM-AFS-20-00020144.0015001 / 07 SEP 17, LIM-AFS-20 P 3/10, pdf-p.5085, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1039,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO"
+ },
+ {
+  "phase": "approach",
+  "topic": "Maximum wind for ILS/MLS CAT II or CAT III and GLS CAT I",
+  "lvo": true,
+  "text": "MAXIMUM WIND CONDITIONS FOR ILS/MLS CAT II OR CAT III AND FOR GLS CAT I: Headwind 30 kt. Tailwind 10 kt. Crosswind 20 kt.",
+  "ref": "FCOM LIM-AFS-20 - Maximum Wind Conditions for ILS/MLS CAT II or CAT III and for GLS CAT I, Ident LIM-AFS-20-00020144.0001001 / 17 MAR 17, LIM-AFS-20 P 3/10, pdf-p.5085, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1053,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "approach",
+  "topic": "Maximum wind for ILS/MLS CAT II or CAT III and GLS CAT I",
+  "lvo": true,
+  "text": "MAXIMUM WIND CONDITIONS FOR ILS/MLS CAT II OR CAT III AND FOR GLS CAT I: Headwind 30 kt. Tailwind 10 kt. Crosswind 20 kt (15 kt for automatic rollout with OEI).",
+  "ref": "FCOM LIM-AFS-20 - Maximum Wind Conditions for ILS/MLS CAT II or CAT III and for GLS CAT I, Ident LIM-AFS-20-00020144.0010001 / 20 SEP 24, LIM-AFS-20 P 3/10, pdf-p.5085, 26 AUG 26 (note continues on P 4/10, pdf-p.5086)",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1065,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland wind limit: tower wind vs ND wind",
+  "lvo": true,
+  "text": "Note: Wind limitation is based on the surface wind reported by ATC. If the wind displayed on the ND exceeds the above-noted autoland limitations, but the tower reports surface wind within the limitations, then the autopilot can remain engaged. If the tower reports a surface wind that exceeds the limitations, only CAT I automatic approach without autoland can be performed.",
+  "ref": "FCOM LIM-AFS-20 - Maximum Wind Conditions for ILS/MLS CAT II or CAT III and for GLS CAT I (Note), Idents LIM-AFS-20-00020144.0015001 / .0001001 / .0010001, LIM-AFS-20 P 3/10 to 4/10, pdf-p.5085-5086, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1047,
+  "note": "Same note in all three airframe blocks (9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO; 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO). The 9V-TR* wording ends '...a surface wind beyond limitations, only CAT I automatic approach without autoland can be performed.'"
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland approved configurations / demonstrated envelope",
+  "lvo": true,
+  "text": "AUTOMATIC LANDING: ILS/MLS CAT II and CAT III autoland and GLS CAT I autoland are approved in CONF 3 and CONF FULL. Automatic landing is demonstrated: With CAT II and CAT III ILS/MLS beam and CAT I GLS beam; With a glide slope angle between -2.5 ° and -3.15 °; With an airport elevation at or below 6 500 ft; With aircraft weight below the maximum landing weight. Automatic landing is not allowed below -1 000 ft pressure altitude.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Idents LIM-AFS-20-10-00020149.0001001, 00020150.0001001, 00020151.0001001, 00020152.0007001, 00021180.0003001, 00020155.0001001, LIM-AFS-20 P 5/10, pdf-p.5087, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1082,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. No minimum-weight line shown for this group"
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland approved configurations / demonstrated envelope",
+  "lvo": true,
+  "text": "AUTOMATIC LANDING: ILS/MLS CAT II and CAT III autoland and GLS CAT I autoland are approved in CONF 3 and CONF FULL. Automatic landing is demonstrated: With CAT II and CAT III ILS/MLS beam and CAT I GLS beam; With a glide slope angle between -2.5 ° and -3.25 °; With an airport elevation at or below 9 200 ft; With aircraft weight at or above 44 000 kg (97 004 lb); With aircraft weight below the maximum landing weight. Automatic landing is not allowed below -2 000 ft pressure altitude.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Idents LIM-AFS-20-10-00020149.0001001, 00020150.0001001, 00020151.0004001, 00020152.0003001, 00020153.0001001, 00021180.0003001, 00020155.0002001, LIM-AFS-20 P 6/10, pdf-p.5088, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1126,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland approved configurations / demonstrated envelope",
+  "lvo": true,
+  "text": "AUTOMATIC LANDING: ILS/MLS CAT II and CAT III autoland and GLS CAT I autoland are approved in CONF 3 and CONF FULL. Automatic landing is demonstrated: With CAT II and CAT III ILS/MLS beam and CAT I GLS beam; With a glide slope angle between -2.5 ° and -3.25 °; With an airport elevation at or below 9 200 ft; With aircraft weight at or above 51 000 kg (112 436 lb); With aircraft weight below the maximum landing weight. Automatic landing is not allowed below -2 000 ft pressure altitude.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Idents LIM-AFS-20-10-00020149.0001001, 00020150.0001001, 00020151.0004001, 00020152.0011001 / 16 JAN 18, 00020153.0010001 / 25 JAN 18, 00021180.0003001, 00020155.0002001, LIM-AFS-20 P 8/10, pdf-p.5090, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1181,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO"
+ },
+ {
+  "phase": "landing",
+  "topic": "Automatic rollout: runway state and OEI / one reverser inoperative",
+  "lvo": true,
+  "text": "Automatic rollout performance is approved on dry and wet runways, but performance on contaminated runways was not demonstrated. During automatic rollout with one engine inoperative or one thrust reverser inoperative, the flight crew can use the remaining thrust reverser, provided that the wind does not exceed the maximum wind conditions for automatic rollout.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Ident LIM-AFS-20-10-00020156.0001001 / 05 MAR 19, LIM-AFS-20 P 5/10, pdf-p.5087, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1104,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Combined cold-weather/LVO item: autoland rollout on a contaminated runway is not demonstrated."
+ },
+ {
+  "phase": "landing",
+  "topic": "Automatic rollout: runway state and OEI / one reverser inoperative",
+  "lvo": true,
+  "text": "Automatic rollout performance is approved on dry and wet runways, but performance on contaminated runways was not demonstrated. During automatic rollout with one engine inoperative or one thrust reverser inoperative, the flight crew can use the remaining thrust reverser, provided that: No more than idle thrust is used; Headwind component not above 30 kt; Tailwind component not above 10 kt; Crosswind component not above 15 kt.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Ident LIM-AFS-20-10-00020156.0008001 / 20 SEP 24, LIM-AFS-20 P 6/10, pdf-p.5088, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1152,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "landing",
+  "topic": "Automatic rollout: runway state and OEI / one reverser inoperative",
+  "lvo": true,
+  "text": "Automatic rollout performance is approved on dry and wet runways, but performance on contaminated runways was not demonstrated. During automatic rollout with one engine inoperative or one thrust reverser inoperative, the flight crew can use the remaining thrust reverser, provided that: No more than idle thrust is used; The wind does not exceed the maximum wind conditions for automatic rollout.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Ident LIM-AFS-20-10-00020156.0005001 / 05 MAR 19, LIM-AFS-20 P 8/10, pdf-p.5090, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1207,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO"
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland in CAT I or better weather conditions",
+  "lvo": true,
+  "text": "Automatic landing system performance is demonstrated with CAT II or CAT III ILS/MLS airport installation. However, automatic landing in CAT I or better weather conditions is possible on CAT I ground installations or on CAT II/III ground installations when ILS/MLS sensitive areas are not protected, if the following precautions are taken: (a) The airline checked that the ILS/MLS beam quality, and the effect of the terrain profile before the runway have no adverse effect on AP/FD guidance. Particularly, the effect of terrain profile within 300 m before the runway threshold must be evaluated. (b) The flight crew is aware that LOC or G/S beam fluctuations, independent of the aircraft system, may occur. The PF is prepared to immediately disconnect the autopilot, and to take the appropriate action, should not satisfactory guidance occur. (c) At least CAT2 capability is displayed on the FMA and the flight crew uses CAT II/III procedures. (d) Visual references are obtained at an altitude appropriate for the CAT I approach. If not, a go-around must be performed.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing, Ident LIM-AFS-20-10-00020158.0001001 / 17 MAR 17, LIM-AFS-20 P 5/10, 7/10, 9/10, pdf-p.5087, 5089, 5091, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1112,
+  "note": "Identical text repeated in all three airframe blocks (9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO; 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO). The (a)-(d) lettering is added here; the source uses dashes."
+ },
+ {
+  "phase": "landing",
+  "topic": "Automatic landing in Johannesburg",
+  "lvo": true,
+  "text": "AUTOMATIC LANDING IN JOHANNESBURG: Automatic landing is not permitted on Johannesburg 03R/21L runways.",
+  "ref": "FCOM LIM-AFS-20 - Automatic Landing in Johannesburg, Ident TDU / LIM-AFS-20-00013685.0001001 / 25 APR 13 (Temporary Documentary Unit, Impacted DU: NONE), LIM-AFS-20 P 9/10 or 10/10, near pdf-p.5091",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1233,
+  "note": "Applicable to: ALL. Exact page stamp for this DU is not shown separately in the extract."
+ },
+ {
+  "phase": "planning",
+  "topic": "Environmental envelope (minimum/maximum temperature vs altitude)",
+  "lvo": false,
+  "text": "ENVIRONMENTAL ENVELOPE: three airframe-specific envelope figures are referenced (Idents LIM-AG-OPS-00021826.0006001 / 19 JUL 17; LIM-AG-OPS-00021825.0003001 / 19 JUL 17; LIM-AG-OPS-00021818.0014001 / 19 JUL 17) but the text extract contains only the headings and applicability; no temperature or altitude values are present.",
+  "ref": "FCOM LIM-AG-OPS Operational Parameters - Environmental Envelope, LIM-AG-OPS P 1/8 to 3/8, pdf-p.5047-5049, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 118,
+  "note": "Figure not captured in the text extract (graph). Minimum OAT / envelope values must be read from the PDF. Applicability of the three figures: (1) 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO; (2) 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO; (3) 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Crosswind for takeoff and landing",
+  "lvo": false,
+  "text": "CROSSWIND FOR TAKEOFF AND LANDING: An envelope defines the maximum certified engine crosswind for takeoff. Refer to LIM-ENG Crosswind Operation on Ground. Note: The maximum certified crosswind envelope for takeoff is an Airplane Flight Manual (AFM) limitation: it is an engine limitation. Airbus recommends that operators should not intentionally operate in crosswinds that exceed this envelope. Maximum demonstrated crosswind for landing: 38 kt (gust included). Note: The maximum demonstrated crosswind value at landing is not an AFM limitation: it is the maximum crosswind condition experienced during the aircraft certification campaign. Airbus recommends that operators should not intentionally operate in crosswinds that exceed this value.",
+  "ref": "FCOM LIM-AG-OPS Airport Operations and Wind Limitations - Crosswind for Takeoff and Landing, Ident LIM-AG-OPS-ARPT_WIND-00020148.0003001 / 13 APR 26, LIM-AG-OPS P 4/8, pdf-p.5050, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 157,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Crosswind for takeoff and landing",
+  "lvo": false,
+  "text": "CROSSWIND FOR TAKEOFF AND LANDING: Maximum demonstrated crosswind (takeoff and landing) 38 kt (gust included). Note: The maximum demonstrated crosswind value is not an Airplane Flight Manual (AFM) limitation: it is the maximum crosswind condition experienced during the aircraft certification campaign. Airbus recommends that operators should not intentionally operate in crosswinds that exceed this value.",
+  "ref": "FCOM LIM-AG-OPS - Crosswind for Takeoff and Landing, Ident LIM-AG-OPS-ARPT_WIND-00020148.0001001 / 11 MAY 26, LIM-AG-OPS P 4/8 to 5/8, pdf-p.5050-5051, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 176,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Tailwind takeoff",
+  "lvo": false,
+  "text": "TAILWIND TAKEOFF: Maximum tailwind for takeoff 15 kt.",
+  "ref": "FCOM LIM-AG-OPS - Tailwind Takeoff, Ident LIM-AG-OPS-ARPT_WIND-00020157.0003001 / 17 MAR 17, LIM-AG-OPS P 5/8, pdf-p.5051, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 192,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "landing",
+  "topic": "Tailwind landing (and pointer to autoland wind limits)",
+  "lvo": true,
+  "text": "TAILWIND LANDING: Maximum tailwind for landing 15 kt. Note: For maximum tailwind for automatic landing and rollout, Refer to LIM-AFS-20 Maximum Wind Conditions for ILS/MLS (If Installed) CAT II or CAT III and for GLS (If Installed) CAT I or CAT II. Note: For landing with a tailwind greater than 10 kt, FLAPS FULL is recommended.",
+  "ref": "FCOM LIM-AG-OPS - Tailwind Landing, Idents LIM-AG-OPS-ARPT_WIND-00020159.0003001 / 21 MAR 17 and LIM-AG-OPS-ARPT_WIND-00020168.0001001 / 22 MAR 17, LIM-AG-OPS P 5/8, pdf-p.5051, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 197,
+  "note": "Applicable to: ALL. This is the 'Wind Conditions for ILS CAT II or CAT III' pointer at ~line 200; the actual values are in LIM-AFS-20 (10 kt tailwind for autoland in all airframe blocks). The cross-reference title says 'GLS CAT I or CAT II' whereas the LIM-AFS-20 section title in this extract says 'GLS CAT I'."
+ },
+ {
+  "phase": "parking",
+  "topic": "Passenger and cargo doors operation - wind limits",
+  "lvo": false,
+  "text": "PASSENGER AND CARGO DOORS OPERATION wind limitations: The maximum wind for passenger door operation is 65 kt. The maximum wind for FWD and AFT cargo door operation is 40 kt (or 50 kt, if the aircraft nose is into the wind, or if the FWD and AFT cargo doors are on the leeward side). The FWD and AFT cargo doors must be closed before the wind speed exceeds 65 kt.",
+  "ref": "FCOM LIM-AG-OPS - Passenger and Cargo Doors Operation, Ident LIM-AG-OPS-ARPT_WIND-00020166.0001001 / 04 JUL 17, LIM-AG-OPS P 5/8, pdf-p.5051, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 209,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "planning",
+  "topic": "Runway slope / runway width",
+  "lvo": false,
+  "text": "RUNWAY SLOPE: Runway slope (mean) ±2 %. NOMINAL RUNWAY WIDTH: Nominal runway width 45 m (9V-NC*, 9V-TN* group). For 9V-TRO/TRP/TRS/TRT/TRU/TRV: Nominal runway width 45 m; Minimal runway width 30 m.",
+  "ref": "FCOM LIM-AG-OPS - Runway Slope (Ident LIM-AG-OPS-ARPT_WIND-00020145.0001001 / 17 MAR 17) and Nominal Runway Width (Idents LIM-AG-OPS-ARPT_WIND-00020146.0001001 and .0002001 / 17 MAR 17), LIM-AG-OPS P 3/8 to 4/8, pdf-p.5049-5050, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 138,
+  "note": "Runway slope: Applicable to: ALL. Width 45 m only: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Width 45 m nominal / 30 m minimal: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 5)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Damp; Wet - up to 3 mm (1/8'') of water; Slush - up to 3 mm (1/8''); Dry snow - up to 3 mm (1/8''); Wet snow - up to 3 mm (1/8''); Frost. AIREP (Special Air Report of Braking Action): Good. RWYCC (Runway Condition Code): 5. Related landing performance level: GOOD. Maximum crosswind for takeoff: 38 kt. Maximum crosswind for landing: 38 kt. Footnote (3) is printed against the takeoff value: In the case of crosswind and tailwind at takeoff, additional limitations may apply. Refer to LIM-ENG Crosswind Operation on Ground. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0002001 / 13 APR 26, LIM-AG-OPS P 6/8 to 7/8, pdf-p.5052-5053, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 217,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table reconstructed from a scrambled text extract (row grouping consistent between both airframe versions); verify against PDF, including which takeoff values carry footnote (3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 5)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Damp; Wet - up to 3 mm (1/8'') of water; Slush - up to 3 mm (1/8''); Dry snow - up to 3 mm (1/8''); Wet snow - up to 3 mm (1/8''); Frost. AIREP (Special Air Report of Braking Action): Good. RWYCC (Runway Condition Code): 5. Related landing performance level: GOOD. Maximum crosswind for takeoff: 38 kt. Maximum crosswind for landing: 38 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0003001 / 10 MAY 21, LIM-AG-OPS P 7/8 to 8/8, pdf-p.5053-5054, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 287,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table reconstructed from a scrambled text extract; verify against PDF. No footnote (3) in this airframe version."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 4)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Compacted snow - OAT at or below -15 °C. AIREP (Special Air Report of Braking Action): Good to Medium. RWYCC (Runway Condition Code): 4. Related landing performance level: GOOD TO MEDIUM. Maximum crosswind for takeoff: 29 kt. Maximum crosswind for landing: 29 kt. Footnote (3) is printed against the takeoff value: In the case of crosswind and tailwind at takeoff, additional limitations may apply. Refer to LIM-ENG Crosswind Operation on Ground. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0002001 / 13 APR 26, LIM-AG-OPS P 6/8 to 7/8, pdf-p.5052-5053, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 241,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table reconstructed from a scrambled text extract (row grouping consistent between both airframe versions); verify against PDF, including which takeoff values carry footnote (3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 4)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Compacted snow - OAT at or below -15 °C. AIREP (Special Air Report of Braking Action): Good to Medium. RWYCC (Runway Condition Code): 4. Related landing performance level: GOOD TO MEDIUM. Maximum crosswind for takeoff: 29 kt. Maximum crosswind for landing: 29 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0003001 / 10 MAY 21, LIM-AG-OPS P 7/8 to 8/8, pdf-p.5053-5054, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 304,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table reconstructed from a scrambled text extract; verify against PDF. No footnote (3) in this airframe version."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 3)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Dry snow - more than 3 mm (1/8''), up to 100 mm (4''); Wet snow - more than 3 mm (1/8''), up to 30 mm (6/5''); Compacted snow - OAT above -15 °C; Dry snow over compacted snow; Wet snow over compacted snow; Slippery wet. AIREP (Special Air Report of Braking Action): Medium. RWYCC (Runway Condition Code): 3. Related landing performance level: MEDIUM. Maximum crosswind for takeoff: 25 kt. Maximum crosswind for landing: 25 kt. Footnote (3) is printed against the takeoff value: In the case of crosswind and tailwind at takeoff, additional limitations may apply. Refer to LIM-ENG Crosswind Operation on Ground. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0002001 / 13 APR 26, LIM-AG-OPS P 6/8 to 7/8, pdf-p.5052-5053, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 245,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table reconstructed from a scrambled text extract (row grouping consistent between both airframe versions); verify against PDF, including which takeoff values carry footnote (3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 3)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Dry snow - more than 3 mm (1/8''), up to 100 mm (4''); Wet snow - more than 3 mm (1/8''), up to 30 mm (6/5''); Compacted snow - OAT above -15 °C; Dry snow over compacted snow; Wet snow over compacted snow; Slippery wet. AIREP (Special Air Report of Braking Action): Medium. RWYCC (Runway Condition Code): 3. Related landing performance level: MEDIUM. Maximum crosswind for takeoff: 25 kt. Maximum crosswind for landing: 25 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0003001 / 10 MAY 21, LIM-AG-OPS P 7/8 to 8/8, pdf-p.5053-5054, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 317,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table reconstructed from a scrambled text extract; verify against PDF. No footnote (3) in this airframe version."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 2)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Standing water - more than 3 mm (1/8''), up to 13 mm (1/2''); Slush - more than 3 mm (1/8''), up to 13 mm (1/2''). AIREP (Special Air Report of Braking Action): Medium to Poor. RWYCC (Runway Condition Code): 2. Related landing performance level: MEDIUM TO POOR. Maximum crosswind for takeoff: 20 kt. Maximum crosswind for landing: 20 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0002001 / 13 APR 26, LIM-AG-OPS P 6/8 to 7/8, pdf-p.5052-5053, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 269,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table reconstructed from a scrambled text extract (row grouping consistent between both airframe versions); verify against PDF, including which takeoff values carry footnote (3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 2)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Standing water - more than 3 mm (1/8''), up to 13 mm (1/2''); Slush - more than 3 mm (1/8''), up to 13 mm (1/2''). AIREP (Special Air Report of Braking Action): Medium to Poor. RWYCC (Runway Condition Code): 2. Related landing performance level: MEDIUM TO POOR. Maximum crosswind for takeoff: 20 kt. Maximum crosswind for landing: 20 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0003001 / 10 MAY 21, LIM-AG-OPS P 7/8 to 8/8, pdf-p.5053-5054, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 330,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table reconstructed from a scrambled text extract; verify against PDF. No footnote (3) in this airframe version."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 1)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Ice (cold & dry). AIREP (Special Air Report of Braking Action): Poor. RWYCC (Runway Condition Code): 1. Related landing performance level: POOR. Maximum crosswind for takeoff: 15 kt. Maximum crosswind for landing: 15 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0002001 / 13 APR 26, LIM-AG-OPS P 6/8 to 7/8, pdf-p.5052-5053, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 276,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table reconstructed from a scrambled text extract (row grouping consistent between both airframe versions); verify against PDF, including which takeoff values carry footnote (3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Max recommended crosswind - wet/contaminated runway (RWYCC 1)",
+  "lvo": false,
+  "text": "MAXIMUM RECOMMENDED CROSSWIND ON WET AND CONTAMINATED RUNWAYS (gust included; same value for takeoff and for landing). Runway state / contaminant: Ice (cold & dry). AIREP (Special Air Report of Braking Action): Poor. RWYCC (Runway Condition Code): 1. Related landing performance level: POOR. Maximum crosswind for takeoff: 15 kt. Maximum crosswind for landing: 15 kt. Note: The maximum crosswind values given in the table are recommended values based on computations.",
+  "ref": "FCOM LIM-AG-OPS - Maximum Recommended Crosswind on Wet and Contaminated Runways, Ident LIM-AG-OPS-ARPT_WIND-00020046.0003001 / 10 MAY 21, LIM-AG-OPS P 7/8 to 8/8, pdf-p.5053-5054, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 337,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table reconstructed from a scrambled text extract; verify against PDF. No footnote (3) in this airframe version."
+ },
+ {
+  "phase": "start",
+  "topic": "Engine crosswind operation on ground (start / takeoff envelope)",
+  "lvo": false,
+  "text": "CROSSWIND OPERATION ON GROUND - ENGINE START: The engine is able to start with crosswind up to 38 kt. TAKEOFF: Engine crosswind limit at takeoff (gust included): [envelope figure - not present in text extract].",
+  "ref": "FCOM LIM-ENG - Crosswind Operation on Ground, Ident LIM-ENG-00020360.0005001 / 13 APR 26, LIM-ENG P 6/8 to 7/8, pdf-p.5120-5121, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1599,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Takeoff crosswind envelope is a figure on LIM-ENG P 7/8 (pdf-p.5121) that is blank in the extract: verify against PDF. This is the envelope that footnote (3) of the contaminated-runway crosswind table points to."
+ },
+ {
+  "phase": "start",
+  "topic": "Engine crosswind operation on ground (start)",
+  "lvo": false,
+  "text": "CROSSWIND OPERATION ON GROUND: This engine is able to start in crosswind up to 35 kt.",
+  "ref": "FCOM LIM-ENG - Crosswind Operation on Ground, Ident LIM-ENG-00020360.0001001 / 20 MAR 17, LIM-ENG P 8/8, pdf-p.5122, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1613,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "start",
+  "topic": "Engine oil temperature limits (cold start / before takeoff)",
+  "lvo": false,
+  "text": "OIL TEMPERATURE: Maximum continuous temperature 155 °C. Maximum transient temperature (15 min) 165 °C. Minimum starting temperature -40 °C. Minimum temperature before IDLE is exceeded -10 °C. Minimum temperature before takeoff 50 °C. OIL QUANTITY: Minimum oil quantity 11 qt + estimated consumption. Average estimated consumption = 0.3 qt/h. MINIMUM OIL PRESSURE: 60 PSI.",
+  "ref": "FCOM LIM-ENG - Oil, Ident LIM-ENG-00020354.0010001 / 10 MAY 21, LIM-ENG P 2/8, pdf-p.5116, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1430,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "start",
+  "topic": "Engine oil temperature limits (cold start / before takeoff)",
+  "lvo": false,
+  "text": "OIL TEMPERATURE: Maximum temperature 151 °C. Minimum starting temperature -40 °C. Minimum temperature before takeoff 52 °C.",
+  "ref": "FCOM LIM-ENG - Oil, Ident LIM-ENG-00020354.0011001 / 06 NOV 25, LIM-ENG P 2/8, pdf-p.5116, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1446,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. No 'minimum temperature before IDLE is exceeded' line is shown for this group."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Engine minimum oil quantity vs OAT",
+  "lvo": false,
+  "text": "OIL QUANTITY table (columns: Temperature / Maximum block time / Minimum oil quantity): OAT at or above -30 °C / 14 h / 14 qt. OAT at or above -30 °C / Not applicable / 16.5 qt. OAT below -30 °C / Not applicable / 16.5 qt. Note: One of the following actions or oil system characteristics can cause indications of reduced oil quantity on the ENG SD page: if oil drains from the oil tank to the engine after oil servicing, or if an engine crank or an engine run is performed on the engine before the flight. As a result, if the oil quantity indicated on the ENG SD page is less than the minimum oil quantity defined above, perform one of the following: check that the oil tank level, that was reported in the technical logbook, is above the minimum oil quantity, or check in the technical logbook that the oil tank was fully filled. MINIMUM OIL PRESSURE: 65 PSI. MAXIMUM OIL PRESSURE: 270 PSI.",
+  "ref": "FCOM LIM-ENG - Oil, Ident LIM-ENG-00020354.0011001 / 06 NOV 25, LIM-ENG P 3/8, pdf-p.5117, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1458,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Rows given as printed in the extract; the second row ('at or above -30 °C / Not applicable / 16.5 qt') probably means block time above 14 h but the extract does not say so: verify against PDF."
+ },
+ {
+  "phase": "start",
+  "topic": "Engine starter limits",
+  "lvo": false,
+  "text": "STARTER: A standard automatic start that includes up to two start attempts is considered one cycle. For ground starts (automatic or manual), a 35 s pause is required between successive cycles. A 15 min cooling period is required, subsequent to three failed cycles, or 15 min of continuous or cumulated crank. The starter must not be run when N2 is above 20 %.",
+  "ref": "FCOM LIM-ENG - Starter, Ident LIM-ENG-00020356.0004001 / 04 JUN 19, LIM-ENG P 3/8, pdf-p.5117, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1478,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. General (not cold-specific) but relevant to repeated cold-weather start attempts."
+ },
+ {
+  "phase": "start",
+  "topic": "Engine starter limits",
+  "lvo": false,
+  "text": "STARTER: A standard automatic start that includes only one start attempt is considered one cycle. For ground starts (automatic or manual), a 15 s pause is required between successive cycles. A 30 min cooling period is required, subsequent to three failed cycles, or 4 min of continuous crank, or 5 min cumulated crank. For manual start, do not exceed the two-minute maximum cycle time. The starter must not be run when N2 is above 10 % on-ground and 18 % in-flight.",
+  "ref": "FCOM LIM-ENG - Starter, Ident LIM-ENG-00020356.0002001 / 06 NOV 23, LIM-ENG P 3/8 to 4/8, pdf-p.5117-5118, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1490,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "landing",
+  "topic": "Reverse thrust limitations",
+  "lvo": false,
+  "text": "REVERSE THRUST: Selection of the reverse thrust is prohibited in flight. Backing the aircraft with reverse thrust is not permitted. Maximum reverse should not be used below 70 kt. Idle reverse is permitted down to aircraft stop.",
+  "ref": "FCOM LIM-ENG - Reverse Thrust, Ident LIM-ENG-00020357.0001001 / 20 MAR 17, LIM-ENG P 4/8, pdf-p.5118, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1503,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FLEX takeoff not permitted on contaminated runways",
+  "lvo": false,
+  "text": "FLEX TAKEOFF: Takeoff at reduced thrust, so-called FLEX takeoff, is permitted only if the airplane meets all performance requirements at the takeoff weight, with the operating engines at the thrust available for the flexible temperature (TFLEX). Takeoff at reduced thrust is permitted with any inoperative item affecting the performance only if the associated performance shortfall has been applied to meet the above requirements. FLEX takeoff is not permitted on contaminated runways. TFLEX cannot be: higher than TMAXFLEX, equal to ISA + 49 °C; lower than the flat temperature (TREF); lower than the actual OAT.",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / FLEX Takeoff, Ident LIM-ENG-10-00020358.0044001 / 01 JUN 17, LIM-ENG P 4/8, pdf-p.5118, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1512,
+  "note": "Applicable to: 9V-NCK, 9V-NCL, 9V-NCM"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FLEX takeoff not permitted on contaminated runways",
+  "lvo": false,
+  "text": "FLEX TAKEOFF: Takeoff at reduced thrust, so-called FLEX takeoff, is permitted only if the airplane meets all performance requirements at the takeoff weight, with the operating engines at the thrust available for the flexible temperature (TFLEX). Takeoff at reduced thrust is permitted with any inoperative item affecting the performance only if the associated performance shortfall has been applied to meet the above requirements. FLEX takeoff is not permitted on contaminated runways. TFLEX cannot be: higher than TMAXFLEX, equal to ISA + 50 °C; lower than the flat temperature (TREF); lower than the actual OAT.",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / FLEX Takeoff, Ident LIM-ENG-10-00020358.0046001 / 01 JUN 17, LIM-ENG P 4/8 to 5/8, pdf-p.5118-5119, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1527,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FLEX takeoff not permitted on contaminated runways",
+  "lvo": false,
+  "text": "FLEX TAKEOFF: Takeoff at reduced thrust, so-called FLEX takeoff, is permitted only if the airplane meets all performance requirements at the takeoff weight, with the operating engines at the thrust available for the flexible temperature (TFLEX). Takeoff at reduced thrust is permitted with any inoperative item affecting the performance only if the associated performance shortfall has been applied to meet the above requirements. FLEX takeoff is not permitted on contaminated runways. TFLEX cannot be: higher than TMAXFLEX, equal to ISA + 51 °C; lower than the flat temperature (TREF); lower than the actual OAT.",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / FLEX Takeoff, Ident LIM-ENG-10-00020358.0048001 / 01 JUN 17, LIM-ENG P 5/8, pdf-p.5119, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1543,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCN, 9V-NCO"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FLEX takeoff not permitted on contaminated runways",
+  "lvo": false,
+  "text": "FLEX TAKEOFF: Takeoff at reduced thrust, so-called FLEX takeoff, is permitted only if the airplane meets all performance requirements at the takeoff weight, with the operating engines at the thrust available for the flexible temperature (TFLEX). Takeoff at reduced thrust is permitted with any inoperative item affecting the performance only if the associated performance shortfall has been applied to meet the above requirements. FLEX takeoff is not permitted on contaminated runways. TFLEX cannot be: higher than TMAXFLEX, equal to ISA + 54 °C; lower than the flat temperature (TREF); lower than the actual OAT.",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / FLEX Takeoff, Ident LIM-ENG-10-00020358.0018001 / 20 MAR 17, LIM-ENG P 5/8, pdf-p.5119, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1557,
+  "note": "Applicable to: 9V-TNF, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "FLEX takeoff not permitted on contaminated runways",
+  "lvo": false,
+  "text": "FLEX TAKEOFF: Takeoff at reduced thrust, so-called FLEX takeoff, is permitted only if the airplane meets all performance requirements at the takeoff weight, with the operating engines at the thrust available for the flexible temperature (TFLEX). Takeoff at reduced thrust is permitted with any inoperative item affecting the performance only if the associated performance shortfall has been applied to meet the above requirements. FLEX takeoff is not permitted on contaminated runways. TFLEX cannot be: higher than TMAXFLEX, equal to ISA + 72 °C; lower than the flat temperature (TREF); lower than the actual OAT.",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / FLEX Takeoff, Ident LIM-ENG-10-00020358.0017001 / 01 JUN 17, LIM-ENG P 6/8, pdf-p.5120, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1573,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Derated takeoff - permitted on contaminated runway",
+  "lvo": false,
+  "text": "DERATED TAKEOFF: Selection of TOGA thrust is not permitted when a derated takeoff is performed, except when requested in any abnormal or emergency procedures. The use of reduced thrust takeoff (FLEX takeoff) is not permitted in association with derated takeoff. The use of derated takeoff is permitted regardless of the runway condition (dry, wet, or contaminated).",
+  "ref": "FCOM LIM-ENG - Reduced Thrust Takeoff / Derated Takeoff, Ident LIM-ENG-10-00020359.0001001 / 20 MAR 17, LIM-ENG P 6/8, pdf-p.5120, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1591,
+  "note": "Applicable to: ALL. 'DERATED TAKEOFF' carries the optional-equipment marker in the source (applies if installed)."
+ },
+ {
+  "phase": "preflight",
+  "topic": "APU start attempts",
+  "lvo": false,
+  "text": "APU START: After three consecutive APU start attempts, the flight crew must wait 60 min before a new start attempt.",
+  "ref": "FCOM LIM-APU - General / APU Start, Ident LIM-APU-10-00020088.0001001 / 17 MAR 17, LIM-APU P 1/4, pdf-p.5099, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1257,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "preflight",
+  "topic": "APU operational envelope",
+  "lvo": false,
+  "text": "OPERATIONAL ENVELOPE: [figure not present in text extract]. Note: When a value of the environmental envelope of the aircraft is more limited than the operational envelope of the APU, the value of the environmental envelope of the aircraft must not be exceeded. Refer to LIM-AG-OPS Environmental Envelope.",
+  "ref": "FCOM LIM-APU - Operational Envelope, Idents LIM-APU-20-00019832.0003001 / 26 NOV 19 (9V-NC*, 9V-TN*) and LIM-APU-20-00019832.0008001 / 26 NOV 19 (9V-TR*), LIM-APU P 2/4 to 3/4, pdf-p.5100-5101, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1293,
+  "note": "APU start/operation envelope graphs (incl. any minimum temperature) are figures not captured in the extract: verify against PDF. Two airframe versions: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO; and 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV."
+ },
+ {
+  "phase": "deice",
+  "topic": "APU bleed - not permitted for wing anti-ice",
+  "lvo": false,
+  "text": "APU BLEED: Max altitude to assist engine start 20 000 ft. Max altitude for air conditioning and pressurization (single pack operation) 22 500 ft. Max altitude for air conditioning and pressurization (dual pack operation) 15 000 ft. Use of APU bleed air for wing anti-ice is not permitted.",
+  "ref": "FCOM LIM-APU - APU Bleed, Ident LIM-APU-20-00021771.0002001 / 04 JUL 17, LIM-APU P 4/4, pdf-p.5102, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1313,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "deice",
+  "topic": "APU bleed - not permitted for wing anti-ice",
+  "lvo": false,
+  "text": "APU BLEED: Max altitude to assist engine start 20 000 ft. Max altitude for air conditioning and pressurization (single pack operation) 20 000 ft. Max altitude for air conditioning and pressurization (dual pack operation) 15 000 ft. Use of APU bleed air for wing anti-ice is not permitted.",
+  "ref": "FCOM LIM-APU - APU Bleed, Ident LIM-APU-20-00021771.0001001 / 04 JUL 17, LIM-APU P 4/4, pdf-p.5102, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1327,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Fuel temperature limits (minimum fuel temperature)",
+  "lvo": false,
+  "text": "FUEL TEMPERATURE. Minimum: JET A1/JP8/N°3 JET -43 °C; JET A -36 °C (1); JP5 -42 °C; RT -45 °C; TS-1 -45 °C; JET B -46 °C; JP4 -54 °C. Maximum: 54 °C and 49 °C are shown (column assignment unclear in extract). (1) For JET A only, if TAT reaches -34 °C, monitor the fuel temperature on the FUEL SD page, to ensure that it remains above -36 °C. Note: The various types of fuel can be mixed in all proportions. However, in the case of fuel mixture, the minimum fuel specification values provided in the table above are no longer applicable.",
+  "ref": "FCOM LIM-FUEL - Fuel Temperature, Ident LIM-FUEL-00019708.0001001 / 28 NOV 17, LIM-FUEL P 1/4, pdf-p.5135, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1698,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Table garbled, verify against PDF: header order in extract is 'JET A1/JP8/N°3 JET, JET A, JP5, RT, TS-1, JET B, JP4' and MINI values are mapped in that order; MAXI row shows only '54 °C  49 °C' without column boundaries."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Fuel temperature limits (minimum fuel temperature)",
+  "lvo": false,
+  "text": "FUEL TEMPERATURE. Minimum: JET A1/JP8/N°3 JET -43 °C; JET A -36 °C (1); JP5 -42 °C; RT -45 °C; TS-1 -45 °C. Maximum: 55 °C. (1) For JET A only, if TAT reaches -34 °C, monitor the fuel temperature on the FUEL SD page, to ensure that it remains above -36 °C. Note: The various types of fuel can be mixed in all proportions. However, in the case of fuel mixture, the minimum fuel specification values provided in the table above are no longer applicable.",
+  "ref": "FCOM LIM-FUEL - Fuel Temperature, Ident LIM-FUEL-00019708.0002001 / 28 NOV 17, LIM-FUEL P 2/4, pdf-p.5136, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1715,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO. Table lightly garbled (header order 'JET A1/JP8/N°3 JET, JET A, JP5, RT, TS-1' mapped to MINI values in order); verify against PDF."
+ },
+ {
+  "phase": "planning",
+  "topic": "Certified fuels",
+  "lvo": false,
+  "text": "CERTIFIED FUEL: 9V-TR* group: JET A, JET A1, JET B, JP4, JP5, JP8, N° 3 JET, RT, and TS-1, in accordance with engine manufacturers and fuel specifications. 9V-NC*/9V-TN* group: JET A, JET A1, JP5, JP8, N° 3 JET, RT, and TS-1, in accordance with engine manufacturers and fuel specifications.",
+  "ref": "FCOM LIM-FUEL - Certified Fuel, Idents LIM-FUEL-00019707.0001001 and .0002001 / 17 MAR 17, LIM-FUEL P 1/4, pdf-p.5135, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1682,
+  "note": "First list: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Second list (no JET B / JP4): 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Minimum fuel quantity for takeoff",
+  "lvo": false,
+  "text": "MINIMUM FUEL QUANTITY FOR TAKEOFF: 1 500 kg (3 307 lb). The ECAM alerts that are related to fuel low level in the wing tanks (FUEL WING TK LO LVL, etc.) must not appear for takeoff.",
+  "ref": "FCOM LIM-FUEL - Minimum Fuel Quantity for Takeoff, Ident LIM-FUEL-00019771.0001001 / 17 MAR 17, LIM-FUEL P 3/4 or 4/4",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1823,
+  "note": "Applicable to: ALL. General limit, not cold-specific; page stamp not read."
+ },
+ {
+  "phase": "other",
+  "topic": "Battery / brake cold-related limits - none found",
+  "lvo": false,
+  "text": "A search of FCOM LIM for cold-related battery limits found none. The only brake temperature limit found is 'Maximum brake temperature for takeoff (brake fans off) 300 °C' (LIM-LG, line ~1913), which is not cold-specific.",
+  "ref": "FCOM LIM (whole chapter grep for '°C', 'temperature', 'BAT')",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1909,
+  "note": "Negative finding recorded so the app does not invent a battery cold limit from this chapter."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AP",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - AP: 1 AP ENGAGED | 1 AP ENGAGED | 2 AP ENGAGED.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1080,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AUTOTHRUST",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - AUTOTHRUST: 0 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1082,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FMA",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FMA: 1 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1084,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: A/THR CAUTION",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - A/THR CAUTION: 0 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1086,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ELECTRICAL SUPPLY SPLIT(3)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ELECTRICAL SUPPLY SPLIT(3): 0 | 0 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1088,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. Values printed on the line above the row label in the extract; verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FAC",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FAC: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1090,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ELAC",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ELAC: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1092,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: YAW DAMPER/RUDDER TRIM",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - YAW DAMPER/RUDDER TRIM: 1/1 | 1/1 | 2/2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1094,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: HYDRAULIC CIRCUIT",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - HYDRAULIC CIRCUIT: 2 | 2 | 3.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1096,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: PFD",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - PFD: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1098,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FLIGHT WARNING COMPUTER",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FLIGHT WARNING COMPUTER: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1100,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: BSCU CHANNEL",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - BSCU CHANNEL: 1(1) | 1(1) | 1 (raw extract: 'BSCU CHANNEL  1' then '1(1)  1(1)' on the next line).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1102,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order of '1(1) 1(1)' and '1' is inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ANTISKID(4)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ANTISKID(4): 1(1) | 1(1) | 1 (raw extract: '1' then 'ANTISKID(4)  1(1)  1(1)').",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1104,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: NOSEWHEEL STEERING(4)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - NOSEWHEEL STEERING(4): 1(1) | 1(1) | 1 (raw extract: '1' then 'NOSEWHEEL STEERING(4)  1(1)  1(1)').",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1106,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: RADIO ALTIMETER",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - RADIO ALTIMETER: 1 (displayed on both sides) | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1108,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. The qualifier '(displayed on both sides)' is printed under the row; assumed to qualify the CAT 2 value '1'. Verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ILS RECEIVER (for ILS approach)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ILS RECEIVER (for ILS approach): 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1110,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: GLS(2) RECEIVER (for GLS approach)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - GLS(2) RECEIVER (for GLS approach): 2 | N/A | N/A.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1112,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. GLS carries the optional-equipment marker."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: BEAM EXCESSIVE DEVIATION WARNING",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - BEAM EXCESSIVE DEVIATION WARNING: 1 for PM | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1114,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ATTITUDE INDICATION PFD",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ATTITUDE INDICATION PFD: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1116,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ADR/IR",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ADR/IR: 2/2 | 2/2 | 3/3.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1118,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AP DISCONNECT PB",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - AP DISCONNECT PB: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1120,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: \"AP OFF\" ECAM WARNING",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - \"AP OFF\" ECAM WARNING: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1122,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: \"AUTOLAND\" LIGHT",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - \"AUTOLAND\" LIGHT: 1 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1124,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: RUDDER TRAVEL LIMIT SYSTEM",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - RUDDER TRAVEL LIMIT SYSTEM: 1 required for autoland with crosswind higher than 12 kt (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1126,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: WINDSHIELD HEAT (L or R windshield)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - WINDSHIELD HEAT (L or R windshield): 1 for PF (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1128,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. Cold-weather link: windshield heat is required equipment for CAT 2/3; see MEL 30-42-03."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: WINDSHIELD WIPERS OR RAIN REPELLENT (if activated)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - WINDSHIELD WIPERS OR RAIN REPELLENT (if activated): 1 for PF (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1130,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ND",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - ND: 1 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1132,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AUTO CALLOUT FUNCTION",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - AUTO CALLOUT FUNCTION: one is required for autoland | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1134,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ATTITUDE INDICATION (STBY)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - ATTITUDE INDICATION (STBY): 1 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1136,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: DH INDICATION(5)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - DH INDICATION(5): 1 for PM (single entry; column span not determinable from extract).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1138,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: footnotes",
+  "lvo": true,
+  "text": "Footnotes to REQUIRED EQUIPMENT FOR CAT2 AND CAT3: (1) For automatic rollout, one is required. For autoland without automatic rollout, none is required. (2) GLS autoland is certified for CAT I minima, but the FMGS monitors the same equipments as for CAT 2. (3) Electrical power supply split: This ensures that each FMGC is powered by an independent electrical source (GEN 1 or GEN 2 or APU GEN). (4) Failure of antiskid and/or nosewheel steering mechanical parts are not monitored for landing capability. (5) DH will be displayed on the FMA, and \"Hundred Above\" and \"Minimum\" auto callouts will be announced, provided that the DH value has been entered on the MCDU.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1143,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM"
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: how to use the list",
+  "lvo": true,
+  "text": "Note: Flight crews are not expected to check the equipment list before approach. When an ECAM or local caution occurs, the crew should use the list to confirm the landing capability. On ground, the equipment list determines which approach category the aircraft will be able to perform at the next landing.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0008001 / 16 MAY 25, pages OPS.08A-OPS.08B, pdf-p.295-296, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1150,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM"
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AP",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - AP: 1 AP ENGAGED | 1 AP ENGAGED | 2 AP ENGAGED.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1161,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AUTOTHRUST",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - AUTOTHRUST: 0 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1163,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FMA",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FMA: 1 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1165,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: A/THR CAUTION",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - A/THR CAUTION: 0 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1167,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ELECTRICAL SUPPLY SPLIT(3)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ELECTRICAL SUPPLY SPLIT(3): 0 | 0 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1169,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. Values printed on the line above the row label in the extract; verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FAC",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FAC: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1171,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ELAC",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ELAC: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1173,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: YAW DAMPER/RUDDER TRIM",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - YAW DAMPER/RUDDER TRIM: 1/1 | 1/1 | 2/2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1175,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: HYDRAULIC CIRCUIT",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - HYDRAULIC CIRCUIT: 2 | 2 | 3.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1177,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: PFD",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - PFD: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1179,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: FLIGHT WARNING COMPUTER",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - FLIGHT WARNING COMPUTER: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1181,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: BSCU CHANNEL",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - BSCU CHANNEL: 1(1) | 1(1) | 1 (raw extract: 'BSCU CHANNEL  1' then '1(1)  1(1)' on the next line).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1183,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order of '1(1) 1(1)' and '1' is inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ANTISKID(4)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ANTISKID(4): 1(1) | 1(1) | 1 (raw extract: '1' then 'ANTISKID(4)  1(1)  1(1)').",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1185,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: NOSEWHEEL STEERING(4)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - NOSEWHEEL STEERING(4): 1(1) | 1(1) | 1 (raw extract: '1' then 'NOSEWHEEL STEERING(4)  1(1)  1(1)').",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1187,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF: column order inferred."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: RADIO ALTIMETER",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - RADIO ALTIMETER: 1 (displayed on both sides) | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1189,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. The qualifier '(displayed on both sides)' is printed under the row; assumed to qualify the CAT 2 value '1'. Verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ILS RECEIVER (for ILS approach)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ILS RECEIVER (for ILS approach): 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1191,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: GLS(2) RECEIVER (for GLS approach)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - GLS(2) RECEIVER (for GLS approach): 2 | N/A | N/A.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1193,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. GLS carries the optional-equipment marker."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: BEAM EXCESSIVE DEVIATION WARNING",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - BEAM EXCESSIVE DEVIATION WARNING: 1 for PM | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1195,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ATTITUDE INDICATION PFD",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ATTITUDE INDICATION PFD: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1197,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ADR/IR",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [FMGS MONITORED FOR FMA LDG CAPABILITY] - ADR/IR: 2/2 | 2/2 | 3/3.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1199,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AP DISCONNECT PB",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - AP DISCONNECT PB: 2 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1201,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: \"AP OFF\" ECAM WARNING",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - \"AP OFF\" ECAM WARNING: 1 | 1 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1203,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: \"AUTOLAND\" LIGHT",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - \"AUTOLAND\" LIGHT: 1 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1205,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: RUDDER TRAVEL LIMIT SYSTEM",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - RUDDER TRAVEL LIMIT SYSTEM: 1 required for autoland with crosswind higher than 12 kt (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1207,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: WINDSHIELD HEAT (L or R windshield)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - WINDSHIELD HEAT (L or R windshield): 1 for PF (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1209,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. Cold-weather link: windshield heat is required equipment for CAT 2/3; see MEL 30-42-03."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: WINDSHIELD WIPERS OR RAIN REPELLENT (if activated)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - WINDSHIELD WIPERS OR RAIN REPELLENT (if activated): 1 for PF (single entry spanning the columns).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1211,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ND",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - ND: 1 | 2 | 2.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1213,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: AUTO CALLOUT FUNCTION",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - AUTO CALLOUT FUNCTION: one is required for autoland | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1215,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: ATTITUDE INDICATION (STBY)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - ATTITUDE INDICATION (STBY): 1 | 1 | 1.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1217,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. "
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: DH INDICATION(5)",
+  "lvo": true,
+  "text": "REQUIRED EQUIPMENT FOR CAT2 AND CAT3 [NOT FMGS MONITORED FOR FMA LDG CAPABILITY] - DH INDICATION(5): 1 for PM (single entry; column span not determinable from extract).",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1219,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Columns are FMA CAPABILITY: [CAT 2 (ILS) / AUTOLAND(2) (GLS)] | [CAT 3 SINGLE] | [CAT 3 DUAL]. table garbled, verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: footnotes",
+  "lvo": true,
+  "text": "Footnotes to REQUIRED EQUIPMENT FOR CAT2 AND CAT3: (1) For automatic rollout, one is required. For autoland without automatic rollout, none is required. (2) GLS autoland is certified for CAT I minima, but the FMGS monitors the same equipments as for CAT 2. (3) Electrical power supply split: This ensures that each FMGC is powered by an independent electrical source (GEN 1 or GEN 2). (4) Failure of antiskid and/or nosewheel steering mechanical parts are not monitored for landing capability. (5) DH will be displayed on the FMA, and \"Hundred Above\" and \"Minimum\" auto callouts will be announced, provided that the DH value has been entered on the MCDU.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1224,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "approach",
+  "topic": "Required equipment CAT 2 / CAT 3: how to use the list",
+  "lvo": true,
+  "text": "Note: Flight crews are not expected to check the equipment list before approach. When an ECAM or local caution occurs, the crew should use the list to confirm the landing capability. On ground, the equipment list determines which approach category the aircraft will be able to perform at the next landing.",
+  "ref": "QRH OPS Operational Data - REQUIRED EQUIPMENT FOR CAT2 AND CAT3, Ident OPS-00010998.0003001 / 16 MAY 25, pages OPS.08C-OPS.08D, pdf-p.297-298, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1231,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "parking",
+  "topic": "Normal checklist - SECURING THE AIRCRAFT: Consider COLD WEATHER",
+  "lvo": false,
+  "text": "SECURING THE AIRCRAFT checklist (right-hand column of the Scoot Normal Checklist): ADIRS ... OFF; OXYGEN ... OFF; APU BLEED ... ON / OFF (see note); EMER EXIT LT ... OFF; SIGNS ... OFF; PARK BRAKE ... ON (BOTH) (see note); APU & BATT ... AS RQRD; 'Consider COLD WEATHER'. The checklist only prompts the crew to consider the cold weather procedure; no cold weather steps are given in this QRH file.",
+  "ref": "QRH Scoot Normal Checklist 01 SEP 2025 - SECURING THE AIRCRAFT, Ident 00010992.0001001 / 01 FEB 24, page C2 (before page C3, pdf-p.316), 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1618,
+  "note": "Applicable to: ALL. Two-column page interleaved with BEFORE TAKEOFF checklist in the extract (the 'PACKS .... AS RQRD' on the same text line belongs to BEFORE TAKEOFF): item order and whether 'APU BLEED ON / OFF' and 'PARK BRAKE ON (BOTH)' belong to SECURING THE AIRCRAFT must be verified against the PDF. The cold weather procedure itself is not in this file (XREF)."
+ },
+ {
+  "phase": "parking",
+  "topic": "Normal checklist - PARKING: Consider HEAVY RAIN",
+  "lvo": false,
+  "text": "PARKING checklist ends with the prompt 'Consider HEAVY RAIN' after: PARK BRAKE ... ON (see note); Y ELEC PUMP ... OFF; APU BLEED ... ON; ENGINES ... OFF; DOOR SLIDES ... DISARMED; SEAT BELTS ... OFF; BEACON ... OFF; EXTERIOR LIGHTS ... SET; FUEL PUMPS ... OFF; --- GROUND COMMS ESTABLISHED ---; PARK BRAKE & CHOCKS ... OFF & IN (BOTH).",
+  "ref": "QRH Scoot Normal Checklist 01 SEP 2025 - PARKING, Ident 00010991.0001001 / 01 FEB 24, page C2, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1603,
+  "note": "Applicable to: ALL. Two-column interleave in extract; verify item order against PDF. Included as the sibling 'Consider ...' prompt to the cold weather one."
+ },
+ {
+  "phase": "start",
+  "topic": "Normal checklist - AFTER START: ANTI ICE",
+  "lvo": false,
+  "text": "AFTER START checklist: ANTI ICE ... AS RQRD; ECAM STATUS ... CHECKED; TRIMS ... _____% SET/ZERO SET; FLAP SETTING ... _____CONF_ /_ (BOTH); EQUIPMENT & CREW ... CLEAR (BOTH). Single-engine taxi (SETO) variant, after engine 1 start: Y ELEC PUMP ... ON; ANTI ICE ... OFF; ...; after both engines started (PM read and do): ... ENG 2 ANTI ICE ... AS RQRD; ECAM STATUS ... CHECKED.",
+  "ref": "QRH Scoot Normal Checklist 01 SEP 2025 - AFTER START (Ident 00010980.0001001 / 20 AUG 25) and SETO (Ident 20800746.9001002 / 20 AUG 25), pages C2-C3, pdf-p.315-316, 26 MAY 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1592,
+  "note": "Applicable to: ALL. Two-column interleave; SETO 'ANTI ICE .... OFF' after engine 1 start is as printed in the extract (line 1631) - verify against PDF. Other SETO/SETI lines mention 'ENG 2 ANTI ICE pb-sw .... OFF' (lines 1583, 1661, 1677, 1706) which were not expanded here."
+ },
+ {
+  "phase": "failures",
+  "topic": "Red OEB62: AIR ENG 1(2) BLEED FAULT - avoid icing conditions",
+  "lvo": false,
+  "text": "RED OEB. ECAM entry: AIR ENG 1(2) BLEED FAULT, or AIR ENG 1+2 BLEED FAULT. At any time of the procedure, if CAB PR EXCESS CAB ALT alert triggers, immediately apply CAB PR EXCESS CAB ALT ECAM PROC. If AIR ENG 1(2) BLEED FAULT: BLEED SD page ... CHECK (for the affected system: air temperature, position of the engine bleed valve, air pressure). If affected engine bleed air temperature below 250 °C: if affected engine bleed valve indicated open (in line) in amber AND associated engine bleed air pressure above 60 PSI: ENG BLEED (affected side) ... OFF; WING ANTI ICE ... OFF; X BLEED ... OPEN; AVOID ICING CONDITIONS; if opposite PACK available: PACK (affected side) ... OFF; if AIR ENG 1 BLEED FAULT: APU BLEED ... OFF; DO NOT RESET ENG BLEED (affected). In all other cases: ECAM PROC ... APPLY. If affected engine bleed air temperature above 250 °C: ECAM PROC ... APPLY.",
+  "ref": "QRH OEB62 (Red OEB) AIR ENG 1(2) BLEED FAULT OR AIR ENG 1+2 BLEED FAULT, Ident OEBPROC-62-00028472.0003001 / 25 MAR 25, page 62.01A, pdf-p.307, 18 FEB 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1364,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND. Indentation/condition nesting flattened in extract; verify nesting against PDF."
+ },
+ {
+  "phase": "failures",
+  "topic": "Red OEB62: AIR ENG 1+2 BLEED FAULT - avoid icing conditions",
+  "lvo": false,
+  "text": "RED OEB (cont'd). If AIR ENG 1+2 BLEED FAULT: BLEED SD page ... CHECK (check the air pressure of both engine bleeds). If both engine bleeds air pressure below 60 PSI: ECAM PROC ... APPLY. If at least one engine bleed air pressure above 60 PSI: X BLEED ... OPEN; Both ENG BLEED ... OFF; APU BLEED ... OFF; WING ANTI ICE ... OFF; AVOID ICING CONDITIONS; DES TO FL 100/MEA-MORA. When at or below FL 100/MEA-MORA and CAB PR ΔP < 1 PSI: RAM AIR ... ON; MAX FL ... 100/MEA-MORA; DO NOT RESET BOTH ENG BLEEDS.",
+  "ref": "QRH OEB62 (Red OEB) AIR ENG 1(2) BLEED FAULT OR AIR ENG 1+2 BLEED FAULT (Cont'd), pages 62.01A-62.01B, pdf-p.307-308, 18 FEB 26",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1397,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND (applicability as stated at the head of the OEB)."
+ },
+ {
+  "phase": "other",
+  "topic": "QRH normal/ops file: no icing landing-distance or speed increments",
+  "lvo": false,
+  "text": "A search of the QRH Normal procedures / Operational data / OEB / Normal checklist file for 'icing', 'ice', 'accretion', 'cold', 'contaminated', 'snow', 'slush', 'LANDING DISTANCE', 'VAPP' found no ice-accretion speed increment or icing-related landing distance correction table. QRH abnormal summaries state: 'For Landing Performance assessment, use the performance application of the EFB.'",
+  "ref": "QRH (Normal procedures, operational data, OEBs, normal checklist) - whole-file search; EFB statement from QRH ABN-18/ABN-23 summaries (15 MAY 25 / 12 MAY 25)",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1520,
+  "note": "Negative finding. Ice-accretion VAPP/landing-distance increments are therefore not in the assigned QRH text; they would be in the EFB performance application or other documents (XREF)."
+ },
+ {
+  "phase": "failures",
+  "topic": "AUTO FLT - CAT 3 DUAL INOP SYS displayed without any associated ECAM alert (reset)",
+  "lvo": true,
+  "text": "AUTO FLT - CAT 3 DUAL INOP SYS IS DISPLAYED WITHOUT ANY ASSOCIATED ECAM ALERT. Note: If the CAT 3 DUAL INOP SYS is associated with another ECAM alert (in particular NAV ADR FAULT or NAV IR FAULT), it means that the root cause is not an ADR or IR rejection by FAC or FMGC. Consequently, a change of AP or a FAC reset will not clear the CAT 3 DUAL INOP SYS. On ground: Not authorized. In flight: AP 1(2) ... OFF; AP 2(1) ... ON. If not successful: FAC 1 pb ... OFF; Wait 3 s; FAC 1 pb ... ON; Wait for AUTO FLT FAC 1 FAULT to disappear; FAC 2 pb ... OFF; Wait 3 s; FAC 2 pb ... ON.",
+  "ref": "QRH ABN-02 System Reset - AUTO FLT - CAT 3 DUAL INOP SYS is displayed without any associated ECAM alert, Ident ABN-02-00027038.0001001 / 16 MAY 25, page 02.13A, pdf-p.69, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 1374,
+  "note": "Applicable to: ALL. Listed in the ABN-02 table of contents at 02.13A (line 32) and in the reset table (Ident ABN-02-B-00028320.0001001 / 15 NOV 24, line 610) as 'Refer to procedure', with 'FAC' in the system column."
+ },
+ {
+  "phase": "failures",
+  "topic": "CAT 2 INOP - ELEC EMER CONFIG summary (approach)",
+  "lvo": true,
+  "text": "ELEC EMER CONFIG SUMMARY - APPROACH: CAT 2 INOP; MINIMUM RAT SPEED 140 KT; SLATS / FLAPS SLOW; FOR LDG: FLAP LVR 3; When L/G down: USE MAN PITCH TRIM (DIRECT LAW).",
+  "ref": "QRH ABN-18 ELEC EMER CONFIG SUMMARY - Approach, Ident ABN-18-SUM-00010636.0002001 / 12 MAY 25, page 18.01A, pdf-p.161, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3986,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "failures",
+  "topic": "CAT 2 INOP - ELEC EMER CONFIG summary (approach)",
+  "lvo": true,
+  "text": "ELEC EMER CONFIG SUMMARY - APPROACH: CAT 2 INOP; FLS LIMITED TO F-APP + RAW; MINIMUM RAT SPEED 140 KT; SLATS / FLAPS SLOW; FOR LDG: FLAP LVR 3; When L/G down: USE MAN PITCH TRIM (DIRECT LAW).",
+  "ref": "QRH ABN-18 ELEC EMER CONFIG SUMMARY - Approach, Ident ABN-18-SUM-00010636.0003001 / 12 MAY 25, page 18.01B, pdf-p.162, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 4002,
+  "note": "Applicable to: 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM"
+ },
+ {
+  "phase": "failures",
+  "topic": "ELEC EMER CONFIG summary (cruise): only CAPT pitot and AOA heated",
+  "lvo": false,
+  "text": "ELEC EMER CONFIG SUMMARY - CRUISE: MAX SPD 320 kt; MAX FL 4000FT BELOW REC MAX FL; ALTN LAW: PROT LOST; ONLY CAPT PITOT AND AOA HEATED; FUEL: CTR TK USABLE BY GRAVITY: 2 t (4 400 lb) UNUSABLE [9V-TR*: CTR TK UNUSABLE]; FUEL GRAVITY FEEDING; COM: VHF1, HF1, ATC1, RMP1 only [9V-NCK to NCO, 9V-TNG to TNM: RMP1 and RMP2]; NAV: ILS1, VOR1, GPS1 (if MMR is installed) only. For Landing Performance assessment, use the performance application of the EFB.",
+  "ref": "QRH ABN-18 ELEC EMER CONFIG SUMMARY - Cruise, Idents ABN-18-SUM-00010634.0015001 / .0002001 / .0003001 / 15 MAY 25, page 18.01A, pdf-p.161, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3936,
+  "note": "Three airframe versions: (a) 9V-NCK, NCL, NCM, NCN, NCO, 9V-TNG, TNH, TNI, TNJ, TNK, TNL, TNM; (b) 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; (c) 9V-NCA to NCJ (no NCG), 9V-TNA to TNF. The icing-relevant line 'ONLY CAPT PITOT AND AOA HEATED' is identical in all three."
+ },
+ {
+  "phase": "failures",
+  "topic": "ELEC EMER CONFIG - systems remaining: A-ICE / ICE-RAIN",
+  "lvo": false,
+  "text": "ELEC EMER CONFIG SYS REMAINING - A-ICE (columns: EMER GEN RUNNING | BAT ONLY IN FLIGHT | BAT ONLY ON THE GROUND). 9V-TR* version: WING A.ICE: Norm | Inop | Inop. ENG A. ICE VALVE: Open | Open | Open. CAPT PITOT: Norm | Norm | Norm (a). CAPT AOA: Norm | Inop | Inop. RAIN REPELLENT (CAPT): Norm | Norm | Norm. 9V-NC*/9V-TN* version: WING A.ICE: Norm | Inop | Inop. ENG A. ICE VALVE: Norm | Norm | Norm. CAPT PITOT: Norm | Norm | Norm(a). CAPT AOA: Norm | Inop | Inop. RAIN REPELLENT (CAPT): Norm | Norm | Norm.",
+  "ref": "QRH ABN-18 ELEC EMER CONFIG SYS REMAINING - A-ICE, Idents ABN-18-SYN-00010800.0002001 / 02 MAY 24 (9V-TR*) and ABN-18-SYN-00010800.0003001 / 12 MAY 25 (9V-NC*, 9V-TNA to TNM), page 18.02A, pdf-p.163, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 4037,
+  "note": "table garbled, verify against PDF: column headers inferred from the page header lines; footnote (a) text is not adjacent - the only '(a)' footnote found in the file (line 4308) reads '(a) Lost, when speed is below 50 kt.' and may or may not be the one referred to. Versions: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV; and 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM."
+ },
+ {
+  "phase": "failures",
+  "topic": "CAT 2 INOP - HYD B + Y SYS LO PR summary (approach)",
+  "lvo": true,
+  "text": "HYD B + Y SYS LO PR SUMMARY - APPROACH: CAT 2 INOP; SLATS SLOW/FLAPS SLOW; [9V-NC* version adds: FOR LDG: FLAP LVR 3; GPWS LDG FLAP 3: ON]; L/G gravity extension: GRVTY GEAR EXTN handcrank: PULL AND TURN (rotate the handle clockwise 3 turns until mechanical stop); L/G LEVER: DOWN; GEAR DOWN indications: CHECK.",
+  "ref": "QRH ABN-23 HYD B + Y SYS LO PR SUMMARY - Approach, Idents ABN-23-SUM1-00010691.0001001 / 04 NOV 21 and .0002001 / 12 MAY 25, page 23.01A, pdf-p.219, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 5934,
+  "note": "Version without FLAP LVR 3 lines: 9V-TNA to 9V-TNM, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Version with FOR LDG: FLAP LVR 3 / GPWS LDG FLAP 3: ON: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO."
+ },
+ {
+  "phase": "failures",
+  "topic": "CAT 2 INOP - HYD G + B SYS LO PR summary (approach)",
+  "lvo": true,
+  "text": "HYD G + B SYS LO PR SUMMARY - APPROACH: CAT 2 INOP; SLATS JAMMED / FLAPS SLOW; FOR LDG: DO NOT USE A/THR [other airframe version: ATHR: OFF]; FOR LDG: FLAP LVR 3; GPWS LDG FLAP 3: ON; For flaps extension: SPD SEL: VFE NEXT - 5 kt; When SPD 200 kt: L/G gravity extension (handcrank PULL AND TURN, L/G LEVER DOWN, GEAR DOWN CHECK); When L/G down: USE MAN PITCH TRIM; When in landing CONF and in final approach: DECELERATE TO CALCULATED VAPP.",
+  "ref": "QRH ABN-23 HYD G + B SYS LO PR SUMMARY - Approach, Idents ABN-23-SUM2-00010698.0004001 / 14 JAN 25 and .0001001 / 12 MAY 25, page 23.02A, pdf-p.221, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 6016,
+  "note": "'FOR LDG: DO NOT USE A/THR' version: 9V-NCN, 9V-NCO, 9V-TNM. 'ATHR: OFF' version: 9V-NCA to NCM (no NCG), 9V-TNA to TNL, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Second version read only to line 6044."
+ },
+ {
+  "phase": "failures",
+  "topic": "CAT 2 INOP - HYD G + Y SYS LO PR summary (approach)",
+  "lvo": true,
+  "text": "HYD G + Y SYS LO PR SUMMARY - APPROACH: CAT 2 INOP; SLATS SLOW / FLAPS JAMMED; FOR LDG: FLAP LVR 3; GPWS FLAP MODE: OFF; For flaps extension: SPD SEL: VFE NEXT - 5 kt; When in CONF 3: DECELERATE TO CALCULATED VAPP.",
+  "ref": "QRH ABN-23 HYD G + Y SYS LO PR SUMMARY - Approach, Ident ABN-23-SUM3-00010705.0001001 / 12 MAY 25, page 23.03A, pdf-p.223, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 6132,
+  "note": "Applicable to: ALL. Summary title confirmed at line 6115."
+ },
+ {
+  "phase": "failures",
+  "topic": "Consider autoland - cockpit windshield / window cracked",
+  "lvo": true,
+  "text": "COCKPIT WINDSHIELD / WINDOW CRACKED: ... If visibility not sufficient for approach due to damage: CONSIDER AUTOLAND. For approach, if AUTOLAND not available: CAB PRESS MODE SEL ... MAN; MAN V/S CTL ... FULL UP; MAX SPEED: 200 kt; PF SLIDING WINDOW ... OPEN. (Earlier steps: SHOULDER HARNESS FASTEN; touch the crack with a pen (or carefully with fingernail); if no crack on cockpit side: NO LIMITATION; if cracks on cockpit side: CREW OXY MASKS USE, MAX FL 230 / MEA-MORA, CAB PRESS MODE SEL MAN, disregard the CAB ALT target table on ECAM, MAN V/S CTL as rqrd, set cabin altitude per table to maintain ΔP 5 PSI: FL 100 / 150 / 200 / 230 = cabin altitude 0 / 3 000 / 6 000 / 8 000; when ΔP is 5 PSI: CREW OXY MASKS REMOVE; below FL 100: CAB PRESS MODE SEL AUTO.)",
+  "ref": "QRH ABN-25 COCKPIT WINDSHIELD / WINDOW CRACKED, Ident ABN-25-00010865.0001001 / 04 DEC 18, page 25.06A, pdf-p.235, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 6572,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "failures",
+  "topic": "Consider autoland - volcanic ash encounter",
+  "lvo": true,
+  "text": "VOLCANIC ASH ENCOUNTER: 180 ° TURN ... INITIATE; ATC ... NOTIFY; A/THR ... OFF; THRUST (IF CONDS PERMIT) ... REDUCE; CREW OXY MASKS ... USE / 100 % / EMER; CABIN CREW ... NOTIFY; OXYGEN PASSENGER MASK MAN ON ... AS RQRD; ENG ANTI ICE ... ON; WING ANTI ICE ... ON; PACK FLOW ... HI; ENGINE PARAMETERS ... MONITOR; AIRSPEED INDICATIONS ... MONITOR. If visibility not sufficient for approach due to windshield damage: CONSIDER AUTOLAND. For approach, if AUTOLAND not available: CAB PRESS MODE SEL ... MAN; MAN V/S CTL ... FULL UP; MAX SPEED: 200 kt; PF SLIDING WINDOW ... OPEN.",
+  "ref": "QRH ABN-25 VOLCANIC ASH ENCOUNTER, Ident ABN-25-00010867.0001001 / 06 NOV 25, page 25.10A, pdf-p.241, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 6798,
+  "note": "Applicable to: ALL. Not a cold-weather procedure; included for the autoland consideration and the anti-ice ON actions."
+ },
+ {
+  "phase": "failures",
+  "topic": "BLEED 1+2 FAULT - keep wing anti-ice off / avoid icing conditions",
+  "lvo": false,
+  "text": "BLEED 1+2 FAULT (QRH): At ANY TIME of the procedure, if CAB PR EXCESS CAB ALT alert triggers: APPLY ECAM PROC. CONTINUE DESCENT TO FL 100 / MEA-MORA; KEEP WING A.ICE OFF; AVOID ICING CONDITIONS; RCL pb ... PRESS (this action enables to recover the subtitle (if any) associated with the AIR ENG 1+2 BLEED FAULT alert). The procedure then branches on the subtitle (none / LEFT LEAK / RIGHT LEAK / both). Icing-related lines within the branches: 'KEEP WING A.ICE OFF' while APU bleed is used at or below FL 200 (MAX FL: 200 if APU bleed available); and 'WING A.ICE NOT AVAILABLE' whenever engine bleed(s) are not recovered (with MAX FL: 100 / MEA-MORA where stated, RAM AIR ON when CAB PR ΔP < 1 psi). If both LEFT LEAK and RIGHT LEAK subtitles, or both engine bleeds lost due to engine fire or Start Air Valve failed open or APU leak fed by engine: NO ENGINE BLEED CAN BE RECOVERED; MAX FL: 100 / MEA-MORA; WING A.ICE NOT AVAILABLE.",
+  "ref": "QRH ABN-11 BLEED 1+2 FAULT, Ident ABN-11-00010847.0006001 / 21 MAR 17, pages 11.01A-11.01D, pdf-p.145-148, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3531,
+  "note": "Applicable to: ALL. This is the procedure containing 'AVOID ICING CONDITIONS' at ~line 3531. Branch detail condensed to the icing-relevant lines; full branch steps are at lines 3534-3671. Consistent with FCOM LIM-APU 'Use of APU bleed air for wing anti-ice is not permitted'."
+ },
+ {
+  "phase": "failures",
+  "topic": "WING A.ICE SYS FAULT (QRH reset guidance)",
+  "lvo": false,
+  "text": "WING A.ICE SYS FAULT. In flight: When setting the WING ANTI ICE pb-sw to ON above FL 310, the air bleed pressure may not be sufficient, and the WING A.ICE SYS FAULT alert may trigger: after ECAM procedure application, another WAI selection attempt can be performed below FL 310; if ECAM triggers again, apply ECAM. On ground: Not authorized.",
+  "ref": "QRH ABN-02 System Reset - WING A.ICE SYS FAULT, Ident ABN-02-00027025.0002001 / 15 NOV 24, page 02.73A, pdf-p.142, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3483,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. No version shown for 9V-TR*."
+ },
+ {
+  "phase": "failures",
+  "topic": "DOUBLE AOA HEAT FAILURE",
+  "lvo": false,
+  "text": "DOUBLE AOA HEAT FAILURE: One of affected ADRs ... OFF. Keep preferably ADR1 available as ADR1 is supplied in EMER ELEC config. NAV ADR 1(2)(3) FAULT.",
+  "ref": "QRH ABN-10 A-ICE - Double AOA Heat Failure, Ident ABN-10-00010831.0002001 / 20 MAR 17, page 10.01A, pdf-p.143, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3503,
+  "note": "Applicable to: 9V-TNA only. The last line 'NAV ADR 1(2)(3) FAULT' is printed without an action in the extract (probably the resulting ECAM alert to apply); verify against PDF."
+ },
+ {
+  "phase": "failures",
+  "topic": "ANTI ICE L(R) WINDSHIELD (WINDOW) - reset",
+  "lvo": false,
+  "text": "ANTI ICE L(R) WINDSHIELD (WINDOW). In flight: Not authorized. On ground: If the air conditioning packs are OFF with the OAT above 40 °C, and/or the windshield is under direct sunlight, a spurious ANTI ICE L(R) WINDSHIELD (WINDOW) alert may trigger. In this case, apply the following reset procedure: PACK 1+2 ... ON; Wait 5 min; On 122VU: If ANTI ICE L WINDSHIELD: C/B X13 (ANTI ICE / WHC / 1) ... PULL; Wait 5 s; C/B X13 ... PUSH. If ANTI ICE R WINDSHIELD: C/B W13 (ANTI ICE / WHC / 2) ... PULL; Wait 5 s; C/B W13 ... PUSH.",
+  "ref": "QRH ABN-02 System Reset - ANTI ICE L(R) WINDSHIELD (WINDOW), Ident ABN-02-00027024.0001001 / 15 NOV 24, page 02.09A, pdf-p.62, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 1132,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV. Hot-weather spurious alert, not a cold-weather procedure; included because windshield heat is CAT 2/3 required equipment (1 for PF)."
+ },
+ {
+  "phase": "failures",
+  "topic": "COCKPIT WINDSHIELD / WINDOW ARCING",
+  "lvo": false,
+  "text": "COCKPIT WINDSHIELD / WINDOW ARCING: Affected WINDOW/WINDSHIELD ANTI ICE C/B ... PULL: ANTI ICE L WSHLD C/B AF10 [123VU]; ANTI ICE R WSHLD C/B AF03 [123VU]; ANTI ICE/WINDOWS L C/B X14 [122VU]; ANTI ICE/WINDOWS R C/B W14 [122VU].",
+  "ref": "QRH ABN-25 COCKPIT WINDSHIELD / WINDOW ARCING, Ident ABN-25-00010866.0001001 / 20 MAR 17, page 25.05A, pdf-p.234, 18 FEB 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 6533,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "failures",
+  "topic": "HIGH ENGINE VIBRATION - if icing suspected",
+  "lvo": false,
+  "text": "HIGH ENGINE VIBRATION. On ground, during ENG start if N2 vibrations > 6.5: ENG MASTER (affected engine) ... OFF; a maximum of three new start attempts can be performed, each initiated after the engine has completely spooled down; if still N2 vibrations after third new start attempt: REQUEST MAINTENANCE ACTION. In all other cases of high N1 or N2 vibrations: ENG PARAMETERS ... CHECK. If icing suspected: A/THR ... OFF; THRUST (one engine at a time) ... IDLE THEN INCREASE N1 > 90 %. Reduce thrust to idle if flight conditions permit. If ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other with approximately 30 s interval. To shed ice, it may be necessary to perform several thrust variations between idle and a thrust compatible with the flight phase. If no icing: THRUST (affected engine) ... REDUCE. After landing, if vibrations continue: SHUT DOWN ENGINE WHEN POSSIBLE.",
+  "ref": "QRH ABN-19 HIGH ENGINE VIBRATION, Ident ABN-19-00010853.0014001 / 18 NOV 21, page 19.09A, pdf-p.189, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 5090,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "failures",
+  "topic": "HIGH ENGINE VIBRATION - if icing suspected",
+  "lvo": false,
+  "text": "HIGH ENGINE VIBRATION. On ground, during ENG start if N2 VIB > 5: ENG MASTER (affected engine) ... OFF; REQUEST MAINTENANCE ACTION. In all other cases of high N1 or N2 vibrations: ENG PARAMETERS ... CHECK. If icing suspected: A/THR ... OFF; THRUST (one engine at a time) ... IDLE THEN INCREASE N1 > 80 %. Reduce thrust to idle if flight conditions permit. If ENG ANTI ICE is OFF, switch it ON at idle fan speed, one engine after the other with approximately 30 s interval. To shed ice, it may be necessary to perform several thrust variations between idle and a thrust compatible with the flight phase. If icing not suspected: If VIB indication(s) amber: THRUST (affected engine) ... REDUCE; if flight conditions permit, reduce thrust to maintain vibration level below the amber threshold. (Procedure continues on page 19.09B.)",
+  "ref": "QRH ABN-19 HIGH ENGINE VIBRATION, Ident ABN-19-00010853.0011001 / 19 SEP 17, pages 19.09A-19.09B, pdf-p.189-190, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 5115,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM. Continuation on 19.09B (line 5143 onward) not read."
+ },
+ {
+  "phase": "failures",
+  "topic": "ENG 1(2) STALL - anti-ice selection",
+  "lvo": false,
+  "text": "ENG 1(2) STALL, in flight, if normal ENG parameters: 9V-NC*/9V-TNA to TNM version: WING ANTI-ICE ... ON; THR LEVER (affected engine) ... SLOWLY MOVE FORWARD. 9V-TR* version: ENG ANTI-ICE (affected engine) ... ON; THR LEVER (affected engine) ... SLOWLY MOVE FORWARD. If stall recurs: THR LEVER (affected engine) ... MOVE BACKWARD; reduce thrust and operate below the thrust threshold where stall recurs. If stall does not recur: CONTINUE NORMAL ENGINE OPERATION.",
+  "ref": "QRH ABN-19 ENG 1(2) STALL, Idents ABN-19-00010851.0008001 / 06 NOV 25 and ABN-19-00010851.0007001 / 06 NOV 25, pages 19.07A-19.07B, pdf-p.186-187, 26 MAY 26",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 5025,
+  "note": "Not icing-specific; listed because it selects anti-ice. Versions: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM (WING ANTI-ICE ON); 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (ENG ANTI-ICE affected engine ON)."
+ },
+ {
+  "phase": "failures",
+  "topic": "QRH icing-specific procedure index (titles found)",
+  "lvo": false,
+  "text": "Icing / anti-ice related titles found in QRH Abnormal part 1: ABN-02 resets - ANTI ICE L(R) WINDSHIELD (WINDOW) (02.09A, system WHC); WING A.ICE SYS FAULT (02.73A, system WAI). ABN-10 A-ICE - Double AOA Heat Failure (10.01A). ABN-11 - BLEED 1+2 FAULT (11.01A-D: KEEP WING A.ICE OFF / AVOID ICING CONDITIONS). ABN-18 - ELEC EMER CONFIG summaries (ONLY CAPT PITOT AND AOA HEATED) and SYS REMAINING A-ICE table. ABN-19 - HIGH ENGINE VIBRATION (if icing suspected), ENG 1(2) STALL (anti-ice ON), several engine procedures with 'WING ANTI ICE .... OFF' (lines 4472-4743) and engine relight/start lines 'WING ANTI-ICE (for starter assist) .... OFF' (lines 4947, 4983). ABN-25 - COCKPIT WINDSHIELD / WINDOW ARCING, COCKPIT WINDSHIELD / WINDOW CRACKED, VOLCANIC ASH ENCOUNTER. Reset-procedure CAUTIONs (FADEC / EIU / LGCIU C/B resets, lines 2370-3033): when the C/Bs are pulled the ADIRU/ADIRS probes (AOA, static, pitot, TAT) heating starts automatically; make sure protective covers are removed and note the probes may be hot. Unreliable-airspeed type pages contain 'PROBE/WINDOW HEAT .... ON' (lines 7039, 7110, 7348, 7371).",
+  "ref": "QRH Abnormal and Emergency Procedures (part 1 of 2) - whole-file search for ICE / A-ICE / A.ICE / AOA HEAT / PITOT / PROBE",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 109,
+  "note": "Index item. The engine procedures at lines 4472-4743 and 4947-4983 and the pages at 7039-7381 were located by grep only and not read in full; their titles are not confirmed here."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 00-14 Landing capabilities (CAT 2, CAT 3 SINGLE, CAT 3 DUAL)",
+  "lvo": true,
+  "text": "LANDING CAPABILITIES (CAT 2, CAT 3 SINGLE, CAT 3 DUAL): When the landing capability of the aircraft is impacted by an inoperative item, the associated MEL operational procedure provides the maximum landing capability. The required equipment by certification for CAT 2, CAT 3 SINGLE and CAT 3 DUAL are also listed in the Flight Manual (refer to AFM/NORM-22-PA Required Equipment for CAT II and CAT III Approach and Landing) and the (QRH/OPS REQUIRED EQUIPMENT FOR CAT 2 AND CAT 3). The equipment to be operative to get CAT 2, CAT 3 SINGLE, or CAT 3 DUAL capability displayed on the FMAs are listed in the (QRH/OPS REQUIRED EQUIPMENT FOR CAT 2 AND CAT 3).",
+  "ref": "Scoot A320/A321 MEL, MEL Entries 00 - Preamble, ME-00-14 Landing Capabilities (Cat 2, Cat 3 SINGLE, CAT 3 DUAL), Ident ME-00-14-20800539.9001001 / 26 OCT 11, ME-00-14 P 1/2, 28 NOV 23",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 5568,
+  "note": "Applicable to: ALL. ME-00-14 contains NO equipment table in this MEL: P 1/2 is this explanatory text and P 2/2 is 'Intentionally left blank'. The equipment table is the QRH/OPS one (extracted above). Individual MEL OpsProcs state 'Maximum landing capability is CAT 1 / CAT 2 / CAT 3 SINGLE' (e.g. lines 46361-48482), and MEL items 22-05-03 / 31-05-03 'Approach and Landing Capabilities on the FMA' exist (lines 17479, 31043) - not in assigned scope."
+ },
+ {
+  "phase": "policy",
+  "topic": "MEL definition pointer: icing conditions",
+  "lvo": false,
+  "text": "MEL definitions: 'Icing Conditions: Refer to AFM/LIM-GEN Icing Conditions Definition.'",
+  "ref": "Scoot A320/A321 MEL, Preamble definitions (line ~4996)",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 4996,
+  "note": "Section number/page of this definition was not read. FCOM LIM-ICE_RAIN gives the operational definition extracted above."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-01-01-03 ANTI ICE WING pb-sw FAULT light",
+  "lvo": false,
+  "text": "30-01-01-03A (Anti-ice 'arrow' symbols operative on the BLEED SD page): Repair interval C, installed 1, required 0, placard Yes. (o) May be inoperative provided that the anti-ice 'arrow' symbols are operative on the BLEED SD page. 30-01-01-03B (Non ETOPS flight): C, 1/0, placard Yes. (m) May be inoperative provided that: 1) ETOPS is not conducted, and 2) The wing anti-ice control valves are deactivated in the closed position and considered inoperative (Refer to Item 30-11-01 Wing Anti-Ice Control Valve).",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-01-01-03, Ident MI-30-01-01-00007882.0001001 / 22 MAY 19, MI-30-01-01 P 1/2 to 2/2, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 29719,
+  "note": "Applicable to: ALL. 03B leads to the 30-11-01B 'no known or forecast icing conditions' restriction. Other overhead-panel lights (30-01-01-01, -02, -04; ENG pb-sw FAULT/ON lights, WING ON light) may be inoperative without icing condition."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-09-01 ANTI-ICE ENG 1(2) CTL FAULT Alert",
+  "lvo": false,
+  "text": "30-09-01A (Associated ENG 1(2) A.ICE VALVE OPEN subtitle displayed on the EWD): C, installed 2, required 0, placard No. (o) One or both may be displayed provided that: 1) The associated ENG 1(2) A.ICE VALVE OPEN subtitle is displayed on the EWD, and 2) The Flight Manual performance penalties are applied. 30-09-01B (Associated ENG 1(2) A.ICE MON FAULT subtitle displayed on the EWD): C, 2/1, placard No. One may be displayed provided that: 1) ETOPS is not conducted, and 2) The associated ENG 1(2) A.ICE MON FAULT subtitle is displayed on the EWD, and 3) The aircraft is not operated in known or forecast icing conditions along the intended route.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-09-01, Ident MI-30-09-00016092.0001001 / 22 NOV 21, MI-30-09 P 1/2, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 29872,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-11-01 Wing Anti-Ice Control Valve",
+  "lvo": false,
+  "text": "30-11-01A (Inoperative in the open position): C, installed 2, required 1, placard No. (o)(m) The RH valve may be inoperative in the open position provided that the associated ECAM procedure is applied. 30-11-01B (Inoperative in the closed position): C, 2/0, placard Yes. (m) One or both may be inoperative in the closed position provided that: 1) ETOPS is not conducted, and 2) The aircraft is not operated in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-11-01, Ident MI-30-11-00007897.0001001 / 22 MAY 19, MI-30-11 P 1/2, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 29925,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-TNB, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-11-01 Wing Anti-Ice Control Valve",
+  "lvo": false,
+  "text": "30-11-01B (Inoperative in the closed position): C, installed 2, required 0, placard Yes. (m) One or both may be inoperative in the closed position provided that: 1) ETOPS is not conducted, and 2) The aircraft is not operated in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-11-01, Ident MI-30-11-00007897.0010001 / 25 MAR 25, MI-30-11 P 1/2 to 2/2, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 29950,
+  "note": "Applicable to: 9V-TNA, 9V-TNC, 9V-TND. No 30-11-01A (open position) dispatch option is shown for these three aircraft."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-11-01 Wing Anti-Ice Control Valve",
+  "lvo": false,
+  "text": "30-11-01A (Inoperative in the open position): C, 2/1, placard No. (o)(m) The RH valve may be inoperative in the open position provided that the associated ECAM procedure is applied. 30-11-01B (Inoperative in the closed position): C, 2/0, placard Yes. (o)(m) One or both may be inoperative in the closed position provided that: 1) ETOPS is not conducted, and 2) The aircraft is not operated in known or forecast icing conditions. OpsProc 30-11-01B (FOR APPROACH AND LANDING): In the case of inadvertent icing conditions and if severe ice accretion: Refer to FCOM/PRO-ABN-W_A_ICE WING A.ICE SYS FAULT - FWSPAGE.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-11-01, Ident MI-30-11-00007897.0004001 / 22 JUL 24, MI-30-11 P 2/2, 19 AUG 26; OpsProc MO-30-11-00023123.0002001 / 22 JUL 24, MO-30-11 P 5/6, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 29978,
+  "note": "Applicable to: 9V-NCN, 9V-NCO, 9V-NCP, 9V-TNM, 9V-TNN, 9V-TNO. OpsProc at line 52831. Similar 'inadvertent icing conditions and if severe ice accretion' text also at lines 57550 and 58706 (not read)."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-21-01 Engine Anti-Ice Valve",
+  "lvo": false,
+  "text": "30-21-01A (Inoperative in the closed position): C, installed 2, required 1, placard Yes. (m) One may be inoperative in the closed position provided that: 1) ETOPS is not conducted, and 2) The aircraft is not operated in known or forecast icing conditions. 30-21-01C (Inoperative in the open position): C, 2/0, placard Yes. (o)(m) One or both may be inoperative in the open position provided that: 1) The Flight Manual performance penalties are applied, and 2) The OAT is below ISA+35 °C.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-21-01, Ident MI-30-21-00007898.0002001 / 22 NOV 21, MI-30-21 P 1/2, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30014,
+  "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-21-01 Engine Anti-Ice Valve",
+  "lvo": false,
+  "text": "30-21-01A (One or two inoperative in the closed position on the same engine): C, installed 4, required 2, placard Yes. (o) One or two PRSOVs on the same engine may be inoperative in the closed position provided that: 1) ETOPS is not conducted, and 2) The aircraft is not operated in known or forecast icing conditions along the intended route. 30-21-01B (One deactivated in the open position per engine): C, 4/2, placard No. (m) One PRSOV per engine may be inoperative provided that it is deactivated in the open position.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-21-01, Ident MI-30-21-00007898.0006001 / 19 NOV 19, MI-30-21 P 2/2, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30050,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-01 Probe Heat Computer (PHC)",
+  "lvo": false,
+  "text": "30-31-01A (Associated probe heating operative): C, installed 3, required 2, placard No. (o)(m) One may be inoperative provided that the associated probe heating is checked operative before each flight. 30-31-01B (F/O PHC inoperative): C, 3/2. (o)(m) The F/O PHC may be inoperative provided that the ADRs, heaters and failure alerts associated with the operative computers are checked operative every day. 30-31-01C (STBY PHC inoperative): C, 3/2, placard No. (o)(m) The STBY PHC may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the operative computers are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions, and 3) The OAT at the departure airport is above 5 °C when the taxiway or the runway are contaminated with water or slush.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-01, Ident MI-30-31-00007899.0001001 / 22 MAY 19, MI-30-31 P 1/10 to 2/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30088,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-01 Probe Heat Computer (PHC)",
+  "lvo": false,
+  "text": "30-31-01A (Associated probe heating operative): C, 3/2, placard No. (o)(m) One may be inoperative provided that the associated probe heating is checked operative before each flight. 30-31-01B (F/O PHC inoperative): C, 3/2. (o)(m) The F/O PHC may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the operative computers are checked operative every day, and 2) The Flight Lock Actuators are considered inoperative in the unlocked position on all cabin overwing exits (Refer to Item 52-10-09 Flight Lock Actuator). 30-31-01C (STBY PHC inoperative): C, 3/2, placard No. (o)(m) The STBY PHC may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the operative computers are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions, and 3) The OAT at the departure airport is above 5 °C when the taxiway or the runway are contaminated with water or slush.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-01, Ident MI-30-31-00007899.0003001 / 07 OCT 25, MI-30-31 P 2/10 to 3/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30142,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-02 Pitot Heater",
+  "lvo": false,
+  "text": "30-31-02A (F/O pitot heater inoperative): C, installed 3, required 2, placard No. (o)(m) The F/O pitot heater may be inoperative provided that the ADRs, heaters and failure alerts associated with the CAPT and the STBY probes (pitot, static, AOA, TAT) are checked operative every day. 30-31-02B (CAPT pitot heater inoperative): C, 3/2, placard No. (m) The CAPT pitot heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the F/O and the STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions. 30-31-02C (STBY pitot heater inoperative): C, 3/2, placard No. (m) The STBY pitot heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and the F/O probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-02, Ident MI-30-31-00007900.0001001 / 22 MAY 19, MI-30-31 P 3/10 to 4/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30199,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-02 Pitot Heater",
+  "lvo": false,
+  "text": "30-31-02A (F/O pitot heater inoperative): C, 3/2, placard No. (o)(m) The F/O pitot heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The Flight Lock Actuators are considered inoperative in the unlocked position on all cabin overwing exits (Refer to Item 52-10-09 Flight Lock Actuator). 30-31-02B (CAPT pitot heater inoperative): C, 3/2, placard No. (m) The CAPT pitot heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the F/O and the STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions. 30-31-02C (STBY pitot heater inoperative): C, 3/2, placard No. (m) The STBY pitot heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and the F/O probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-02, Ident MI-30-31-00007900.0002001 / 07 OCT 25, MI-30-31 P 5/10 to 6/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30261,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-03 Static Ports Heater",
+  "lvo": false,
+  "text": "30-31-03A (One STBY static port heater inoperative): C, installed 6, required 5, placard No. One STBY static ports heater may be inoperative. 30-31-03B (Both STBY static port heater inoperative): C, 6/4. (m) Both STBY static ports heaters may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and the F/O probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The OAT at the departure airport is above 5 °C when the runway is contaminated with water or slush. 30-31-03C (One or both F/O static port heater inoperative): C, 6/4. (o)(m) One or both F/O static ports heaters may be inoperative provided that the ADRs, heaters and failure alerts associated with the CAPT and the STBY probes (pitot, static, AOA, TAT) are checked operative every day. 30-31-03D (One or both CAPT static port heater inoperative): C, 6/4. (o)(m) One or both CAPT static ports heaters may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the F/O and the STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The OAT at the departure airport is above 5 °C when the runway is contaminated with water or slush.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-03, Ident MI-30-31-00007901.0001001 / 22 MAY 19, MI-30-31 P 6/10 to 7/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30315,
+  "note": "Applicable to: 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO, 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-03 Static Ports Heater",
+  "lvo": false,
+  "text": "30-31-03A (One STBY static port heater inoperative): C, installed 6, required 5, placard No. One STBY static ports heater may be inoperative. 30-31-03B (Both STBY static port heater inoperative): C, 6/4. (m) Both STBY static ports heaters may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and the F/O probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The OAT at the departure airport is above 5 °C when the runway is contaminated with water or slush. 30-31-03C (One or both F/O static port heater inoperative): C, 6/4. (o)(m) One or both F/O static ports heater may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the CAPT and STBY probes (pitot, static AOA, TAT) are checked operative every day, and 2) The Flight Lock Actuators are considered inoperative in the unlocked position on all cabin overwing exits (Refer to Item 52-10-09 Flight Lock Actuator). 30-31-03D (One or both CAPT static port heater inoperative): C, 6/4. (o)(m) One or both CAPT static ports heaters may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the F/O and the STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The OAT at the departure airport is above 5 °C when the runway is contaminated with water or slush.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-03, Ident MI-30-31-00007901.0002001 / 07 OCT 25, MI-30-31 P 7/10 to 9/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30375,
+  "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-NCP"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-04 Angle of Attack (AOA) Probes Heating",
+  "lvo": false,
+  "text": "30-31-04A (F/O AOA inoperative): C, installed 3, required 2, placard No. (o)(m) The F/O AOA probes heating may be inoperative provided that the ADRs, heaters and failure alerts associated with the CAPT and the STBY probes (pitot, static, AOA, TAT) are checked operative every day. 30-31-04B (STBY AOA inoperative): C, 3/2. (o)(m) The STBY AOA probes heating may be inoperative provided that the ADRs, heaters and failure alerts associated with the CAPT and the F/O probes (pitot, static, AOA, TAT) are checked operative every day. 30-31-04C (CAPT AOA inoperative): C, 3/2. (o)(m) The CAPT AOA probes heating may be inoperative provided that: 1) The ADRs, heaters and failure alerts associated with the F/O and the STBY probes (pitot, static, AOA, TAT) are checked operative every day, and 2) The aircraft is not operated in visible moisture or in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-04, Ident MI-30-31-00007902.0001001 / 22 MAY 19, MI-30-31 P 9/10 to 10/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30451,
+  "note": "Applicable to: ALL. Related MEL OpsProc text (24-09-01A, lines 48051-48058): if ANTI ICE F/O AOA or ANTI ICE F/O PROBES alert is displayed and icing conditions cannot be avoided: ADR 2 pb-sw OFF, AIR DATA sw F/O 3 (Note: if ADR 2 pb-sw is set to OFF, takeoff in CONF 1+F is not permitted); if ANTI ICE STBY AOA or ANTI ICE STBY PROBES alert and icing conditions cannot be avoided: ADR 3 pb-sw OFF. The 30-31-04 OpsProcs themselves (lines ~52951-53122, 'If icing conditions are encountered...') were not read."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-31-05 TAT Probes Heating",
+  "lvo": false,
+  "text": "30-31-05A (One inoperative): C, installed 2, required 1, placard No. One may be inoperative. 30-31-05B (Both inoperative): C, 2/0, placard No. Both may be inoperative provided that the aircraft is not operated in visible moisture or in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-31-05, Ident MI-30-31-00007903.0001001 / 22 MAY 19, MI-30-31 P 10/10, 19 AUG 26",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30502,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-42-01 Window Heat Computer",
+  "lvo": false,
+  "text": "30-42-01A: C, installed 2, required 1, placard No. (o)(m) One may be inoperative provided that: 1) The aircraft is not operated in known or forecast icing conditions, and 2) All heaters and failure alerts on the front and sliding windows associated with the operative computer are checked operative every day.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-42-01, Ident MI-30-42-00007912.0001001 / 22 MAY 19, MI-30-42 P 1/2, 18 NOV 20",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30530,
+  "note": "Applicable to: ALL. LVO link: QRH required equipment for CAT 2/3 lists WINDSHIELD HEAT (L or R windshield) '1 for PF'."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-42-02 Fixed Lateral Window and Sliding Window Heating",
+  "lvo": false,
+  "text": "30-42-02A: C, installed 4, required 0, placard No. One or more may be inoperative.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-42-02, Ident MI-30-42-00007913.0001001 / 22 MAR 10, MI-30-42 P 1/2, 18 NOV 20",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30546,
+  "note": "Applicable to: ALL. No icing condition attached."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-42-03 Windshield Heating",
+  "lvo": false,
+  "text": "30-42-03A (No icing conditions): C, installed 2, required 1, placard No. (o) One may be inoperative provided that the aircraft is not operated in known or forecast icing conditions, along the intended route. 30-42-03B (For SGS Windshield: ISB (ref. 56-1022 or 56-1023) findings - Degradation out of allowance): C, 2/1, placard No. One may be degraded beyond the passed criteria of the ISB (ref. 56-1022 for CEO or 56-1023 for NEO) provided that the operating altitude is limited to FL230.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-42-03, Ident MI-30-42-00007915.0001001 / 17 NOV 20, MI-30-42 P 1/2 to 2/2, 18 NOV 20",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30556,
+  "note": "Applicable to: ALL. LVO link: QRH required equipment for CAT 2/3 lists WINDSHIELD HEAT (L or R windshield) '1 for PF'; OpsProc 30-42-03A (line ~53194) not read."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-42-04 PROBES/WINDOW HEAT pb-sw AUTO Control",
+  "lvo": false,
+  "text": "30-42-04A: C, installed 1, required 0, placard Yes. Automatic control may be inoperative provided that the PROBES/WINDOW HEAT system is manually selected.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-42-04, Ident MI-30-42-00007918.0001001 / 22 MAR 10, MI-30-42 P 2/2, 18 NOV 20",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30591,
+  "note": "Applicable to: ALL. 30-42-05 PROBES/WINDOW HEAT pb-sw ON light: C, 1/0, may be inoperative."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-45-01 Windshield Wiper",
+  "lvo": true,
+  "text": "30-45-01A (One inoperative on the PM side): repair interval A, installed 2, required 1, placard Yes. One may be inoperative on the PM side for three flights. 30-45-01B (One or both inoperative): C, 2/0, placard Yes. (o) One or both may be inoperative provided that: 1) The aircraft is not operated in precipitation within departure and arrival areas, and 2) The approach minima do not require their use. 30-45-01C (One or both continuously running): C, 2/0. (o) One or both may be inoperative provided that: 1) The affected wiper is deactivated, and 2) The aircraft is not operated in precipitation within departure and arrival areas, and 3) The approach minima do not require their use. 30-45-01D (Rain repellent system operative): C, 2/1, placard Yes. One may be inoperative provided that the associated rain repellent system is installed and operative.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-45-01, Ident MI-30-45-00007927.0001001 / 22 MAY 19, MI-30-45 P 1/4 to 2/4, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30623,
+  "note": "Applicable to: ALL. LVO link ('approach minima do not require their use'): QRH required equipment for CAT 2/3 lists WINDSHIELD WIPERS OR RAIN REPELLENT (if activated) '1 for PF'. Related: 30-01-02-01 Wiper High Speed Function - may be inoperative provided the associated low speed function is operative; 30-01-02-02 Wiper Low Speed Function - one or both may be inoperative; 30-45-03 Rain Repellent System - repair interval D, 2/0, one or both may be inoperative."
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-71-01 Waste Water Drain Mast Heating System",
+  "lvo": false,
+  "text": "30-71-01A: C, installed 2, required 0, placard No. (m) One or both may be inoperative provided that: 1) The associated galleys and lavatories are not used, and 2) The associated lavatory water supplies are closed.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-71-01, Ident MI-30-71-00007934.0001001 / 22 MAY 19, MI-30-71 P 1/2, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30743,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL 30-81-02 External Visual Icing Indicator / 30-81-03 Lighting of External Visual Icing Indicator",
+  "lvo": false,
+  "text": "30-81-02A External Visual Icing Indicator: Refer to AFM/MCDL-30-01 Icing Indicator (no repair interval / numbers given). 30-81-03A Lighting of External Visual Icing Indicator: repair interval D, installed 1, required 0, placard No. (o) May be inoperative. OpsProc 30-81-03A (IN FLIGHT): If icing conditions are expected during night operations: Refer to AFM/LIM-70 Operations in Icing Conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 30 - Ice and Rain Protection, 30-81-02 (Ident MI-30-81-00008017.0001001 / 22 MAR 10) and 30-81-03 (Ident MI-30-81-00008018.0001001 / 22 MAR 10), MI-30-81 P 1/2, 04 SEP 19; OpsProc MO-30-81-00009062.0001001 / 11 MAR 10, MO-30-81 P 1/2, 04 SEP 19",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 30784,
+  "note": "Applicable to: ALL"
+ },
+ {
+  "phase": "planning",
+  "topic": "MEL non-ATA 30 items with a 'no known or forecast icing conditions' dispatch condition",
+  "lvo": false,
+  "text": "Other MEL items found carrying an icing dispatch condition: 36-09-01B and 36-09-01C AIR APU BLEED LEAK Alert (condition 8: The aircraft is not operated in known or forecast icing conditions along the intended route; with ENG 1 BLEED pb-sw OFF, PACK 1 pb-sw OFF, X BLEED selector SHUT, APU BLEED pb-sw OFF; 01C also limits altitude to 31 500 ft (9 600 m)). 36-22-03B and 36-22-03C APU Leak Detection Loop (condition 7: not operated in known or forecast icing conditions along the intended route). 36-11-08F 'BMC 1 inoperative with no icing conditions' (conditions visible: ETOPS not conducted; APU leak detection loop considered inoperative, refer to Item 36-22-03B/C/D). 56-10-01A/B/C/D Front Windshield (external ply cracked / burn spots in bus bar area): associated windshield heating is deactivated, and the aircraft is not operated in known or forecast icing conditions.",
+  "ref": "Scoot A320/A321 MEL, MEL Items 36-09 (MI-36-09 P 1/4, 02 JUL 24), 36-11-08F (line ~38582), 36-22 (MI-36-22 P 2/4, 19 AUG 26), 56-10-01 (MI-56-10 P 1/4, 02 JUL 24)",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 38153,
+  "note": "Outside the assigned ATA 30 list; located by grep for 'icing conditions' and summarised only. 36-11-08F conditions continue on a following page that was not read. Applicability lines for these items were not read."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Fleet-list mismatch between documents: FCOM LIM applicability groups include 9V-TNN and 9V-TNO; the QRH applicability lists (required equipment table, WING A.ICE SYS FAULT, HIGH ENGINE VIBRATION, ELEC EMER CONFIG) stop at 9V-TNM and never list 9V-TNN / 9V-TNO; the MEL additionally lists 9V-NCP, which appears in neither the FCOM LIM nor the QRH lists read. For 9V-TNN, 9V-TNO and 9V-NCP the applicable QRH variant cannot be determined from the assigned text.",
+  "ref": "FCOM LIM (26 AUG 26) vs QRH (26 MAY 26 / 18 FEB 26) vs MEL (19 AUG 26) applicability lines",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1000,
+  "note": "Likely a revision-date difference between the documents, not a content conflict; flag to the captain."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Section-title inconsistency: LIM-AG-OPS Tailwind Landing note refers to 'LIM-AFS-20 Maximum Wind Conditions for ILS/MLS (If Installed) CAT II or CAT III and for GLS (If Installed) CAT I or CAT II', whereas the LIM-AFS-20 section in this extract is titled '...AND FOR GLS CAT I' (no 'or CAT II').",
+  "ref": "FCOM LIM-AG-OPS-ARPT_WIND-00020159.0003001 (line 199) vs LIM-AFS-20 section G title (lines 638, 1039)",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 199,
+  "note": "Title wording only; no numeric conflict."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Not a conflict but an easy trap - autoland wind limits differ by airframe: 9V-NC* group: headwind 15 kt / tailwind 10 kt / crosswind 10 kt; 9V-TR* group: 30 / 10 / 20 kt; 9V-TN* group: 30 / 10 / 20 kt (15 kt crosswind for automatic rollout with OEI). Likewise CAT III DUAL: 'CAT III with DH: minimum DH 25 ft' is shown only for 9V-TR*; engine-out CAT II/III fail-passive autoland is CONF FULL only for 9V-TR* but CONF 3 and FULL for 9V-NC*/9V-TN*; AP 'all other phases' minimum is 900 ft AGL for 9V-NC* vs 500 ft AGL for others.",
+  "ref": "FCOM LIM-AFS-10 / LIM-AFS-20, 26 AUG 26",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 1039,
+  "note": "Airframe variation summary; registrations as in the individual items. The source text does not label these groups as CEO/NEO/A321 or by engine type."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "QRH required-equipment footnote (3) differs between the two airframe versions: '(GEN 1 or GEN 2 or APU GEN)' for 9V-NC* and 9V-TNE to TNM, versus '(GEN 1 or GEN 2)' for 9V-TNA to TND and 9V-TR*. Table rows are otherwise identical in the extract.",
+  "ref": "QRH OPS-00010998.0008001 vs OPS-00010998.0003001 / 16 MAY 25, pages OPS.08B and OPS.08D",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1145,
+  "note": "Airframe variation, not an error."
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH Normal Checklist 'Consider COLD WEATHER' (Securing the Aircraft) and 'Consider HEAVY RAIN' (Parking): the cold weather / heavy rain procedures themselves are not in the assigned QRH file (expected in FCOM PRO-NOR-SUP Adverse Weather or company manuals).",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "QRH Normal procedures, operational data, OEBs, normal checklist.txt",
+  "line": 1618
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM LIM-AG-OPS Environmental Envelope figures (three airframe versions), FCOM LIM-APU Operational Envelope figures, and FCOM LIM-ENG Crosswind Operation on Ground takeoff envelope figure are graphics missing from the text extract - read from the FCOM PDF (pdf-p.5047-5049, 5100-5101, 5121).",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 118
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "MEL ME-00-14 refers to AFM/NORM-22-PA 'Required Equipment for CAT II and CAT III Approach and Landing' (AFM not provided) and to QRH/OPS REQUIRED EQUIPMENT FOR CAT 2 AND CAT 3 (extracted).",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 5575
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "MEL definitions refer to AFM/LIM-GEN 'Icing Conditions Definition'; MEL OpsProc 30-81-03A refers to AFM/LIM-70 'Operations in Icing Conditions'; MEL 30-81-02A refers to AFM/MCDL-30-01 'Icing Indicator' (AFM not provided).",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 4996
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "MEL OpsProc 30-11-01B refers to FCOM/PRO-ABN-W_A_ICE 'WING A.ICE SYS FAULT' (FCOM abnormal procedures, not assigned) for inadvertent icing with severe ice accretion.",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 52839
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "MEL OpsProcs referenced but not read: 30-01-01-03A, 30-09-01A, 30-11-01A, 30-21-01A, 30-21-01C, 30-31-01A/B/C, 30-31-02A, 30-31-03C/D, 30-31-04A/B/C (contain 'If icing conditions are encountered...' actions, lines ~52951-53122), 30-42-01A, 30-42-03A, 30-45-01B/C; plus repeated notes 'The flight crew should take into account the severity of forecast icing conditions. The wing anti-ice...' / '...At low power...' at lines 57572-58368 (outside the assigned ranges). Also MEL items 22-05-03 / 31-05-03 and OpsProc 22-05-03A 'Approach and Landing Capabilities on the FMA'.",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "ScootA320A321 MEL 19AUG26.txt",
+  "line": 52951
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH abnormal summaries: 'For Landing Performance assessment, use the performance application of the EFB' and 'Refer to OPS Use of Fuel Penalty Factor Tables' - icing/contaminated landing-distance and VAPP increments are not in the assigned QRH text.",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 3948
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH ABN-02 reset table refers to full reset procedures by system code ('WHC', 'WAI', 'FAC'); BLEED 1+2 FAULT and Red OEB62 refer to the ECAM procedures 'AIR ENG 1+2 BLEED FAULT' and 'CAB PR EXCESS CAB ALT' (FCOM PRO-ABN, not assigned). QRH Abnormal part 2 of 2 was not assigned.",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "QRH Abnormal and emergency procedures (part 1 of 2).txt",
+  "line": 587
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM LIM cross-references: LIM-AG-SPD (wipers 230 kt, window open 200 kt - read), 'Refer to Guidance Modes per Approach Types', Airbus Airworthiness Compliance Document (ACD) for RNP AR - outside scope.",
+  "ref": "Cross-reference to material outside the assigned text",
+  "file": "FCOM LIM Limitations.txt",
+  "line": 878
+ }
+]

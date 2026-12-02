@@ -1,0 +1,1237 @@
+[
+ {
+  "phase": "other",
+  "topic": "List of [SUP] adverse weather procedures",
+  "lvo": false,
+  "text": "SUPPLEMENTARY PROCEDURES MENU - ADVERSE WEATHER: [SUP] AIRFRAME DEICING/ANTI-ICING PROCEDURE ON GROUND; [SUP] GROUND OPERATIONS IN COLD WEATHER CONDITIONS; [SUP] GROUND OPERATION IN HEAVY RAIN; [SUP] ENGINE OPERATIONS ON GROUND IN ICING CONDITIONS; [SUP] MINIMUM SPEED WITH ICE ACCRETION; [SUP] OPERATIONS ON CONTAMINATED AIRPORTS; [SUP] OPERATIONS WITH VOLCANIC ASH, SAND OR DUST; [SUP] SECURING THE AIRCRAFT FOR COLD SOAK; [SUP] FOR DRAINING WATER PROCEDURE; [SUP] WATER SYSTEM DRAINING.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-SUP Supplementary Procedures Menu - Adverse Weather, Ident. PRO-NOR-SUP-SUP-SUP-00-00020244.0001001 / 04 MAY 23, P 1/2, pdf-p.4761",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 16,
+  "note": "Applicable to: ALL. Menu title reads 'GROUND OPERATION IN HEAVY RAIN' while the procedure title (line 466) reads 'GROUND OPERATIONS IN HEAVY RAIN'."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - captain's responsibility",
+  "lvo": false,
+  "text": "In all situations, it is the captain's responsibility to decide if the ground crew must deice/anti-ice the aircraft, and/or if additional deicing/anti-icing treatment are required.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 97,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - CAUTION (ground air, repeated anti-icing)",
+  "lvo": false,
+  "text": "CAUTION: - Make sure that the low or high-pressure ground connectors do not supply any external air to the aircraft. - If it is necessary for the ground crew to repeatedly anti-ice the aircraft, they must deice the surfaces with a hot fluid mixture before applying a new layer of anti-icing fluid.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 99,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - communication with ground crew",
+  "lvo": false,
+  "text": "COMMUNICATION WITH GROUND CREW .... ESTABLISH. Establish communication with the crew that will apply the procedure.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 104,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - fluid type",
+  "lvo": false,
+  "text": "DEICING/ANTI-ICING FLUIDS TYPE .... CHECK APPROPRIATE. Check that the ground crew uses the correct deicing/anti-icing fluids, in accordance with the applicable operator requirements and AMM.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 106,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - engine start prohibition",
+  "lvo": false,
+  "text": "DO NOT START THE ENGINES DURING FLUID SPRAYING. Engines and APU can be either stopped or running during deicing/anti-icing.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 109,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - CAUTION (ingestion, flight controls, symmetry)",
+  "lvo": false,
+  "text": "CAUTION: - The ground crew should take care when spraying deicing fluid, and make sure that the engines and APU do not ingest any fluid. - Do not move flaps, slats, ailerons, spoilers or elevators if they are not free of ice. - Always ensure that both left and right side of the aircraft receive the same complete and symmetrical deicing/anti-icing treatment.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 112,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - Note: local frost deicing",
+  "lvo": false,
+  "text": "Note: In case of frost formation on one or several areas of the wing, the Captain can request a local deicing application only on the affected areas. The Captain shall take care that both wings receive the same symmetrical treatment, even if frost formation does not affect both wing symmetrically. For more information, refer to AMM.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 118,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - CABIN PRESS MODE SEL",
+  "lvo": false,
+  "text": "CABIN PRESS MODE SEL .... CHECK AUTO",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 122,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - ENG BLEED OFF (all except 9V-TNA)",
+  "lvo": false,
+  "text": "ENG 1 BLEED .... OFF. ENG 2 BLEED .... OFF.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25, P 1/32, pdf-p.4763",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 123,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV. No bleed-fault note in this variant."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - ENG BLEED OFF (9V-TNA)",
+  "lvo": false,
+  "text": "ENG 1 BLEED .... OFF. ENG 2 BLEED .... OFF. Note: If both engines are running, the AIR ENG 1+2 BLEED FAULT alert triggers when both ENG BLEED pb-sw are set to OFF. If this occurs, disregard this alert.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0003001 / 06 NOV 25, P 3/32, pdf-p.4765",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 175,
+  "note": "Applicable to: 9V-TNA only. This note is the only difference from the .0001001 variant."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - APU BLEED",
+  "lvo": false,
+  "text": "APU BLEED .... OFF",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 125,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - DITCHING pb-sw ON",
+  "lvo": false,
+  "text": "DITCHING pb-sw .... ON. On the CABIN PRESS panel, check that the ON light on the DITCHING pb-sw comes on. Outflow valve, pack valves, and avionic ventilation inlet and extract valves close. This prevents deicing/anti-icing fluid from entering the aircraft. Avionic ventilation is in a closed circuit with both fans running. In view of the low OAT, there is no time limit for this configuration.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 128,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - Notes after DITCHING ON",
+  "lvo": false,
+  "text": "Note: 1. If the DITCHING pb-sw is left on after the completion of the fluid spraying, it will lead to lack of pressurization in flight, and ultimately trigger the CAB PR EXCESS CAB ALT alert. 2. If the VENT AVNCS SYS FAULT alert appears, reset the AEVC circuit breaker at the end of the aircraft deicing/anti-icing procedure (Refer to QRH/ABN-02 VENT AVNCS SYS FAULT). 3. For passenger comfort reason, it is not recommended to operate on ground with both PACKS set to OFF for more than 20 min.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 133,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - thrust levers",
+  "lvo": false,
+  "text": "THRUST LEVERS .... CHECK IDLE",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 141,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "Before fluid spraying - inform ground crew",
+  "lvo": false,
+  "text": "“AIRCRAFT PREPARED FOR SPRAYING” .... INFORM GROUND CREW",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. PRO-NOR-SUP-ADVWXR-A-00020694.0001001 / 06 NOV 25 (P 1/32 to 2/32, pdf-p.4763-4764) and Ident. ...00020694.0003001 / 06 NOV 25 for 9V-TNA (P 2/32 to 3/32, pdf-p.4764-4765)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 142,
+  "note": "Two variants of BEFORE FLUID SPRAYING exist: .0001001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO, 9V-TRO, TRP, TRS, TRT, TRU, TRV; .0003001 applicable to 9V-TNA. This step is word-for-word identical in both. The only difference between the variants is the extra AIR ENG 1+2 BLEED FAULT note in the 9V-TNA variant (see separate item)."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - pitots and statics",
+  "lvo": false,
+  "text": "PITOTS and STATICS (ground crew) .... CHECK",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 201,
+  "note": "Applicable to: ALL. The extract has no separate 'during fluid spraying' section: the procedure consists of BEFORE FLUID SPRAYING and UPON COMPLETION OF THE SPRAYING OPERATION; the during-spraying rules (do not start engines, do not move controls not free of ice) sit in BEFORE FLUID SPRAYING."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - CAUTION: ice below windshield / probes",
+  "lvo": false,
+  "text": "CAUTION: When the OAT is low (below -5 °C) during snow/freezing rain precipitations, melted snow or raindrops may drip from the cockpit windshields and freeze on the fuselage below. This could create ice build up on the forward fuselage that could possibly disturb the airflow around the static/pitot/angle-of-attack probes, and result in unreliable air data measurements during takeoff. Therefore, during taxi out before takeoff, beware of this possible build up of ice. The area around static/pitot/angle-of-attack probes must be free of ice/snow before starting takeoff.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 202,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - ground equipment",
+  "lvo": false,
+  "text": "GROUND EQUIPMENT .... REMOVE",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 209,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - deicing/anti-icing report (anti-icing code)",
+  "lvo": false,
+  "text": "DEICING/ANTI-ICING REPORT .... RECEIVED. The information from ground personnel, who performed the deicing/anti-icing and post-application check, must include (ANTI-ICING CODE): • The type of fluid used • The ratio of fluid to water (e.g. 75/25) • The time of the holdover beginning • The result of the post application check: \"Aircraft critical parts are clean\".",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 210,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - DITCHING pb-sw OFF",
+  "lvo": false,
+  "text": "DITCHING pb-sw .... OFF. On the CABIN PRESS panel, check that the ON light on the DITCHING pb-sw goes off. Note: If the DITCHING pb-sw is left on after the completion of the fluid spraying, it will lead to lack of pressurization in flight, and ultimately trigger the CAB PR EXCESS CAB ALT alert.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 217,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - outflow valve",
+  "lvo": false,
+  "text": "OUTFLOW VALVE .... CHECK OPEN. On the ECAM PRESS page, confirm that the outflow valve indication reaches the open green position to avoid any unexpected aircraft pressurization.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 222,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - ENG BLEED ON (1 min)",
+  "lvo": false,
+  "text": "At least 1 minute after completion of spraying operations: ENG 1 BLEED .... ON. ENG 2 BLEED .... ON.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 4/32, pdf-p.4766",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 226,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - APU BLEED (5 min)",
+  "lvo": false,
+  "text": "At least 5 minutes after completion of spraying operation: APU BLEED .... AS RQRD. Note: There is a risk of de-icing fluid ingestion by the APU air intake, resulting in specific odors, or smoke warnings. Therefore: - Keep the APU running with the APU BLEED OFF for 5 min after spraying completion before setting the APU BLEED to ON (if required), - Consider APU BLEED OFF for takeoff.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 231,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "deice",
+  "topic": "After spraying - resume normal procedure; inspection before holdover expiry",
+  "lvo": false,
+  "text": "NORMAL PROCEDURE .... RESUME. Apply appropriate normal procedures. Pay special attention to the flight control check. In freezing precipitation, perform the appropriate checks to evaluate aircraft icing. Base the decision on whether to takeoff, or to re-protect the aircraft, on the amount of ice that has built up on the critical surfaces since the last deicing/anti-icing, as revealed by a personal inspection from the inside and outside of the aircraft. Make this inspection before the holdover time expires, or just before takeoff.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Upon Completion of the Spraying Operation, Ident. PRO-NOR-SUP-ADVWXR-A-00002311.0001001 / 06 NOV 25, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 239,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Cold weather ground ops - General",
+  "lvo": false,
+  "text": "GENERAL: For ground operations on contaminated runways, Refer to EFB-TOF-30-30 Descriptions and Refer to PRO-NOR-SUP-ADVWXR General. The following procedures supplement the normal operating procedures.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - General, Ident. PRO-NOR-SUP-ADVWXR-B-00020703.0001001 / 17 NOV 20, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 250,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Safety exterior inspection - protective covers",
+  "lvo": false,
+  "text": "PROTECTIVE COVERS .... REMOVED",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Safety Exterior Inspection, Ident. PRO-NOR-SUP-ADVWXR-B-00020698.0001001 / 13 DEC 17, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 258,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Safety exterior inspection - APU intake",
+  "lvo": false,
+  "text": "APU INTAKE .... CHECK FREE OF SNOW AND ICE",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Safety Exterior Inspection, Ident. PRO-NOR-SUP-ADVWXR-B-00020698.0001001 / 13 DEC 17, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 259,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Safety exterior inspection - packs inlet/outlet doors",
+  "lvo": false,
+  "text": "PACKS INLET/OUTLET DOORS .... CHECK FREE OF SNOW AND ICE",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Safety Exterior Inspection, Ident. PRO-NOR-SUP-ADVWXR-B-00020698.0001001 / 13 DEC 17, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 260,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Safety exterior inspection - outflow valves",
+  "lvo": false,
+  "text": "OUTFLOW VALVES .... CHECK FREE OF SNOW AND ICE",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Safety Exterior Inspection, Ident. PRO-NOR-SUP-ADVWXR-B-00020698.0001001 / 13 DEC 17, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 261,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Safety exterior inspection - deice if necessary",
+  "lvo": false,
+  "text": "ABOVE ITEMS .... DEICE IF NECESSARY",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Safety Exterior Inspection, Ident. PRO-NOR-SUP-ADVWXR-B-00020698.0001001 / 13 DEC 17, P 5/32, pdf-p.4767",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 262,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Preliminary cockpit preparation - SOP completed, APU/ground power, cold cockpit DUs",
+  "lvo": false,
+  "text": "PRELIMINARY COCKPIT PREPARATION - SOP .... COMPLETED. APU is started and the air conditioning is on. Note: - Ground power should be used to start the APU if the OAT is -15 °C (5 °F) or below. - With cockpit temperatures below -15 °C (5 °F), the display units may not be available.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Preliminary Cockpit Preparation, Ident. PRO-NOR-SUP-ADVWXR-B-00020699.0001001 / 21 MAR 17, P 5/32 to 6/32, pdf-p.4767-4768",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 267,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Avionics bay cold soaked - IRS alignment",
+  "lvo": false,
+  "text": "If the avionics bay is cold soaked (the aircraft was parked without electrical ground supply or without air conditioning): IRS .... INITIATE ALIGNMENT. For temperatures at or below -15 °C (5 °F) in the avionics bay, the IRS alignment requires 15 min.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Preliminary Cockpit Preparation, Ident. PRO-NOR-SUP-ADVWXR-B-00020699.0001001 / 21 MAR 17, P 5/32 to 6/32, pdf-p.4767-4768",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 275,
+  "note": "Applicable to: ALL. The extract's indentation does not show unambiguously whether the following steps (windshield, probe covers, PROBE/WINDOW HEAT) are inside the 'avionics bay cold soaked' condition or unconditional; verify layout against PDF."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Windshield and upper cockpit fuselage - ice/snow removed",
+  "lvo": false,
+  "text": "WINDSHIELD AND UPPER COCKPIT FUSELAGE .... ICE/SNOW REMOVED. CAUTION: With ice or snow accumulated on the windshield and/or the upper cockpit fuselage, and if the PROBE/WINDOW HEAT is on, melted ice or snow running down from these areas could re-freeze on the fuselage area below, if the temperature is very low. This could create ice build-up on the forward fuselage that could possibly disturb the airflow around the static/pitot/angle-of-attack probes.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Preliminary Cockpit Preparation, Ident. PRO-NOR-SUP-ADVWXR-B-00020699.0001001 / 21 MAR 17, P 5/32 to 6/32, pdf-p.4767-4768",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 282,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Probe covers removed",
+  "lvo": false,
+  "text": "PROBE COVERS .... CHECK REMOVED. Ensure that the probe covers are removed in order to prevent the covers from melting.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Preliminary Cockpit Preparation, Ident. PRO-NOR-SUP-ADVWXR-B-00020699.0001001 / 21 MAR 17, P 5/32 to 6/32, pdf-p.4767-4768",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 289,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "PROBE/WINDOW HEAT ON",
+  "lvo": false,
+  "text": "PROBE/WINDOW HEAT .... ON",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Preliminary Cockpit Preparation, Ident. PRO-NOR-SUP-ADVWXR-B-00020699.0001001 / 21 MAR 17, P 5/32 to 6/32, pdf-p.4767-4768",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 292,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - surfaces; hoarfrost and underwing frost allowance",
+  "lvo": false,
+  "text": "SURFACES .... CHECK FREE OF FROST, ICE AND SNOW. Check critical surfaces: leading edges, upper wing surfaces, vertical and horizontal stabilizers, all control surfaces, slats and flaps. Note: Thin hoarfrost is acceptable on the upper surface of the fuselage. Refer to LIM-ICE_RAIN Definition of Thin Hoarfrost. On the underside of the wing tank areas, a maximum layer of 3 mm (0.125 in) of frost is acceptable.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 297,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - landing gear",
+  "lvo": false,
+  "text": "LANDING GEAR .... CHECK FREE OF FROST, ICE AND SNOW. Check gear assemblies, lever locks, tires and doors.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 305,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - engines",
+  "lvo": false,
+  "text": "ENGINES .... CHECK FREE OF FROST, ICE AND SNOW. Check inlets, inlet lips, fans, spinners, fan exhaust ducts, reversers assemblies.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 308,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - engine fans free rotation",
+  "lvo": false,
+  "text": "ENGINE FANS .... CHECK FREE ROTATION. Check that engine fans are not stuck and can rotate freely.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 313,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - drains, bleeds, probes",
+  "lvo": false,
+  "text": "DRAINS, BLEEDS, PROBES .... CHECK FREE OF FROST, ICE AND SNOW. Probes: pitot tubes, static ports, TAT sensors and AOA sensors.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 316,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - fuel tank vents",
+  "lvo": false,
+  "text": "FUEL TANK VENTS .... CHECK FREE OF FROST, ICE AND SNOW",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 319,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - radome",
+  "lvo": false,
+  "text": "RADOME .... CHECK FREE OF FROST, ICE AND SNOW",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 320,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - lower nose fuselage",
+  "lvo": false,
+  "text": "Lower part of the NOSE FUSELAGE .... CHECK FREE OF FROST, ICE AND SNOW",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 321,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Exterior walkaround - water supplies",
+  "lvo": false,
+  "text": "WATER SUPPLIES .... CHECK NOT FROZEN AND REFILLED. Commercial water supplies should have been previously emptied prior to aircraft cold soak.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Exterior Walkaround, Ident. PRO-NOR-SUP-ADVWXR-B-00020700.0001001 / 05 JUN 18, P 6/32 to 7/32, pdf-p.4768-4769",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 322,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "start",
+  "topic": "After start - PROBE/WINDOW HEAT AUTO",
+  "lvo": false,
+  "text": "After first engine start: PROBE/WINDOW HEAT .... AUTO. Heating will continue to operate automatically.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 332,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO. Label wording: 'PROBE/WINDOW HEAT' in .0005001 and .0001001; 'PROBE/WINDOW HEAT pb' in .0003001."
+ },
+ {
+  "phase": "start",
+  "topic": "After start - cold oil CAUTION (9V-TRO/TRP/TRS/TRT/TRU/TRV only)",
+  "lvo": false,
+  "text": "CAUTION: With cold oil, the oil pressure may display amber “XX” during the engine start sequence. This is due to the high viscosity of the cold oil.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0001001 / 06 NOV 25, P 9/32, pdf-p.4771",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 411,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV only; not present in the other two AFTER START variants. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi to deicing bay - ground spoilers",
+  "lvo": false,
+  "text": "If taxi to a deicing bay required: GND SPOILERS: DO NOT ARM UNTIL ACFT IS DEICED. The ground spoilers can only be armed when the aircraft is fully deiced.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 337,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi to deicing bay - trim",
+  "lvo": false,
+  "text": "If taxi to a deicing bay required: TRIM: DO NOT MOVE UNTIL ACFT IS DEICED. The flight controls can only be moved when the aircraft is fully deiced.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 341,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi to deicing bay - flaps lever",
+  "lvo": false,
+  "text": "If taxi to a deicing bay required: FLAPS LEVER: DO NOT MOVE UNTIL ACFT IS DEICED. The flight controls can only be moved when the aircraft is fully deiced.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 344,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi to deicing bay - flight control surfaces",
+  "lvo": false,
+  "text": "If taxi to a deicing bay required: FLIGHT CONTROL SURFACES: DO NOT MOVE UNTIL ACFT IS DEICED. The flight crew must not perform the flight controls check until the aircraft is fully deiced.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 347,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Taxi to deicing bay - After Start checklist delayed",
+  "lvo": false,
+  "text": "If taxi to a deicing bay required: AFTER START C/L: DELAY UNTIL ACFT IS DEICED. Delay the AFTER START checklist until the aircraft is fully deiced.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 350,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "deice",
+  "topic": "At the deicing bay",
+  "lvo": false,
+  "text": "At the deicing bay: AIRFRAME DEICING/ANTI-ICING PROCEDURE ON GROUND .... APPLY (Refer to procedure). NORMAL PROCEDURE .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0005001 / 06 NOV 25 (P 7/32, pdf-p.4769); ...00020701.0003001 / 06 NOV 25 (P 8/32, pdf-p.4770); ...00020701.0001001 / 06 NOV 25 (P 9/32, pdf-p.4771)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 353,
+  "note": "Three AFTER START variants: .0005001 applicable to 9V-NCA, NCB, NCD, NCE, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; .0003001 applicable to 9V-NCC, NCF, TNA; .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV. This step is identical in all three (apart from the PROBE/WINDOW HEAT label, see that item). Differences: .0003001 adds the 'external temperature <= -20 C' APU BLEED steps; .0001001 adds the cold-oil amber XX CAUTION. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "start",
+  "topic": "After start in very low temperature (<= -20 C) - APU BLEED off sequence (9V-NCC, NCF, TNA only)",
+  "lvo": false,
+  "text": "If external temperature is less than or equal to -20 °C (-4 °F), perform the following actions after both engines are started: ENG MODE selector .... NORM. Wait 10 s. (Automatic engine shutdowns have been experienced under very low temperatures. This automatic engine shutdown is caused by a transient high bleed extraction on one of the engines combined with a slow SAV / PRV closing/opening sequence when starting the last engine. To avoid this automatic engine shutdown, it is requested to wait 10 s to ensure that the SAV 1 is properly closed after AVAIL indication is displayed and before switching off the APU BLEED.) APU BLEED pb-sw .... OFF. NORMAL PROCEDURE .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - After Start, Ident. PRO-NOR-SUP-ADVWXR-B-00020701.0003001 / 06 NOV 25, P 8/32, pdf-p.4770",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 387,
+  "note": "Applicable to: 9V-NCC, NCF, TNA only; not present in the other two AFTER START variants. In the extract this block follows 'NORMAL PROCEDURE .... RESUME' of the deicing-bay branch. No separate 'engine start in very low temperatures', 'taxi-out', 'after landing' or 'parking' sub-sections exist under GROUND OPERATIONS IN COLD WEATHER CONDITIONS in this extract: the section contains only General, Safety Exterior Inspection, Preliminary Cockpit Preparation, Exterior Walkaround, After Start and Takeoff. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Cold weather takeoff - thrust reverser cycles, OAT below -40 C (5 cycles variant)",
+  "lvo": false,
+  "text": "If OAT below -40 °C (-40 °F), perform the following action before takeoff: THRUST REVERSERS .... PERFORM 5 CYCLES. To perform 1 cycle, put the thrust levers to REV IDLE and maintain until the REV indication on the Engine/Warning display becomes green. Then put the thrust levers back to IDLE and wait for the REV indication to disappear before the next cycle. Note: 1. Takeoff has to be initiated within one minute after the last thrust reversers cycle. 2. If the takeoff is not performed within one minute after the last thrust reversers cycle, repeat each time the 5 thrust reversers cycles.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Takeoff, Ident. PRO-NOR-SUP-ADVWXR-B-00021770.0001001 / 13 JUN 17, P 9/32 to 10/32, pdf-p.4771-4772",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 441,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO. The other variant (9V-TRO, TRP, TRS, TRT, TRU, TRV) requires 6 cycles. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Cold weather takeoff - thrust reverser cycles, OAT below -40 C (6 cycles variant)",
+  "lvo": false,
+  "text": "If OAT below -40 °C (-40 °F), perform the following action before takeoff: THRUST REVERSERS .... PERFORM 6 CYCLES. To perform 1 cycle, put the thrust levers to REV IDLE and maintain until the REV indication on the Engine/Warning display becomes green. Then put the thrust levers back to IDLE and wait for the REV indication to disappear before the next cycle. Note: 1. Takeoff has to be initiated within one minute after the last thrust reversers cycle. 2. If the takeoff is not performed within one minute after the last thrust reversers cycle, repeat each time the 6 thrust reversers cycles.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Takeoff, Ident. PRO-NOR-SUP-ADVWXR-B-00021770.0002001 / 23 FEB 18, P 10/32, pdf-p.4772",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 456,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV. Only difference from the other variant: 6 cycles instead of 5. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Introduction",
+  "lvo": false,
+  "text": "CAUTION: During engine operations on ground in icing conditions and with OAT at +3 °C (37 °F) or below, ice accretion may affect the engine fan blades, spinner or stators of the low pressure compressor. Apply the following procedure for engine ice shedding to prevent possible engine degradation or damage. The quantity of ice accretion depends on the time during which the engines are running on ground in the above-mentioned icing conditions. This procedure requires the acceleration of the engines: - Before the end of specific time intervals, - If the engine vibrations increase during taxi, - Before takeoff.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Introduction, P 11/32, pdf-p.4773",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 502,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - taxi-out / taxi-in time definitions",
+  "lvo": false,
+  "text": "The taxi-out time starts when the first engine is running, and finishes when the aircraft is lined up on the departure runway for takeoff. The taxi-in time starts at touchdown, and finishes when the flight crew shuts down both engines. The flight crew may refer to the following diagram to anticipate the procedure that must be performed during the taxi-out. The flight crew must refer to the procedure for engine ice shedding in addition to the SOPs. See the following procedure.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Introduction, P 11/32, pdf-p.4773",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 514,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO. The 'following diagram' referred to is NOT present in the text extract (graphic lost; pdf-p.4774 shows only the first lines of the procedure). Verify against PDF."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - entry condition and visibility CAUTIONs",
+  "lvo": false,
+  "text": "PROCEDURE FOR ENGINE ICE SHEDDING. If in icing conditions and with OAT at 3 °C (37 °F) or below: CAUTION: During the following procedure, the flight crew must use visibility only (and not RVR). CAUTION: If at any time during the operation of the engines on ground there is FZFG and the visibility is lower than 150 m (500 ft), the takeoff is not authorized and a maintenance action is due.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding, P 12/32, pdf-p.4774",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 523,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO. Not classed as LVO: this is an engine icing (FZFG) limit using visibility, explicitly not RVR."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - FZFG visibility below 150 m",
+  "lvo": false,
+  "text": "With FZFG and visibility lower than 150 m (500 ft): TAKEOFF .... NOT AUTHORIZED.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding, P 12/32, pdf-p.4774",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 530,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Prelim cockpit prep: LOGBOOK CHECK",
+  "lvo": false,
+  "text": "With FZFG and visibility equal to or higher than 150 m (500 ft), or without FZFG - PRELIMINARY COCKPIT PREPARATION: LOGBOOK .... CHECK. Note: - Check the recorded running time of the engine on ground in icing conditions and with the OAT at 3 °C (37 °F) or below for: • The taxi-in time of the previous flight • Any running time of the engine on ground associated with a maintenance activity. - If a maintenance task to deice the engines is performed before engine start, disregard the taxi-in time of the previous flight and the running time of the engine on ground associated with a maintenance activity.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Preliminary Cockpit Preparation, P 12/32 to 13/32, pdf-p.4774-4775",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 532,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Prelim cockpit prep: maximum time to next engine acceleration",
+  "lvo": false,
+  "text": "MAXIMUM TIME TO NEXT ENGINE ACCELERATION .... DETERMINE. Note: The maximum time to the next engine acceleration is equal to 30 min - (taxi-in time of the previous flight + running time of the engine on ground associated with a maintenance activity). CAUTION: If the ground surface conditions or the environment do not permit the application of the engine accelerations, the takeoff is not authorized and a maintenance action is due. SOP PRELIMINARY COCKPIT PREPARATION .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Preliminary Cockpit Preparation, P 13/32, pdf-p.4775",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 545,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Taxi: TAXI TIME MONITOR",
+  "lvo": false,
+  "text": "TAXI: TAXI TIME .... MONITOR. Perform the following procedure before the taxi time reaches the maximum time to the next engine acceleration, or if the engine vibrations increase. Note: During taxi, if the takeoff is not authorized because there is FZFG and the visibility is lower than 150 m (500 ft), the aircraft must return to the gate and a maintenance action is due. The flight crew must continue to apply the engine accelerations at intervals not longer than 30 min.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Taxi, P 14/32, pdf-p.4776",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 556,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Taxi: jet blast WARNING, area check, ATC",
+  "lvo": false,
+  "text": "WARNING: Before and during the application of the procedure, ensure that the jet blast, due to the increased power, is not hazardous to people or installations behind the aircraft. GND SURFACE COND & AREA .... CHECK. ATC .... NOTIFY.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Taxi, P 14/32, pdf-p.4776",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 563,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Taxi: brake and CAUTIONs",
+  "lvo": false,
+  "text": "PARKING BRAKE (or BRAKE WITH PEDALS) .... APPLY. Apply the parking brake, or brake with the pedals as required. CAUTION: Pay extra attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. CAUTION: If the ground surface conditions or the area behind the aircraft do not permit the flight crew to accelerate at 60 % N1 for 30 s, then it is acceptable to hold 60 % N1 for as long as possible up to 30 s.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Taxi, P 14/32, pdf-p.4776",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 568,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Taxi: engine acceleration",
+  "lvo": false,
+  "text": "THR LEVERS .... 60 % N1 for 30 s. THR LEVERS .... IDLE. Repeat this procedure at intervals not longer than 30 min, or if the engine vibrations increase. SOP TAXI .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Taxi, P 14/32, pdf-p.4776",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 577,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Before takeoff, line-up clearance",
+  "lvo": false,
+  "text": "BEFORE TAKEOFF - LINE-UP CLEARANCE: The flight crew must perform a final engine acceleration before takeoff to remove ice accretion from the engines (regardless of any engine acceleration performed during the taxi-out). If the flight crew cannot perform the ice shedding procedure on the runway (due to an airport/operational constraint), they can perform the ice shedding procedure before line-up in areas that provide both: - Better friction coefficient - Sufficient clearance to avoid any risk of jet blast on: • People • Other aircraft in the line-up • The airport facilities behind the aircraft. ATC .... NOTIFY. SOP BEFORE TAKEOFF .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Before Takeoff, P 14/32 to 15/32, pdf-p.4776-4777",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 582,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Takeoff, after line-up: brake and CAUTIONs",
+  "lvo": false,
+  "text": "TAKEOFF - AFTER LINE-UP: PARKING BRAKE (or BRAKE WITH PEDALS) .... APPLY. Apply the parking brake, or brake with the pedals as required. CAUTION: Pay extra attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. CAUTION: If the ground surface conditions or the area behind the aircraft do not permit the flight crew to accelerate at 60 % N1 for 30 s, then it is acceptable to hold 60 % N1 for as long as possible up to 30 s.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Takeoff, P 15/32, pdf-p.4777",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 600,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Takeoff, after line-up: final acceleration",
+  "lvo": false,
+  "text": "THR LEVERS .... 60 % N1 for 30 s. THR LEVERS .... IDLE. ENG PARAMETERS .... CHECK. Note: - Monitor engine parameters to ensure normal engine operation. - Takeoff thrust must be selected not later than 5 min after the last engine acceleration for ice shedding. - The final engine acceleration can be performed in combination with the takeoff procedure. SOP TAKEOFF .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Takeoff, P 15/32, pdf-p.4777",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 611,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - After landing: TAXI-IN TIME MONITOR",
+  "lvo": false,
+  "text": "AFTER LANDING: TAXI-IN TIME .... MONITOR. Perform the following procedure before the taxi time reaches 30 min, or if the engine vibrations increase. WARNING: Before and during the application of the procedure, ensure that the jet blast, due to the increased power, is not hazardous to people or installations behind the aircraft. GND SURFACE COND & AREA .... CHECK. ATC .... NOTIFY.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - After Landing, P 15/32 to 16/32, pdf-p.4777-4778",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 620,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - After landing: brake, CAUTIONs, acceleration",
+  "lvo": false,
+  "text": "PARKING BRAKE (or BRAKE WITH PEDALS) .... APPLY. Apply the parking brake, or brake with the pedals as required. CAUTION: Pay extra attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. CAUTION: If the ground surface conditions or the area behind the aircraft do not permit the flight crew to accelerate at 60 % N1 for 30 s, then it is acceptable to hold 60 % N1 for as long as possible up to 30 s. THR LEVERS .... 60 % N1 for 30 s. THR LEVERS .... RETARD TO IDLE. Repeat this procedure at intervals not longer than 30 min, or if the engine vibrations increase. SOP AFTER LANDING .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - After Landing, P 16/32, pdf-p.4778",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 631,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "parking",
+  "topic": "Engine ice shedding (60 % N1 / 30 min variant) - Parking: record taxi-in time",
+  "lvo": false,
+  "text": "PARKING: TAXI-IN TIME .... RECORD IN THE LOGBOOK. Record the taxi-in time in icing conditions and with OAT at +3 °C (37 °F) or below, or the taxi-in time after the last engine acceleration, if performed. This time is used to determine the maximum time to the next engine acceleration for the next flight. SOP PARKING .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0004001 / 18 FEB 26, Procedure for Engine Ice Shedding - Parking, P 16/32, pdf-p.4778",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 645,
+  "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (variant .0004001: 60 % N1 for 30 s, 30 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Introduction",
+  "lvo": false,
+  "text": "CAUTION: During engine operations on ground in icing conditions, and with OAT at +3 °C (37 °F) or below, ice accretion may affect the engine fan blades, spinner, or stators of the low pressure compressor. Apply the following engine ice shedding procedure to prevent possible engine degradation or damage. The quantity of ice accretion depends on the time during which the engine is running on ground in the above mentioned icing conditions. This procedure involves the performance of engine accelerations before the end of specific time intervals, or if the engine vibrations increase during taxi.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Introduction, P 17/32, pdf-p.4779",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 657,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO. Unlike the .0004001 variant, this variant contains no FZFG / 150 m visibility restriction, no 'visibility only, not RVR' caution, no maintenance running-time term, and no '5 min to takeoff thrust' note."
+ },
+ {
+  "phase": "preflight",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Prelim cockpit prep",
+  "lvo": false,
+  "text": "PRELIMINARY COCKPIT PREPARATION. If the engines are operated on ground in icing conditions with OAT at +3 °C (37 °F) or below: LOGBOOK .... CHECK. Note: Check the taxi-in time of the previous flight in icing conditions with OAT at +3 °C (37 °F) or below recorded in the logbook. MAXIMUM TIME TO NEXT ENGINE ACCELERATION .... DETERMINE: - The maximum time to next engine acceleration is the difference between 15 min and the taxi-in time of the previous flight recorded in the logbook - Disregard the taxi-in time of the previous flight, if a maintenance task to deice the engines is performed before engine start. SOP PRELIMINARY COCKPIT PREPARATION .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Preliminary Cockpit Preparation, P 17/32, pdf-p.4779",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 667,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Taxi-out: monitor, WARNING, checks",
+  "lvo": false,
+  "text": "TAXI-OUT: TAXI TIME .... MONITOR. Perform the following procedure before the taxi time reaches the maximum time to next engine acceleration, or if the engine vibrations increase. WARNING: Before and during the application of the procedure, ensure that the jet blast due to the increased thrust does not result in any hazard to people or installations behind the aircraft. GND SURFACE COND & AREA .... CHECK. ATC .... NOTIFY.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Taxi-Out, P 17/32 to 18/32, pdf-p.4779-4780",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 679,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Taxi-out: acceleration",
+  "lvo": false,
+  "text": "PARKING BRAKE .... ON. CAUTION: Pay special attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. THR LEVERS .... 50 % N1 (1.05 EPR) (NO HOLD TIME). THR LEVERS .... RETARD TO IDLE. Repeat this procedure at intervals not longer than 15 min, or if the engine vibrations increase. SOP TAXI .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Taxi-Out, P 18/32, pdf-p.4780",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 690,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Before takeoff, line up clearance",
+  "lvo": false,
+  "text": "BEFORE TAKEOFF - LINE UP CLEARANCE: A final engine acceleration must be performed before takeoff to entirely clean the engine from ice accretion. If the ice shedding procedure cannot be performed on the runway (due to airport/operation constraint), the ice shedding procedure can be performed before line-up, in areas that provide both: • Sufficient clearance to avoid any risk of jet blast for: People; Other aircraft in the line up; The airport facilities behind the aircraft. • Better friction coefficient. ATC .... NOTIFY. Inform ATC that an engine procedure will be performed after line up. SOP BEFORE TAKEOFF .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Before Takeoff, P 18/32, pdf-p.4780",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 698,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Takeoff, after line up",
+  "lvo": false,
+  "text": "TAKEOFF - AFTER LINE UP: PARKING BRAKE (OR BRAKE WITH PEDALS) .... APPLY. Apply braking with the pedals or the parking brake, as required. CAUTION: Pay special attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. If in icing conditions with OAT at +3 °C (37 °F) or below: THR LEVERS .... 50 % N1 (1.05 EPR) (NO HOLD TIME). THR LEVERS .... RETARD TO IDLE. Note: The final engine acceleration can be performed in combination with the takeoff procedure. SOP TAKEOFF .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Takeoff, P 18/32 to 19/32, pdf-p.4780-4781",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 713,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - After landing",
+  "lvo": false,
+  "text": "AFTER LANDING: TAXI-IN TIME .... MONITOR. Perform the following procedure when in icing conditions with OAT at +3 °C (37 °F) or below: • If the engine vibrations increase, or • At the latest when taxi-in time reaches 15 min. WARNING: Before and during the application of the procedure, ensure that the jet blast due to the increased thrust does not result in any hazard to people or installations behind the aircraft. GND SURFACE COND & AREA .... CHECK. ATC .... NOTIFY. PARKING BRAKE .... ON. CAUTION: Pay special attention to the aircraft movement during this procedure. If during thrust increase the aircraft starts to move, immediately retard the thrust levers to IDLE. THR LEVERS .... 50 % N1 (1.05 EPR) (NO HOLD TIME). THR LEVERS .... RETARD TO IDLE. Repeat this procedure at intervals not longer than 15 min, or if the engine vibrations increase. SOP AFTER LANDING .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, After Landing, P 19/32, pdf-p.4781",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 729,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "parking",
+  "topic": "Engine ice shedding (50 % N1 / 15 min variant) - Parking: record taxi-in time",
+  "lvo": false,
+  "text": "PARKING: TAXI-IN TIME .... RECORD IN THE LOGBOOK. Record the taxi-in time in icing conditions with OAT at +3 °C (37 °F) or below, or the taxi-in time after last engine acceleration if performed. This time is used to determine the maximum time to next engine acceleration for the next flight. SOP PARKING .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. PRO-NOR-SUP-ADVWXR-00026014.0002001 / 11 MAY 26, Parking, P 19/32, pdf-p.4781",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 747,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV (variant .0002001: 50 % N1 (1.05 EPR), no hold time, 15 min intervals). The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "approach",
+  "topic": "Minimum speed with ice accretion - evidence and CAUTION",
+  "lvo": false,
+  "text": "Evidence of ice accretion can be ice on the visual indicator (between the two cockpit windshields) or on the windshield wipers. CAUTION: Extended flight in icing conditions with the slats extended should be avoided.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion, Ident. PRO-NOR-SUP-ADVWXR-00020722.0002001 / 21 MAR 17, P 20/32, pdf-p.4782",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 759,
+  "note": "Applicable to: ALL. Applies in flight generally (not only approach)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Minimum speed with ice accretion - wing anti ice operative",
+  "lvo": false,
+  "text": "If wing anti ice is operative: In CONF clean, 1, 2 or 3: MIN SPEED: VLS + 10 kt. In CONF FULL: MIN SPEED: VLS + 5 kt. The minimum speed takes into account ice accretion on non-heated structure.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion, Ident. PRO-NOR-SUP-ADVWXR-00020722.0002001 / 21 MAR 17, P 20/32, pdf-p.4782",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 762,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "approach",
+  "topic": "Minimum speed with ice accretion - wing anti ice not operative",
+  "lvo": false,
+  "text": "If wing anti ice is not operative: MIN SPEED: VLS + 10 kt/GREEN DOT. The minimum speed takes into account ice accretion on the entire airframe when anti-ice is inoperative.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Minimum Speed with Ice Accretion, Ident. PRO-NOR-SUP-ADVWXR-00020722.0002001 / 21 MAR 17, P 20/32, pdf-p.4782",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 768,
+  "note": "Applicable to: ALL. Text reads 'VLS + 10 kt/GREEN DOT' with no further explanation of how the two values combine."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Contaminated airports - General (anticipate contamination, fluid ingestion)",
+  "lvo": false,
+  "text": "GENERAL: If the ground surfaces are not contaminated but the weather corresponds to icing conditions with falling rain, slush or snow, anticipate a probable resulting runway/surfaces contamination. There is a low probability of fluid ingestion by the engines which should anyway not degrade the safety. The risk of ingestion is independent of the depth of the contaminant.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - General, Ident. PRO-NOR-SUP-ADVWXR-C-00020729.0001001 / 21 MAR 17, P 20/32, pdf-p.4782",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 777,
+  "note": "Applicable to: ALL. This is the 'PRO-NOR-SUP-ADVWXR General' that the cold weather GENERAL paragraph cross-refers to (most likely; the cross-reference does not give the full title)."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Contaminated airports - Undue alerts: erroneous RA values",
+  "lvo": false,
+  "text": "UNDUE ALERTS: On the ground with contaminated surfaces or deicing fluid on radio altimeter antennas, the radio altimeters may indicate some erroneous values or no values. If the PFD displays erroneous radio altimeter values, the flight crew can disregard the triggered auto callouts and/or the GPWS/EGPWS alerts. Note: Undue GPWS/EGPWS alerts may trigger at the apron, during taxi, takeoff and landing runs.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Undue Alerts, Ident. PRO-NOR-SUP-ADVWXR-C-00020726.0003001 / 11 MAY 26, P 20/32 to 21/32, pdf-p.4782-4783",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 784,
+  "note": "Applicable to: ALL. (applicability line is given once for the whole OPERATIONS ON CONTAMINATED AIRPORTS section)."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Contaminated airports - Undue alerts: no RA values on both sides, alerts that can be disregarded",
+  "lvo": false,
+  "text": "If the PFD does not display any radio altimeter values on both sides, the flight crew can disregard the following alerts: - ENG ALL ENGINES FAILURE - ANTI ICE CAPT TAT or ANTI ICE F/O TAT - L/G SHOCK ABSORBER FAULT - STALL WARNING - ENG 1(2) REVERSE UNLOCKED - ENG REV SET - NAV TCAS STBY - NAV TCAS FAULT - NAV GPWS FAULT - NAV PRED W/S DET FAULT - NAV BKUP SPD FAULT - BRAKES PARK BRK ON - WING A.ICE SYS FAULT.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Undue Alerts, Ident. PRO-NOR-SUP-ADVWXR-C-00020726.0003001 / 11 MAY 26, P 20/32 to 21/32, pdf-p.4782-4783",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 793,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Contaminated airports - Undue alerts: RA recovery and check before entering runway",
+  "lvo": false,
+  "text": "The PFD recovers the radio altimeter indication in the following cases: - The aircraft is on a non-contaminated surface, or - The radio altimeter antennas are no longer covered by any fluids (deicing fluid or water). The flight crew must check that the radio altimeter values are indicated on the PFD before entering the runway.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Undue Alerts, Ident. PRO-NOR-SUP-ADVWXR-C-00020726.0003001 / 11 MAY 26, P 20/32 to 21/32, pdf-p.4782-4783",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 808,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Contaminated airports - Parking: flaps/slats free of contamination",
+  "lvo": false,
+  "text": "PARKING. After engine shutdown and before shutting down electrical supply: FLAPS/SLATS .... CONFIRM FREE OF CONTAMINATION. Perform a visual inspection to determine if the flaps/slats mechanism is free of contamination. If necessary, perform decontamination. When ADIRSs are OFF with the slats/flaps extended, the AUTO FLT REAC W/S DET FAULT alert may trigger and may be disregarded.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Parking, Ident. PRO-NOR-SUP-ADVWXR-C-00020725.0001001 / 03 MAY 23, P 21/32 to 22/32, pdf-p.4783-4784",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 815,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Contaminated airports - Parking: retract slats/flaps with electric pumps",
+  "lvo": false,
+  "text": "YELLOW ELEC PUMP pb .... ON. BLUE ELEC PUMP pb .... AUTO. BLUE PUMP OVRD pb .... ON. SLATS/FLAPS .... RETRACT. Monitor slats/flaps retraction on ECAM upper display.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Parking, Ident. PRO-NOR-SUP-ADVWXR-C-00020725.0001001 / 03 MAY 23, P 21/32 to 22/32, pdf-p.4783-4784",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 823,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Contaminated airports - Parking: when slats and flaps retracted",
+  "lvo": false,
+  "text": "When slats and flaps are retracted: YELLOW ELEC PUMP pb .... OFF. BLUE PUMP OVRD pb .... OFF. NORMAL PROCEDURE .... RESUME.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports - Parking, Ident. PRO-NOR-SUP-ADVWXR-C-00020725.0001001 / 03 MAY 23, P 21/32 to 22/32, pdf-p.4783-4784",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 831,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "start",
+  "topic": "Volcanic ash/sand/dust - After Start: ENG ANTI-ICE 10 s flush (not a cold weather item)",
+  "lvo": false,
+  "text": "AFTER START: ENG ANTI-ICE pb-sw .... ON for 10 s. Engine anti-ice should be operated on both engines for about 10 s after the first engine start of the day in order to flush any sand and/or dust which could affect later operation of Engine Anti-Ice system.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations with Volcanic Ash, Sand or Dust - After Start, Ident. PRO-NOR-SUP-ADVWXR-G-00022532.0002001 / 16 OCT 18, P 23/32, pdf-p.4785",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 901,
+  "note": "Applicable to: 9V-TRO, TRP, TRS, TRT, TRU, TRV only. Belongs to OPERATIONS WITH VOLCANIC ASH, SAND OR DUST, not cold weather; included because it concerns the engine anti-ice system. The text identifies applicability by registration only; it does not name the engine type or CEO/NEO."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Volcanic ash/sand/dust - Descent preparation: AUTOLAND RECOMMENDED (not a cold weather item)",
+  "lvo": false,
+  "text": "DESCENT PREPARATION: AUTOLAND RECOMMENDED. Deposits on the windshield and landing lights may significantly reduce visibility during approach and landing. Consider a diversion to an airport where autoland is possible. For landing performance: CONSIDER IDLE REVERSE. BRAKING PERFORMANCE MAY BE DEGRADED. A layer of volcanic ash, sand or dust on the runway may degrade the braking efficiency.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Operations with Volcanic Ash, Sand or Dust - Descent Preparation, Ident. PRO-NOR-SUP-ADVWXR-G-00020740.0001001 / 21 MAR 17, P 26/32, pdf-p.4788",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 998,
+  "note": "Applicable to: ALL. The 'AUTOLAND RECOMMENDED' at line ~999 belongs to OPERATIONS WITH VOLCANIC ASH, SAND OR DUST, not to cold weather or contaminated runway operations, and is not an LVO rule (visibility reduced by deposits on windshield). The rest of the volcanic ash/sand/dust procedure (lines 836-1095) and GROUND OPERATIONS IN HEAVY RAIN (lines 466-494) were not extracted as they do not concern cold weather/icing."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - when to consider",
+  "lvo": false,
+  "text": "Cold soak should be considered in the following conditions: - The OAT is less than 0 °C (32 °F), and - No electrical supply and no air conditioning are provided to the aircraft, and - The temperatures of aircraft components decrease below 0 °C (32 °F).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1101,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - DITCHING pb ON",
+  "lvo": false,
+  "text": "WHEN SECURING THE AIRCRAFT. After switching off all bleeds and before switching off the electrical AC power: DITCHING pb .... ON. This closes the outflow valve, pack valves and avionics ventilation inlet and extract valves.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1105,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - C/B X23 (RPCU) PULL",
+  "lvo": false,
+  "text": "On 122VU: C/B X23 (RPCU) .... PULL. This prevents the RPCU from re-opening the outflow valve.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1110,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - parking brake OFF when chocks in place",
+  "lvo": false,
+  "text": "When the chocks are in place: PARKING BRAKE handle .... OFF. Releasing the parking brake prevents the brakes from freezing.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1114,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - DITCHING pb OFF after power off",
+  "lvo": false,
+  "text": "After switching off the electrical AC power and the batteries: DITCHING pb .... OFF. All the applicable valves will open at the next power-up.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1118,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - C/B X23 (RPCU) PUSH",
+  "lvo": false,
+  "text": "On 122VU: C/B X23 (RPCU) .... PUSH",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1122,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - protective covers",
+  "lvo": false,
+  "text": "PROTECTIVE COVERS .... INSTALL. Request ground crew to install protective covers and plugs, in order to protect the wheels, the engines and the probes from snow and ice.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1124,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Cold soak - water system draining request",
+  "lvo": false,
+  "text": "WATER SYSTEM DRAINING .... REQUEST. Request maintenance actions to drain the water system for cold soak prevention purposes. Refer to PRO-NOR-SUP-ADVWXR Water System Draining.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Securing the Aircraft for Cold Soak, Ident. PRO-NOR-SUP-ADVWXR-00020772.0002001 / 13 MAY 25, P 29/32, pdf-p.4791",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1127,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Draining water procedure - introduction and set-up",
+  "lvo": false,
+  "text": "INTRODUCTION: This procedure uses electrical power. ACCESS PLATFORM(S) .... PUT IN POSITION. SHUTOFF VALVE IN GALLEYS/TOILETS .... CHECK OPEN. FWD/AFT ACCESS PANEL DOORS .... OPEN. DRAIN PORT CAPS .... REMOVE (remove drain port caps on forward drain and aft service panels). DRAIN HOSES .... CONNECT: connect drain hoses to • the drain port on the forward drain panel • the fill/drain port on the aft service panel.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR For Draining Water Procedure - Introduction, Ident. PRO-NOR-SUP-ADVWXR-D-00002313.0001001 / 18 MAY 26, P 30/32, pdf-p.4792",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1132,
+  "note": "Applicable to: ALL. Beyond the assigned line range end (~1150 for cold soak) but part of the same adverse weather block and cross-referred from the cold soak procedure."
+ },
+ {
+  "phase": "parking",
+  "topic": "Draining water procedure - FWD drain panel",
+  "lvo": false,
+  "text": "ON THE FWD DRAIN PANEL: DRAIN CONTROL HANDLE .... TURN TO “OPEN” POSITION.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR For Draining Water Procedure - On the FWD Drain Panel, Ident. PRO-NOR-SUP-ADVWXR-D-00002314.0001001 / 24 JUN 24, P 30/32, pdf-p.4792",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1150,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Draining water procedure - AFT service panel",
+  "lvo": false,
+  "text": "ON THE AFT SERVICE PANEL: FILL/DRAIN CONTROL HANDLE .... TURN TO “DRAIN” AND PULL. Turn the handle to the “DRAIN” position and pull it out to its mechanical stop to drain. The indicator light comes on.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR For Draining Water Procedure - On the AFT Service Panel, Ident. PRO-NOR-SUP-ADVWXR-D-00002315.0001001 / 21 MAR 17, P 30/32, pdf-p.4792",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1154,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Draining water procedure - when the water system is drained (freezing conditions)",
+  "lvo": false,
+  "text": "WHEN THE WATER SYSTEM IS DRAINED: In freezing conditions, the drain valves must stay open to prevent damage to the system. Do not put on the caps and leave the access door open. DRAIN HOSES .... DISCONNECT. PANELS .... CLEAN AND DRY. ACCESS PLATFORM(S) .... REMOVE.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR For Draining Water Procedure - When the Water System is Drained, Ident. PRO-NOR-SUP-ADVWXR-D-00002316.0001001 / 21 MAR 17, P 31/32, pdf-p.4793",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1162,
+  "note": "Applicable to: ALL."
+ },
+ {
+  "phase": "parking",
+  "topic": "Water system draining - when required (OAT / exposure time table)",
+  "lvo": false,
+  "text": "Drain the water system, if the OAT requires it, as shown below. RAW TABLE LINES AS EXTRACTED: 'Configuration | Cabin Exposure time Water tank drain | Air Conditioning Outside Air Temperature | temperature | ON Above Between 0 °C and -15 °C (32 °F and None | Not required | 10 °C 5 °F) | (50 °F) Below -15 °C (5 °F) 1 h 15 min | OFF Between 0 °C and -7 °C (32 °F and 1 h 30 min | 19.4 °F) | Required | Between -7 °C and -15 °C (19.4 °F and 0 h 30 min | 5 °F) | Below -15 °C (5 °F) Any'. Columns appear to be: Air Conditioning (ON/OFF), Cabin temperature, Outside Air Temperature, Exposure time, Water tank drain (Not required / Required).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Water System Draining, Ident. PRO-NOR-SUP-ADVWXR-00002205.0001001 / 21 MAR 17, P 31/32, pdf-p.4793",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1169,
+  "note": "Applicable to: ALL. table garbled, verify against PDF. The assignment of 'None', '1 h 15 min', '1 h 30 min', '0 h 30 min', 'Any' to rows, and of 'Not required'/'Required' to exposure-time thresholds, cannot be reconstructed unambiguously from the extract. pdf-p.4794 (P 32/32) is absent from the extract (page marker jumps 4793 to 4795)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Flight with landing gear down - icing prohibition (flight preparation limitations)",
+  "lvo": false,
+  "text": "FLIGHT WITH GEAR DOWN - FLIGHT PREPARATION - LIMITATIONS: FLT IN EXPECTED ICING CONDITIONS : NOT PERMITTED. Due to the possible ice accretion on the L/G, flight is not permitted in expected icing conditions.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-LG-LG_DN Flight with Landing Gear Down - Flight Preparation - Limitations, Ident. PRO-NOR-SUP-LG-LG_DN-SUP-LG-00023363.0003001 / 17 NOV 20 (P 1/8, pdf-p.4839) and ...00023363.0002001 / 17 NOV 20 (P 2/8, pdf-p.4840)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 2914,
+  "note": "Belongs to [SUP] FLIGHT WITH GEAR DOWN (dispatch with L/G down). Two variants: .0003001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV (line 2914); .0002001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (line 2949). The icing line is identical in both; the variants differ elsewhere (the .0002001 variant adds 'GA THR : TOGA ONLY'), not in the icing limitation."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Flight with landing gear down - avoid icing (climb and cruise)",
+  "lvo": false,
+  "text": "DURING CLIMB AND CRUISE: AVOID ICING CONDITIONS.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-LG-LG_DN Flight with Landing Gear Down - During Climb and Cruise, Ident. PRO-NOR-SUP-LG-LG_DN-SUP-LG-00023367.0001001 / 17 NOV 20, P 4/8, pdf-p.4842",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 3024,
+  "note": "Applicable to: ALL. Belongs to [SUP] FLIGHT WITH GEAR DOWN."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Flight with landing gear down - avoid icing (descent and approach)",
+  "lvo": false,
+  "text": "FLIGHT WITH GEAR DOWN - DESCENT PREPARATION, FOR DESCENT AND APPROACH: AVOID ICING CONDITIONS.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-LG-LG_DN Flight with Landing Gear Down - Descent Preparation, Ident. PRO-NOR-SUP-LG-LG_DN-SUP-LG-00023369.0002001 / 14 NOV 24 (P 4/8 to 5/8, pdf-p.4842-4843) and ...00023369.0001001 / 14 NOV 24 (P 5/8, pdf-p.4843)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 3049,
+  "note": "Belongs to [SUP] FLIGHT WITH GEAR DOWN. Two variants: .0002001 applicable to 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO (line 3049); .0001001 applicable to 9V-TRO, TRP, TRS, TRT, TRU, TRV (line 3067). The icing line is identical in both."
+ },
+ {
+  "phase": "landing",
+  "topic": "Nosewheel steering offset - autoland crosswind limit",
+  "lvo": false,
+  "text": "OPERATION WITH NOSEWHEEL STEERING OFFSET, row '0.5° < Offset <= 1.5° / 3° < Trim <= 8.8°': Taxi: RUDDER TRIM .... ADJUST (adjust trim until the aircraft taxies in a straight line; check input value). Before takeoff: RUDDER TRIM .... RESET. Landing: For autoland: MAX CROSSWIND .... 10 kt. MAINTENANCE ACTION .... REQUEST.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-LG Operation with Nosewheel Steering Offset, Ident. PRO-NOR-SUP-LG-LG-A-00020946.0001001 / 17 MAR 17, pdf-p.4848 (page marker not read; page precedes pdf-p.4849)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 3212,
+  "note": "Applicable to: ALL. Belongs to [SUP] OPERATION WITH NOSEWHEEL STEERING OFFSET; not a cold weather item, included as the only other 'autoland' mention in the file (lvo left false: it is a crosswind limit for autoland, not a low-visibility minimum). table garbled, verify against PDF: row assignment (autoland 10 kt crosswind and MAINTENANCE ACTION to the 0.5-1.5 deg offset row) is inferred from line order."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Flight without cabin pressurization - engine anti-ice at top of descent (both packs inop)",
+  "lvo": false,
+  "text": "DURING DESCENT: If both packs are inoperative: At top of descent, if engine anti-ice is available: ANTI ICE ENG (both sides) .... ON.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-MISC-E Flight Without Cabin Pressurization - During Descent, Ident. PRO-NOR-SUP-MISC-E-A-00024426.0002001 / 17 NOV 20, P 4/4, pdf-p.4852",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 3344,
+  "note": "Applicable to: 9V-TRS, TRT, TRU, TRV only (note: not 9V-TRO/TRP; no variant for other registrations appears in the extract). Belongs to [SUP] FLIGHT WITHOUT CABIN PRESSURIZATION; the text gives no reason for the step and does not tie it to icing conditions."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Engine ice shedding differs by registration group: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO use 60 % N1 for 30 s at intervals not longer than 30 min (max time to next acceleration = 30 min minus previous taxi-in and maintenance ground running time), with FZFG visibility < 150 m (500 ft) = takeoff not authorized, and takeoff thrust not later than 5 min after last acceleration; 9V-TRO, TRP, TRS, TRT, TRU, TRV use 50 % N1 (1.05 EPR), no hold time, at intervals not longer than 15 min (15 min minus previous taxi-in time), with no FZFG restriction and no 5 min note in the text. Not a contradiction, but applicability-dependent values that must not be mixed.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Ident. ...00026014.0004001 / 18 FEB 26 vs ...00026014.0002001 / 11 MAY 26, pdf-p.4773-4781",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 496
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Reverser cycling before takeoff with OAT below -40 C: 5 cycles for 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, 9V-TNA, TNB, TNC, TND, TNE, TNF, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, TNN, TNO; 6 cycles for 9V-TRO, TRP, TRS, TRT, TRU, TRV. Applicability-dependent, not a contradiction.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Ground Operations in Cold Weather Conditions - Takeoff, Ident. ...00021770.0001001 / 13 JUN 17 vs ...00021770.0002001 / 23 FEB 18, pdf-p.4771-4772",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 441
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Minor wording inconsistency inside UPON COMPLETION OF THE SPRAYING OPERATION / BEFORE FLUID SPRAYING: packs-off limit is stated as 'not recommended ... for more than 20 min' (passenger comfort), while the DITCHING pb-sw ON configuration is stated to have 'no time limit' (avionics ventilation, in view of the low OAT). These address different things (comfort vs avionics ventilation) and are not contradictory, but both appear under the same step.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR Airframe Deicing/Anti-icing Procedure on Ground - Before Fluid Spraying, Ident. ...00020694.0001001 / 06 NOV 25, pdf-p.4764",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 128
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "The task outline expected sub-sections for 'engine start in very low temperatures', 'taxi-out', 'before takeoff', 'after landing' and 'parking' under GROUND OPERATIONS IN COLD WEATHER CONDITIONS. In this 26 AUG 26 extract that procedure contains only: General, Safety Exterior Inspection, Preliminary Cockpit Preparation, Exterior Walkaround, After Start, Takeoff. Taxi/before takeoff/after landing/parking content exists only in the engine ice shedding procedure and (parking) in Operations on Contaminated Airports. Also no explicit 'during fluid spraying' heading exists.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP-ADVWXR, P 5/32 to 10/32, pdf-p.4767-4772",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 246
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "AMM (Aircraft Maintenance Manual): correct deicing/anti-icing fluids and local frost deicing application.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 107
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH/ABN-02 VENT AVNCS SYS FAULT: AEVC circuit breaker reset after deicing.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 137
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "EFB-TOF-30-30 Descriptions: ground operations on contaminated runways.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 251
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "PRO-NOR-SUP-ADVWXR General (within this file; taken to be Operations on Contaminated Airports - General).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 252
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "LIM-ICE_RAIN Definition of Thin Hoarfrost.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 302
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "SOPs (Preliminary Cockpit Preparation, Taxi, Before Takeoff, Takeoff, After Landing, Parking, After Start C/L, flight control check): the supplementary procedures say RESUME / supplement these; SOP text not in this file.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 552
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Engine ice shedding 'following diagram' (pdf-p.4773/4774): graphic not present in the text extract.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 517
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Logbook: recorded taxi-in time / engine ground running time in icing conditions.",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 536
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "PRO-NOR-SUP-ADVWXR Water System Draining (within this file, lines 1169-1187; table garbled).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 1129
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "LIM-AIR General (ground operation without air conditioning supply for more than 20 min; cited in the volcanic ash/sand/dust procedure).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 926
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "QRH/OPS Fuel Penalty Factors/Inop Sys Table (flight with L/G down).",
+  "ref": "FCOM (Scoot A320/A321, 26 AUG 26) PRO-NOR-SUP (cross-reference made at the stated line)",
+  "file": "FCOM PRO-NOR SUP Supplementary procedures.txt",
+  "line": 3003
+ }
+]

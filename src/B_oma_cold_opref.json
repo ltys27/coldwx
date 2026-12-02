@@ -1,0 +1,1549 @@
+[
+ {
+  "phase": "planning",
+  "topic": "FTL: winter taxi / remote de-icing time in FDP calculation",
+  "lvo": false,
+  "text": "From the latest Chocks-On time at destination, determine the latest Chocks-Off time from the departure station using OFP flight time plus 18 minutes. NOTE: this represents 12 minutes start/taxi OUT at the departure station and 6 minutes taxi IN at the destination; these timings are used for planning purposes.",
+  "ref": "OM-A 7.1.1 Flight Time Limitations - Flight Crew, para 6 and NOTE (Page 7-1, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 5462
+ },
+ {
+  "phase": "planning",
+  "topic": "FTL: winter taxi / remote de-icing time in FDP calculation",
+  "lvo": false,
+  "text": "The basis of using 18 minutes is reasonable for normal computation of FTL. However, in cases of extended or widespread delays, such as in winter operations, with expected long taxi times inclusive of time needed to accomplish de-icing/anti-icing procedures remote from the gate, crew should incorporate such expected delays into their taxi times when computing their FDP to determine, say, the latest off chocks time from a departing station. Such latest chocks-off times shall be communicated to IOCC.",
+  "ref": "OM-A 7.1.1 Flight Time Limitations - Flight Crew, para 7 (Page 7-1, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 5468
+ },
+ {
+  "phase": "planning",
+  "topic": "FTL: reasonable taxi time in FDP calculation",
+  "lvo": false,
+  "text": "While it is often difficult to determine the precise duration of the delay in the aforesaid situations, the crew must ensure that the duration of taxi time factored into their FDP calculation is reasonable and appropriate.",
+  "ref": "OM-A 7.1.1 Flight Time Limitations - Flight Crew, para 8 (Page 7-1, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 5475
+ },
+ {
+  "phase": "deice",
+  "topic": "FTL: continuing after more delay than anticipated (pushback onwards)",
+  "lvo": false,
+  "text": "Having determined the latest chocks-off time, crew experiencing more delays (from pushback onwards) than originally anticipated may elect to continue with the flight if the Commander has consulted with all his crew and determined, at his sole discretion, that it is safe to continue after taking into consideration factors such as fatigue level of the crew, availability of suitable enroute alternates, etc.",
+  "ref": "OM-A 7.1.1 Flight Time Limitations - Flight Crew, para 9 (Page 7-1, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 5478,
+  "note": "Para 10: in communications with crew during extended delays, IOCC will provide the AOC FTL."
+ },
+ {
+  "phase": "policy",
+  "topic": "Runway excursion - contributing factors",
+  "lvo": false,
+  "text": "Common contributing factors to runway excursions include, but are not limited to: (i) errors in take-off or landing performance calculation; (ii) adverse weather conditions; (iii) short runway length; (iv) rush factor; (v) aircraft handling; (vi) landing off an unstabilised approach; (vii) equipment degradation or failures (e.g. brakes, reversers).",
+  "ref": "OM-A 12.9 Departure and Approach Briefings, para 3 Runway Excursion, sub-para 2 Contributing Factors (Page 12-22, Issue 3 Rev 05, 01 APR 2024)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9634,
+  "note": "Sub-para 1 Introduction: prevention of runway excursion is made up of many factors such as runway maintenance, runway condition reporting, aircraft performance, collaborative approach path management, adherence to policies for safe descent, approach planning, and conformance to the stabilised approach criteria."
+ },
+ {
+  "phase": "policy",
+  "topic": "Runway excursion - management and prevention",
+  "lvo": false,
+  "text": "This manual and FCOM 1A provide guidance and procedures in the management and prevention of runway excursions. These include: (i) conduct of briefing prior to departure and arrival; (ii) independent crosscheck of performance calculations for take-off and landing performance; (iii) adherence to promulgated weather and approach minima, as well as crosswind and tailwind limitations; (iv) adherence to stabilisation criteria; (v) adherence to operational policy on wet / contaminated runway; (vi) adherence to All Weather Operations (AWO) / Low Visibility Operations (LVO) procedures; (vii) use of Runway Overrun Protection System (ROPS) where installed.",
+  "ref": "OM-A 12.9 Departure and Approach Briefings, para 3 Runway Excursion, sub-para 3 Management and Prevention (Pages 12-22 to 12-23, Issue 3 Rev 05, 01 APR 2024)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9646
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature altitude corrections - type reference",
+  "lvo": false,
+  "text": "Aircraft Type Reference table. B787: refer to B787 FCOM Vol 1 - Supplementary Procedures - Adverse Weather. A320: refer to A320 FCTM NP-SP-10-1 Barometric Indications Altitude Correction Table. E190: refer to AOM LIMITATIONS - APPROACH LIMITATIONS; AOM NORMAL PROCEDURES - TEMPERATURE COMPENSATION; AOM FLIGHT GUIDANCE CONTROL SYSTEM - VNAV APPROACH TEMPERATURE COMPENSATION.",
+  "ref": "OM-A 12.10.4 Cold Temperature Altitude Corrections (Page 12-26, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9813,
+  "note": "The whole sub-section is this reference table only: OM-A itself gives no correction values, no temperature threshold and no A320 procedure. The A320 Operational References Chapter 10 carries a correction table but OM-A 12.10.4 does not cite it."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature altitude corrections - E190 temperature compensation NOTE",
+  "lvo": false,
+  "text": "NOTE (shown in the E190 row of the table): The temperature compensation function shall not be used unless it is specifically required by the type of approach flown and/or is required by ATC. ATC shall be informed for coordination prior to employing this function.",
+  "ref": "OM-A 12.10.4 Cold Temperature Altitude Corrections, NOTE (Page 12-26, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9829,
+  "note": "Applicability: the NOTE sits in the E190 row of the extracted table; layout is flattened, verify against PDF whether it applies to E190 only."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Wind speed correction to MFA (adjacent to 12.10.4)",
+  "lvo": false,
+  "text": "When operating within 20 nm of terrain whose elevation exceeds 2000 ft AMSL, MFAs are to be increased according to wind speed at altitude / Flight Level. Terrain elevation 2000 - 8000 ft: 0-30 kt +500 ft; 31-50 kt +1000 ft; 51-70 kt +1500 ft; >70 kt +2000 ft. Terrain above 8000 ft: 0-30 kt +1000 ft; 31-50 kt +1500 ft; 51-70 kt +2000 ft; >70 kt +2500 ft. This wind speed correction is accounted for in the OFP generated Minimum Safe Altitudes (MSA).",
+  "ref": "OM-A 12.10.5 Wind Speed Correction, paras 1-2 (Page 12-26, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9837,
+  "note": "Not a cold-weather rule; included because it is the next minimum-altitude correction after 12.10.4. No statement in this text that the OFP MSA includes a cold temperature correction."
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF background - why",
+  "lvo": false,
+  "text": "Runway related accidents, notably runway excursions, are aviation's number one safety risk category. The top contributing factors included poor braking action due to contaminated runways or taxiways and shortfalls in the accuracy and timeliness of runway surface conditions reporting.",
+  "ref": "OM-A 12.18.1 Background, para 1 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10748
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF background - Mu friction coefficient",
+  "lvo": false,
+  "text": "Currently airport operators are providing an assessment of runway surface conditions by measuring the Mu Friction Coefficient. Several studies have shown that there is no direct correlation between the friction coefficient and the airplane's actual braking action. In most cases, this friction coefficient underestimates the actual braking action reported due to runway surface contamination.",
+  "ref": "OM-A 12.18.1 Background, para 2 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10753
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF background - ICAO methodology",
+  "lvo": false,
+  "text": "To help mitigate the risk of excursions, ICAO has developed a standardized methodology for the assessment and reporting of runway surface conditions, known as the Global Reporting Format (GRF). NOTE: The GRF has its origins in the FAA's Take-off and Landing Performance Assessment (TALPA).",
+  "ref": "OM-A 12.18.1 Background, para 3 and NOTE (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10759
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF background - scope",
+  "lvo": false,
+  "text": "The GRF provides a standardized reporting of runway surface conditions in all climates, whether they are wet runway conditions, snow, slush, ice, or frost. It provides a means for airport operators to assess runway surface conditions quickly and accurately, including during rapidly changing conditions such as those experienced during winter or in tropical climates. The resultant assessment and reporting enables Flight Crew to better account for take-off and landing performance as well as provide an improved situation awareness.",
+  "ref": "OM-A 12.18.1 Background, para 4 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10765
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF - State variations",
+  "lvo": false,
+  "text": "Each country may set their own implementation date or implement GRF to a different extent from the ICAO promulgated standard. In the event of a variation, Flight Crew shall consider all pertinent factors and exercise good judgment to ensure a safe level of operations is maintained.",
+  "ref": "OM-A 12.18.1 Background, para 5 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10773
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF - five fundamental elements",
+  "lvo": false,
+  "text": "There are five fundamental elements that define GRF: (a) Runway surface conditions; (b) Runway surface condition descriptors; (c) Runway Condition Assessment Matrix (RCAM); (d) Runway Condition Code (RWYCC); (e) Runway Condition Report (RCR).",
+  "ref": "OM-A 12.18.2 GRF Concept, para 1 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10780
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF - assessment process",
+  "lvo": false,
+  "text": "The GRF methodology commences with inspections of runway surface conditions by trained airport operations staff using the RCAM. Based on these observations and the RCAM, the trained airport operations staff will assess and evaluate the surface and consequently assign a Runway Condition Code (RWYCC).",
+  "ref": "OM-A 12.18.2 GRF Concept, paras 2-3 (Page 12-48, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10786
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF - RCR dissemination",
+  "lvo": false,
+  "text": "The outcome of the evaluation is used to complete a standard report called the Runway Condition Report (RCR). The RCR is then forwarded to air traffic services for dissemination to Flight Crew through the issuance of an ATIS, SNOWTAM, etc.",
+  "ref": "OM-A 12.18.2 GRF Concept, para 4 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10804
+ },
+ {
+  "phase": "policy",
+  "topic": "GRF - crew use of RCR",
+  "lvo": false,
+  "text": "Flight Crew use the information in the RCR to determine aircraft's performance by correlating the RWYCC with performance data provided by the aircraft manufacturer. This helps Flight Crew to accurately calculate their landing performance for the specified runway condition.",
+  "ref": "OM-A 12.18.2 GRF Concept, para 5 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10808
+ },
+ {
+  "phase": "after_landing",
+  "topic": "GRF - pilot reports feed RWYCC upgrade/downgrade",
+  "lvo": false,
+  "text": "Another important element of the GRF is a process that enables Flight Crew to report their own observations of runway conditions, based upon their experience of actual braking action or lateral control, thereby confirming the RWYCC or providing an alert to the airport operators of changing conditions. These may be considered for upgrading or downgrading of a RWYCC by the airport operator.",
+  "ref": "OM-A 12.18.2 GRF Concept, para 6 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10812
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Takeoff performance - RWYCC alone not sufficient",
+  "lvo": false,
+  "text": "RWYCC provides a direct co-relation between the assessed runway surface condition and braking performance. Different contamination types affect aircraft performance differently. Depth of the reported contamination type also affects the aircraft's ability to accelerate for takeoff due to compression of the contaminant and impingement on the airframe. As such the RWYCC alone does not permit an accurate reflection of the effect of the runway surface condition on aircraft take-off performance.",
+  "ref": "OM-A 12.18.3 Takeoff Performance, paras 1-2 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10821
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Takeoff performance - use contaminant type and depth",
+  "lvo": false,
+  "text": "Therefore, the contamination type and depth reported in the RCR shall be used for takeoff performance calculations.",
+  "ref": "OM-A 12.18.3 Takeoff Performance, para 3 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10828
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Takeoff performance - different contaminants per third",
+  "lvo": false,
+  "text": "If different contamination types and depths are reported for different thirds of the runway, the contamination type and depth which results in the more conservative performance should be used.",
+  "ref": "OM-A 12.18.3 Takeoff Performance, para 4 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10830
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance - use RWYCC braking action",
+  "lvo": false,
+  "text": "The braking action as indicated by the RWYCC in the RCR shall be used for landing performance calculation.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 1 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10836
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance - different RWYCC per third",
+  "lvo": false,
+  "text": "If different RWYCCs are reported for different thirds of the runway, the lowest RWYCC within the required runway length should be used. E.g. if the landing and rollout can be completed before the end of the 2nd third of the runway, the lower RWYCC of the 1st and 2nd thirds should be used for landing calculation.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 2 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10838
+ },
+ {
+  "phase": "landing",
+  "topic": "Landing performance - last third POOR",
+  "lvo": false,
+  "text": "When braking action for the last third of the runway is POOR and for the 1st and 2nd thirds of the runway are better than POOR, landing is permitted but crew shall ensure that the landing and rollout can be completed before the last third of the runway.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 3 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10843,
+  "note": "Compare OM-A 12.19.3 para 4 (LVO not permitted when braking action is reported 'poor' for ANY part of the runway) - see CONFLICT item."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance - no RWYCC reported",
+  "lvo": false,
+  "text": "If no RWYCC is reported and only contamination type and depth are reported in the ATIS, crew should use the horizontal version of the RCAM to determine the applicable RWYCC.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 4 (Page 12-49, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10847
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Landing performance - minimum acceptable RWYCC",
+  "lvo": false,
+  "text": "As part of descent preparation, crew should consider the possibility of deteriorating runway conditions and determine a minimum acceptable RWYCC for landing. This will enhance decision-making in response to late-stage AIREP from the preceding landing traffic or information relayed by ATC.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 5 (Page 12-50, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10864
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Mandatory braking action report",
+  "lvo": false,
+  "text": "It is mandatory for Flight Crew to make a report of braking action, if the braking action experienced is worse than reported. Flight Crew shall use standard phraseology of Good / Good to Medium / Medium / Medium to Poor / Poor / Less than Poor.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 6 (Page 12-50, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10868
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Braking action classification",
+  "lvo": false,
+  "text": "Refer to the RCAM for the correct braking action classification, based on aircraft deceleration or directional control observed.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 7 (Page 12-50, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10872
+ },
+ {
+  "phase": "approach",
+  "topic": "Continual assessment of runway conditions",
+  "lvo": false,
+  "text": "Flight Crew must continually assess the reported runway conditions and all prevailing factors, to ensure a safe level of operation.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 8 (Page 12-50, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10874
+ },
+ {
+  "phase": "approach",
+  "topic": "1000 ft gate - landing performance with reported runway condition",
+  "lvo": false,
+  "text": "An approach to land shall not be continued below 1000 ft above aerodrome elevation unless the pilot-in-command is satisfied that, with the reported runway surface condition, the calculated landing performance indicates that a safe landing can be made.",
+  "ref": "OM-A 12.18.4 Landing Performance, para 9 (Page 12-50, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10876
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM figure (OM-A)",
+  "lvo": false,
+  "text": "The RCAM itself is presented as a figure on the two pages following the 12.18.5 heading; nothing but page headers is present in the text extract.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM) (Pages 12-51 and 12-52, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10894,
+  "note": "Figure not in text extract, verify against PDF. A text version of an RCAM is in A320 Operational References Chapter 9 (Item D). Para 4 of 12.18.4 refers to a 'horizontal version of the RCAM', presumably one of these figures."
+ },
+ {
+  "phase": "policy",
+  "topic": "RCAM - four runway surface conditions",
+  "lvo": false,
+  "text": "There are four runway surface conditions described in the RCAM: (a) Dry runway; (b) Wet runway; (c) Slippery wet runway; (d) Contaminated runway. NOTE: Due to the challenges in reporting fluctuations between damp and wet runway conditions in a timely manner, any water film up to 3mm in depth is reported as wet.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 1 and NOTE (Page 12-53, Issue 3 Rev 06, 01 JUN 2025)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10920
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Dry",
+  "lvo": false,
+  "text": "Dry: RWY CC of 6.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.a (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10944
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Wet",
+  "lvo": false,
+  "text": "Wet: (i) runway surface covered by any visible dampness or water up to and including 3mm; (ii) used if there is less than 3mm of WET SNOW, DRY SNOW or SLUSH with a RWYCC of 5/5/5.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.b (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10946
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Frost",
+  "lvo": false,
+  "text": "Frost: (i) consists of ice crystals formed from airborne moisture whose temperature is below freezing; (ii) has a more granular texture than ice.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.c (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10951
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Slush",
+  "lvo": false,
+  "text": "Slush: (i) greater than 3mm of the contaminant has the potential of causing aquaplaning at high speeds; (ii) partially melted or watery snow.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.d (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10955
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Dry snow",
+  "lvo": false,
+  "text": "Dry snow: (i) associated with drifting snow; (ii) divided into two categories: contamination up to 3mm with RWYCC of 5, or contamination of more than 3mm with a RWYCC of 3.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.e (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10959
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Wet snow",
+  "lvo": false,
+  "text": "Wet snow: snow that are relatively warm and contain enough moisture to be able to be well compacted.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.f (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10965
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Compacted snow",
+  "lvo": false,
+  "text": "Compacted snow: solid contaminant that has been compacted into a solid mass such that aircraft tires will run on the surface without further compaction.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.g (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10968
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Dry or Wet snow over Compacted snow",
+  "lvo": false,
+  "text": "Dry or Wet snow over Compacted snow: (i) always a RWYCC code of 3 regardless of depth; (ii) braking deceleration is noticeably reduced for the wheel braking effort applied OR directional control is noticeably reduced.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.h (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10972
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Ice",
+  "lvo": false,
+  "text": "Ice: (i) RWYCC of 1; (ii) braking deceleration is significantly reduced for the wheel braking effort applied OR directional control is significantly reduced.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.i (Page 12-54, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10976
+ },
+ {
+  "phase": "policy",
+  "topic": "Descriptor - Dry or Wet snow over Ice",
+  "lvo": false,
+  "text": "Dry or Wet snow over Ice: normally considered \"LESS THAN POOR\" or a RWYCC CODE 0 and would most likely close the runway unless previously used the upgrade criteria for the underlying ICE.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 2.j (Pages 12-54 to 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10981
+ },
+ {
+  "phase": "policy",
+  "topic": "RCAM format",
+  "lvo": false,
+  "text": "The RCAM is presented in a standardized format for each of the stated runway surface condition descriptors and contaminant depths.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 3 (Page 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10999
+ },
+ {
+  "phase": "after_landing",
+  "topic": "Braking action / lateral control scale",
+  "lvo": false,
+  "text": "To characterise the perceived braking action and lateral control during the landing roll, the following revised scale is used: (a) GOOD; (b) GOOD TO MEDIUM; (c) MEDIUM; (d) MEDIUM TO POOR; (e) POOR; (f) LESS THAN POOR.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 4 (Page 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11001
+ },
+ {
+  "phase": "policy",
+  "topic": "Definition - contaminated runway (25% coverage)",
+  "lvo": false,
+  "text": "The runway surface is visually inspected to determine the runway surface condition based on: (a) Percentage of coverage of contamination in each runway third: (i) a runway is considered to be contaminated when the extent of the coverage is more than 25% of the surface of each runway third; (ii) if the contamination coverage is assessed to be below the 25% threshold in each third, the runway is assumed to be dry.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 5.a (Page 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11009
+ },
+ {
+  "phase": "policy",
+  "topic": "RCAM - type of contaminant",
+  "lvo": false,
+  "text": "(b) Type of contaminant: (i) different contaminants affect the contact area between the tire and runway surface, where the braking force is generated, in different ways; (ii) the RCAM may only be used for classification and determination of the braking performance associated with the listed contaminants. NOTE: For other reportable contaminants (oil, mud, ash, etc), there is a large variance in airplane data or insufficient data to permit an accurate classification. The exception is rubber contamination, for which in-service data indicates that an assumption of RWYCC 3 is an accurate reflection of performance margins.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 5.b and NOTE (Page 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11017
+ },
+ {
+  "phase": "policy",
+  "topic": "RCAM - depth of contaminant (3 mm threshold)",
+  "lvo": false,
+  "text": "(c) Depth of the contaminant: (i) when depth of contamination is up to 3 mm, aircraft braking performance is expected to be similar to that of a wet runway; (ii) above the 3 mm threshold, the adverse impact of friction forces from the contaminants is more significant, leading to a lower RWYCC value.",
+  "ref": "OM-A 12.18.5 Runway Condition Assessment Matrix (RCAM), para 5.c (Page 12-55, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11030
+ },
+ {
+  "phase": "policy",
+  "topic": "RWYCC - definition and format",
+  "lvo": false,
+  "text": "RWYCC is a number describing the runway surface condition to be used in the RCR. It is reported for each third of the runway in the format of n/n/n. Hence, each runway will be segregated into three specific thirds. The percentage of the runway covered by contaminants, contaminant depth and contaminant type should also be reported.",
+  "ref": "OM-A 12.18.6 Runway Condition Code (RWYCC), paras 1-2 (Page 12-56, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11052
+ },
+ {
+  "phase": "policy",
+  "topic": "RWYCC - single contaminant coverage rules",
+  "lvo": false,
+  "text": "When the runway third contains a single contaminant, the RWYCC is determined as follows: (a) if contaminant coverage is less than 10%, a RWYCC of 6 is generated for that third and no contaminant is reported; if all three thirds have less than 10% contaminant coverage, no report is generated. (b) If contaminant coverage falls within 10% and 25%, a RWYCC of 6 is generated for that third and contaminant is reported at 25%. (c) If contaminant coverage is greater than 25%, the RWYCC for that third shall be based on the actual contaminant present.",
+  "ref": "OM-A 12.18.6 Runway Condition Code (RWYCC), para 3 (Page 12-56, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11057
+ },
+ {
+  "phase": "policy",
+  "topic": "RWYCC - multiple contaminants",
+  "lvo": false,
+  "text": "If multiple contaminants are present where the total coverage is more than 25% but no single contaminant covers more than 25% of any runway third, the RWYCC is based upon the judgement by the assessor, considering what contaminant will most likely be encountered by the aeroplane and its likely effect on the aeroplane's performance. Typically, this would be the most widespread contaminant, but this is not an absolute.",
+  "ref": "OM-A 12.18.6 Runway Condition Code (RWYCC), para 4 (Page 12-56, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11066
+ },
+ {
+  "phase": "after_landing",
+  "topic": "RWYCC - upgrade/downgrade by AIREP",
+  "lvo": false,
+  "text": "Flight Crew reports of the braking action experienced (AIREP) can be used to upgrade or downgrade a RWYCC reported. (a) Two consecutive pilot reports of runway braking action of POOR shall trigger an assessment if an RWYCC 2 or better has been reported. (b) For RWYCC 0 assessed by the Airport Operator or pilot reporting of runway braking action as Less Than Poor, the suspension of operations on that runway shall be considered until corrective action has been taken to improve the runway surface conditions. In which case, the RWYCC can only be upgraded to maximum of RWYCC 3. (c) An assigned RWYCC 5, 4, 3 or 2 shall not be upgraded.",
+  "ref": "OM-A 12.18.6 Runway Condition Code (RWYCC), para 5 (Page 12-56, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11072
+ },
+ {
+  "phase": "planning",
+  "topic": "RCR - definition and sections",
+  "lvo": false,
+  "text": "The RCR is a comprehensive standardised report relating to runway surface conditions and its effect on the airplane landing and take-off performance. It consists of two sections: (a) Aeroplane performance calculation section; (b) Situational awareness section.",
+  "ref": "OM-A 12.18.7 Runway Condition Report (RCR), paras 1-2 (Page 12-56, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11085
+ },
+ {
+  "phase": "planning",
+  "topic": "RCR - source tables",
+  "lvo": false,
+  "text": "The tables below list the sources of the provided information in the order in which it appears in the RCR.",
+  "ref": "OM-A 12.18.7 Runway Condition Report (RCR), para 3 (Page 12-57, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11104,
+  "note": "Tables are images; not present in the text extract. Verify against PDF."
+ },
+ {
+  "phase": "planning",
+  "topic": "RCR - worked example notes (performance section)",
+  "lvo": false,
+  "text": "Example RCR, aeroplane performance calculation section: (a) the first number in the RWYCC always means the first third of the runway as in the direction of landing or take-off; (b) when no information is to be reported, NR is indicated; (c) NR is indicated when percentage coverage of contaminant for each runway third is less than 10% or when depth of water is 3mm or less.",
+  "ref": "OM-A 12.18.7 Runway Condition Report (RCR), para 4 (Page 12-58, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11120,
+  "note": "The example RCR itself is an image and is missing from the text extract."
+ },
+ {
+  "phase": "planning",
+  "topic": "RCR - worked example notes (situational awareness section)",
+  "lvo": false,
+  "text": "Example RCR, situational awareness section: (a) reduced runway length information is provided for RWY07L; (b) information regarding presence of snowbanks on RWY 07R; (c) information regarding poor braking action on TWY B.",
+  "ref": "OM-A 12.18.7 Runway Condition Report (RCR), para 4 (Page 12-58, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11136,
+  "note": "Example image missing from text extract."
+ },
+ {
+  "phase": "policy",
+  "topic": "LVO not permitted - windshear, turbulence, braking action poor",
+  "lvo": true,
+  "text": "Operations in Low Visibility are NOT permitted in windshear or turbulent conditions or when braking action is reported to be \"poor\" for any part of the runway.",
+  "ref": "OM-A 12.19.3 Operating Limitations, para 4 (Page 12-61, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11297,
+  "note": "Found by grep for 'braking action'; sits in the LVO section (12.19), which was outside this extractor's assigned ranges and may be duplicated by another extractor. Marked lvo true because the rule is LVO-specific."
+ },
+ {
+  "phase": "policy",
+  "topic": "CAT II/III wind limits reference; autoland policy",
+  "lvo": true,
+  "text": "The maximum surface wind components for CAT II/III automatic approach, landing and rollout are found in the respective aircraft type FCOMs. Crew are to note that in an event of a subsequent failure in Fail Passive mode, manual landing is prohibited under CAT II/III conditions. It is the Company's policy that all approaches and landings in actual CAT II/III conditions shall be completed using Autoland. In actual CAT II/III conditions, if the landing cannot be completed due to a malfunction of the autoland system, a go-around is required.",
+  "ref": "OM-A 12.19.3 Operating Limitations, paras 5-8 (Page 12-61, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11300,
+  "note": "Adjacent to the braking-action rule; outside assigned ranges, likely duplicated by the LVO extractor. A320 Operational References Ch 8 gives a wind-limit table (see those items)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Autobrake setting in low visibility",
+  "lvo": true,
+  "text": "The appropriate autobrake setting should be selected to expedite stopping when landing in low visibility. A320 (Med): CAT II - If Available; CAT IIIA - If Available; CAT IIIB - Mandatory. B787 (3 or 4): If Available for CAT II, CAT IIIA and CAT IIIB.",
+  "ref": "OM-A 12.19.7 Automatic Systems Usage, para 3 Autobrakes (Page 12-66, Issue 3 - stamp not read, verify)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11528,
+  "note": "Outside assigned ranges (read to cross-check Operational References Ch 8 'Autobrake recommended (Mandatory for CAT IIIB)'); consistent. Page/revision stamp not confirmed."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - braking action check",
+  "lvo": true,
+  "text": "In addition to the normal approach briefing, the Commander shall include the following for CAT II/III operations: (a) verify crew qualifications; (b) review Technical Log and verify aircraft recency; (c) verify Low Visibility Procedures in force; (d) check that the Aerodrome/Runway is in the List of Approved CAT II/III Aerodromes/Runways; (e) verify RVR for the runway is adequate for the approach; (f) verify braking action reported is not \"Poor\"; (g) verify status of aerodrome facilities i.e. ILS, approach and runway lighting; (h) verify aircraft systems serviceability and check the applicable Required Equipment List (for Commencement of Approach); (i) set the correct applicable minima; (j) review individual crew approach procedures; (k) review CAT II/III callouts; (l) review additional ATC calls; (m) review CAT II/III turn-offs and expected taxi route; (n) familiarize with Automation malfunctions and warnings; (o) set seat position for correct eye level reference.",
+  "ref": "OM-A 12.19.9 Operational Procedures, para 5 CAT II/III Approach Preparation (Page 12-68, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11624,
+  "note": "Found by grep for 'braking action'; LVO section, may be duplicated by another extractor."
+ },
+ {
+  "phase": "approach",
+  "topic": "After a go-around (CAT II/III) - re-assess runway conditions",
+  "lvo": true,
+  "text": "After a go-around, if another approach is planned: (i) re-assess the status of the aircraft i.e. refer to the Required Equipment List; (ii) re-assess the weather and runway conditions; (iii) consider another approach at a different category if available e.g. downgrading from CAT II to CAT I.",
+  "ref": "OM-A 12.19.10 Go-Around Criteria, para 3 (Page 12-71, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11792,
+  "note": "Found by grep for 'runway condition'; LVO section, may be duplicated."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland and CAT II/III call-outs - RA and reference to Operational References",
+  "lvo": true,
+  "text": "The Radio Altimeter (RA) shall be used for all call-outs when conducting approaches in Low Visibility. Refer to respective aircraft type Operational References (A320) and QRH (B787) for the call-outs that are required for all autolands (which include CAT II/III landings) in addition to the Standard Call-outs.",
+  "ref": "OM-A 12.19.11 Autoland and CAT II/III Call-Outs, paras 1-2 (Page 12-71, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11799,
+  "note": "This is the OM-A pointer to the call-out table in A320 Operational References Ch 8 (Page 8-3)."
+ },
+ {
+  "phase": "planning",
+  "topic": "EDTO enroute alternate - crosswind vs runway condition",
+  "lvo": false,
+  "text": "When determining the usability of an Instrument Approach (IAP), forecast wind plus any gusts should be within operating limits, and within the maximum crosswind limitations taking into account the runway condition (dry, wet or contaminated) plus any reduced visibility limits.",
+  "ref": "OM-A 12.23.6 EDTO Enroute Alternate Aerodromes, para 2.b (Page 12-113, Issue 3 Rev 05, 01 APR 2024)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 13826,
+  "note": "Context: EDTO enroute alternate planning minima (precision: DH/DA +200 ft and visibility +800 m, CAT I only; non-precision or circling: MDH/MDA +400 ft and visibility +1500 m). Para 2.c: a TEMPO or PROB 40 of fog, mist, haze, dust/sandstorm and continuous precipitation that may reduce visibility below these minima disqualifies the aerodrome as EDTO enroute alternate."
+ },
+ {
+  "phase": "planning",
+  "topic": "EDTO critical fuel - engine anti-ice allowance",
+  "lvo": false,
+  "text": "For computation of the EDTO critical fuel reserves (EASA AMC 20-6 Rev 2), the diversion fuel includes: (a) fuel to fly to an enroute alternate considering, at the most critical point, failure of one engine (1E), or simultaneous engine failure and depressurization (1D), or depressurization alone (2D), whichever is more limiting; (b) 15 minutes holding at 1500 ft; (c) instrument approach and landing; (d) errors in wind forecasting (5% wind speed factor on actual forecast wind speeds); (e) deterioration in cruise fuel burn performance; (f) any CDL or MEL item; (g) 2% of diversion trip fuel for engine anti-ice use; (h) fuel to account for APU use.",
+  "ref": "OM-A 12.23.8 EDTO Critical Fuel Scenario, para 3 (Page 12-114, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 13884,
+  "note": "Only item (g) is icing-related."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "EDTO fuel monitoring - 'icing condition' reserve",
+  "lvo": false,
+  "text": "Flight crew must make every effort to minimize fuel consumption for possible critical use. Minimum critical fuel (EDTO critical fuel reserve) required in flight (unlike the OFP plan fuel which is only for dispatch planning) should be based on actual prevailing conditions (weather, approach etc.). Take note that critical diversion fuel in OFP includes 'icing condition' reserve which may not be required if no icing is forecasted.",
+  "ref": "OM-A 12.23.12 In-Flight Monitoring, para 7.c Fuel Monitoring (Page 12-120, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14185
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM information source",
+  "lvo": false,
+  "text": "Meteorological information for specific areas is contained in the Meteorological section of the Jeppesen Reference Manual. SNOWTAM information is also contained in the Tables & Codes section.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 1.c (Page 12-132, Issue 3 Rev 05, 01 APR 2024)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14718,
+  "note": "A320 Operational References Chapter 9 also carries a SNOWTAM decode."
+ },
+ {
+  "phase": "policy",
+  "topic": "Captain as PF - contaminated/slippery runway and other situations",
+  "lvo": false,
+  "text": "The Captain shall be the PF in the following situations: (i) adverse weather conditions; (ii) contaminated/slippery runway; slippery taxiway operations; (iii) CAT II/III operations (A320 and B787 only); (iv) whenever an Autoland is required to be accomplished (A320 and B787 only); (v) circling approaches; (vi) visual and non-precision approaches without visual glide path guidance (PAPI, VASI); (vii) diversion to an unfamiliar aerodrome; (viii) anytime he deems it necessary to assume control of the aircraft. NOTE: 180 degree turn on the runway shall be accomplished by the Captain, where a turning node associated with the runway is not available.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 5 Captain as PF (Page 12-134, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14856,
+  "note": "Items (iii) and (iv) are LVO/autoland related."
+ },
+ {
+  "phase": "policy",
+  "topic": "First Officer as PF - weather / crosswind limits",
+  "lvo": false,
+  "text": "A Commander may, at his absolute discretion, permit First Officers to carry out route flying under his supervision, taking into account: (i) experience level of the First Officer; (ii) aircraft technical status; (iii) aerodrome environment - terrain, approach aids, visual illusions, runway length, etc.; (iv) for take-off, the visibility is 800m or better and the crosswind component is 20 knots or less; (v) for landing, the visibility is 3 km or better, the ceiling is 500ft or higher and the crosswind component is 15 knots or less; (vi) prevailing weather - thunderstorms, gusts, turbulence etc.; (vii) requirements of Para 1.9.8, First Officer Route Flying.",
+  "ref": "OM-A 12.24.2 Weather Requirements, para 6.a First Officer / Junior First Officer as PF (Page 12-135, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14884,
+  "note": "Para 6.c: these restrictions are not applicable to a command trainee undergoing line training with an instructor. Para 7.b SO/JFO in IOE 1 limits: visibility 5 km or better; cloud ceiling 1000 ft or higher; crosswind 10 kt or less with no gust factor; no tailwind."
+ },
+ {
+  "phase": "deice",
+  "topic": "De-icing and anti-icing on the ground - responsibility",
+  "lvo": false,
+  "text": "The conduct and control of ground de-icing / anti-icing operations is carried out by ground maintenance personnel in accordance with the Aircraft Ground De-icing / Anti-icing Manual published by Engineering Division.",
+  "ref": "OM-A 12.24.14 Aeroplane, Passengers and Cargo Handling Procedures, para 1.a De-Icing And Anti-Icing On The Ground (Page 12-147, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15527
+ },
+ {
+  "phase": "deice",
+  "topic": "De-icing and anti-icing on the ground - further information",
+  "lvo": false,
+  "text": "Further information on aircraft icing, de-icing / anti-icing can be found in the FCTM, FCOM Supplementary Procedures Adverse Weather, and the FSI titled 'De-Icing / Anti-Icing Fluids & Holdover Times' (HOT).",
+  "ref": "OM-A 12.24.14 Aeroplane, Passengers and Cargo Handling Procedures, para 1.b (Page 12-147, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15532,
+  "note": "This two-line paragraph is the entire OM-A treatment of ground de-icing/anti-icing; the rest of 12.24.14 is manifests, headcount, upgrading, offloading (not weather-related)."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Special air-report - moderate or severe icing",
+  "lvo": false,
+  "text": "Crew are required to report special observations of the following conditions encountered or observed during flight: (a) moderate or severe turbulence; (b) moderate or severe icing; (c) severe mountain wave; (d) thunderstorms, with/without hail, that are observed, embedded, widespread or in squall lines; (e) thunderstorms, with hail, that are obscured, embedded, widespread or in squall lines; (f) heavy dust storm or heavy sandstorm; (g) volcanic ash cloud; (h) pre-eruption volcanic activity or a volcanic eruption.",
+  "ref": "OM-A 12.25.5 Meteorological and Volcanic Activity Reporting, para 4 (Page 12-155, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15960,
+  "note": "Items (d) and (e) as printed overlap ('with/without hail ... observed' vs 'with hail ... obscured'); wording copied as in source."
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "Incident report after met encounter (incl. moderate/severe icing)",
+  "lvo": false,
+  "text": "An incident report shall be submitted if Crew encounter any of the meteorological conditions stipulated above.",
+  "ref": "OM-A 12.25.5 Meteorological and Volcanic Activity Reporting, para 5 (Page 12-155, Issue 3 Rev 07, 01 JUN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15976
+ },
+ {
+  "phase": "climb_cruise",
+  "topic": "PIREP content (example: severe icing)",
+  "lvo": false,
+  "text": "Communications with other aircraft can be made on VHF inter-pilot air-to-air frequency 123.45 MHz for the purpose of PIREPs. At a minimum, provide as many of the following: (a) location relative (reference to waypoints or VOR stations); (b) altitude of your aircraft; (c) type of aircraft; (d) time of the weather observation (example: \"five minutes ago\" or \"1655 Zulu\"); (e) one or more weather observations (example: \"continuous moderate turbulence\" or \"severe icing\").",
+  "ref": "OM-A 12.25.6 Pilot Report, para 3 (Page 12-156, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 16001
+ },
+ {
+  "phase": "approach",
+  "topic": "RNAV 1 terminal procedures - cold temperature baro corrections",
+  "lvo": false,
+  "text": "Barometric altitude corrections for cold temperature must be applied when appropriate.",
+  "ref": "OM-A 12.25.11 Performance Based Navigation, para 15 RNAV 1 Terminal Area Procedures (Basic RNP 1), sub-para d Operational Procedures, item xi (Page 12-172, Issue 3 Rev 04, 01 OCT 2023)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 16824,
+  "note": "Item xii next to it: required climb gradients and altitude constraints must be met by the aircraft performance."
+ },
+ {
+  "phase": "other",
+  "topic": "Line ~18605-18615 is volcanic ash, not cold weather",
+  "lvo": false,
+  "text": "The passage at lines ~18605-18615 is 12.25.24 Monitoring Volcanic Activities: 'Aircraft ventilation, hydraulic, electronic and air data systems can also be contaminated' by volcanic ash. No cold-weather / runway-contamination content.",
+  "ref": "OM-A 12.25.24 Monitoring Volcanic Activities, para 1.a (Page 12-209 approx, stamp not read)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 18605,
+  "note": "Not extracted further: outside the cold-weather / LVO scope."
+ },
+ {
+  "phase": "other",
+  "topic": "OM-A grep coverage: terms with no operative hits",
+  "lvo": false,
+  "text": "Whole-file case-insensitive search of OM-A found NO occurrences relevant to operations for: holdover (other than the FSI title in 12.24.14), 'fuel temperature', 'freez' (other than the frost descriptor), 'cold' (other than 12.10.4, 12.25.11 item xi and a medical 'quick cold' remedy), RCAM/SNOWTAM/braking action outside 12.18, 12.19 and 12.24.2. OM-A contains no cold-weather operations chapter, no holdover-time rules, no post de-icing check procedure, no contaminated-runway crosswind table and no cold-soak / fuel-temperature guidance; it defers to FCTM, FCOM Supplementary Procedures Adverse Weather, the Engineering Aircraft Ground De-icing / Anti-icing Manual and the HOT FSI.",
+  "ref": "OM-A whole document (Issue 3 Revision 7) - search result",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 1,
+  "note": "Excluded as out of scope: dry ice carriage (8.3.2), contaminated food/fuel/cabin air, volcanic ash contamination."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ALAR risk assessment - Environment items (incl. Cold Temperature Effects)",
+  "lvo": false,
+  "text": "ALAR Risk Assessment Checklist, Environment group: Terrain **; High Airport Elevation **; Visibility restrictions, e.g. weather, night, smoke, haze, etc **; Visual illusions e.g. short/narrow/wet runway, terrain, etc **; Winds e.g. x-wind, gusts, tailwind, Windshear **; Cold Temperature Effects **.",
+  "ref": "A320 Operational References Ch 7 ALAR Risk Assessment Checklist - Environment (Page 7-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 878,
+  "note": "The meaning of the star ratings (* / ** / ***) is not explained in the lines read (864-890); check the head of the checklist in the PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ALAR risk assessment - other groups on the same list",
+  "lvo": false,
+  "text": "Flight Crew: Long Duty Period - reduced alertness **. Airport Services and Equipment: No Approach Radar Service ***; Unfamiliar airport / procedures **; Minimal or no approach / runway lights *; No VASIS / PAPI *; Foreign Destination / Language problems *. Expected Approach: Non-precision or circling approach ***; Visual approach in darkness **; Possible late runway change **; No published STAR *. Aircraft Equipment: No GPWS or EGPWS ***; No Radio Altimeter ***; No Windshear Warning System **; No TCAS **.",
+  "ref": "A320 Operational References Ch 7 ALAR Risk Assessment Checklist (Page 7-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 864,
+  "note": "Surrounding list for 'Cold Temperature Effects'. Only the lower part of the checklist (from 'Flight Crew') was read; earlier lines of the page may hold more items."
+ },
+ {
+  "phase": "taxi",
+  "topic": "LVTO departure preparation - CREW",
+  "lvo": true,
+  "text": "DEPARTURE PREPARATION - CREW: CIC briefed to conduct PA to PAX to disable PED. Both members certified. Seating position appropriate. Use of Landing Lights briefed. No checks to be conducted while taxying.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - Low Visibility Takeoff (LVTO), Departure Preparation - CREW (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 926
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVTO take-off minima",
+  "lvo": true,
+  "text": "TAKE-OFF MINIMA: Applicable airport take-off minima, or RVR150, whichever is higher (footnotes 1, 2). Footnote 1: When multiple RVR is reported, all reported points (TDZ, Mid, Rollout) must be at or above the required minima. Footnote 2: The reported TDZ RVR can be replaced by pilot assessment.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - Low Visibility Takeoff (LVTO), Take-off Minima and footnotes 1-2 (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 933,
+  "note": "Source prints 'RVR150' with no unit."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "LVTO - airport LVP",
+  "lvo": true,
+  "text": "AIRPORT: Low visibility procedures (LVP) in force.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - Low Visibility Takeoff (LVTO), Airport (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 936
+ },
+ {
+  "phase": "planning",
+  "topic": "LVTO - take-off alternate",
+  "lvo": true,
+  "text": "TAKE-OFF ALTERNATE: Determine approach minima requirements and take-off alternate, if required (footnote 3). Footnote 3: A take-off alternate airport, other than the departure airport, shall be nominated and filed with ATC if the prevailing weather at the airport of departure is below the applicable approach minima.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - Low Visibility Takeoff (LVTO), Take-off Alternate and footnote 3 (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 938
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - CREW",
+  "lvo": true,
+  "text": "APPROACH PREPARATION - CREW: CIC briefed to conduct PA to PAX to disable PED. Both members certified. Seating position appropriate. Use of Landing Lights briefed.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Approach Preparation - CREW (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 951
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - APPROACH MINIMA",
+  "lvo": true,
+  "text": "APPROACH MINIMA: Applicable approach minima or company approved approach minima (as below), whichever is higher.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Approach Preparation - Approach Minima (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 957
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - AERODROMES / RUNWAYS",
+  "lvo": true,
+  "text": "AERODROMES / RUNWAYS: Approved as per OM (A). Operational category determined. Low visibility procedures (LVP) in force.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Approach Preparation - Aerodromes / Runways (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 960
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - AIRCRAFT",
+  "lvo": true,
+  "text": "AIRCRAFT: Check ECAM Status and QRH OPS Required Equipment for CAT2 and CAT3 for aircraft approach category. Check Techlog LAST SATIS AUTOLAND, DDL & MEL. Autobrake recommended (Mandatory for CAT IIIB). Continuously monitor for aircraft approach category.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Approach Preparation - Aircraft (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 964,
+  "note": "Consistent with OM-A 12.19.7 para 3 (A320 autobrake Med: If Available for CAT II / IIIA, Mandatory for CAT IIIB)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "CAT II/III approach preparation - ALTERNATE",
+  "lvo": true,
+  "text": "ALTERNATE: Determine fuel & WX requirements.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Approach Preparation - Alternate (Page 8-1, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 970
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III weather limits - wind",
+  "lvo": true,
+  "text": "WEATHER LIMITS: No \"WINDSHEAR\" reported. WIND LIMITS (HEADWIND / CROSSWIND / TAILWIND): A320 CEO 30 / 20 / 10; A320 NEO 30 / 20 / 10; A320 NEO OEI 30 / 15 / 10; A321 NEO 15 / 10 / 10.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Weather Limits (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 987,
+  "note": "Units are not printed in the table (column header is 'HEADWND'); presumably knots - verify. No separate CEO OEI or A321 NEO OEI row is given. Layout of 'No WINDSHEAR reported / WIND LIMITS' header is flattened in the extract."
+ },
+ {
+  "phase": "approach",
+  "topic": "CAT II/III weather limits - braking action",
+  "lvo": true,
+  "text": "BRAKING ACTION: Not reported as \"POOR\" or \"LESS THAN POOR\".",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Weather Limits - Braking Action (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 994,
+  "note": "OM-A 12.19.3 para 4 and 12.19.9 para 5.f say only 'poor' (for any part of the runway)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Company approved approach minima - CAT II",
+  "lvo": true,
+  "text": "COMPANY APPROVED APPROACH MINIMA - CAT II: DH 100 ft; RVR 300m / Advisory / Advisory.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Company Approved Approach Minima (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 997,
+  "note": "The three RVR values are not labelled in the table; by position they read as TDZ / Mid / Rollout (the order used in LVTO footnote 1) - verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Company approved approach minima - CAT III A",
+  "lvo": true,
+  "text": "COMPANY APPROVED APPROACH MINIMA - CAT III A: DH 50 ft; RVR 200m / 200m / Advisory.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Company Approved Approach Minima (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 999,
+  "note": "RVR positions unlabelled in source (presumably TDZ / Mid / Rollout)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Company approved approach minima - CAT III B",
+  "lvo": true,
+  "text": "COMPANY APPROVED APPROACH MINIMA - CAT III B: DH 25 ft; RVR 100m / 100m / 100m.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Company Approved Approach Minima (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1001,
+  "note": "RVR positions unlabelled in source (presumably TDZ / Mid / Rollout)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Permissible G/S angles for autoland",
+  "lvo": true,
+  "text": "PERMISSIBLE G/S ANGLES FOR AUTOLAND (MIN ANGLE / MAX ANGLE): A320 CEO -2.5 degrees / -3.15 degrees; A320 NEO -2.5 degrees / -3.25 degrees; A321 NEO -2.5 degrees / -3.25 degrees.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Permissible G/S Angles for Autoland (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1003
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland NOTE 1 - A321 NEO one reverser inoperative",
+  "lvo": true,
+  "text": "NOTE 1: A321 NEO: With one thrust reverser inoperative (including OEI) - idle reverse only.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 1 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1009,
+  "note": "Applicability: A321 NEO."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland NOTE 2 - A320 CEO OEI config",
+  "lvo": true,
+  "text": "NOTE 2: A320 CEO OEI Autoland: Only Config FULL is approved for use (FCOM-LIM-AFS-20-ENGINE OUT).",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 2 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1010,
+  "note": "Applicability: A320 CEO, one engine inoperative."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland NOTE 3 - A321 NEO minimum weight",
+  "lvo": true,
+  "text": "NOTE 3: A321 NEO, the minimum aircraft weight for automatic landing and rollout is 51000kg.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 3 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1012,
+  "note": "Applicability: A321 NEO."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland NOTE 4 - ECAM / switching complete by 1000 ft AAL",
+  "lvo": true,
+  "text": "NOTE 4: All ECAM procedures and instrument switching complete before 1000 ft AAL.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 4 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1013
+ },
+ {
+  "phase": "failures",
+  "topic": "Autoland NOTE 5 - no system resets below 1000 ft AAL",
+  "lvo": true,
+  "text": "NOTE 5: No system resets allowed below 1000 ft AAL.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 5 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1014
+ },
+ {
+  "phase": "failures",
+  "topic": "Autoland NOTE 6 - no downgrading below 1000 ft AAL",
+  "lvo": true,
+  "text": "NOTE 6: No down grading to a lower category below 1000 ft AAL.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 6 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1015
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland NOTE 7 - no manual landing in actual CAT II/III",
+  "lvo": true,
+  "text": "NOTE 7: No manual landing in actual CAT II/III conditions.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, NOTE 7 (Page 8-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1016,
+  "note": "Matches OM-A 12.19.3 para 7 (all approaches and landings in actual CAT II/III conditions shall be completed using Autoland)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland / CAT II/III callout - 350 ft RA",
+  "lvo": true,
+  "text": "At 350 ft RA - PM callout: 'LAND' or 'NO LAND'. PF response: \"CHECKED\" or \"GO AROUND\". PM: check ILS course on PFD; remain 'head down' for the remainder of the approach. PF: continue outside scanning.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - At 350' RA (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1034,
+  "note": "Two-column table (CALLOUT PM / RESPONSE PF); the non-callout action lines are allocated to PM/PF by column position in the extract - verify against PDF."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland / CAT II/III callout - DA +100 ft",
+  "lvo": true,
+  "text": "DA +100 ft - PM: monitor \"Hundred Above\" (auto callout). PF response: \"CHECKED\".",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - DA +100' (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1038,
+  "note": "Row label is printed 'DA +100'' although the next row is 'DH'."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland / CAT II/III callout - DH",
+  "lvo": true,
+  "text": "DH - PM: monitor \"Minimum\" (auto callout). PF response: \"CONTINUE\" if external visual references are sufficient.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - DH (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1039,
+  "note": "The table gives no PF response wording for insufficient visual reference at DH; go-around criteria are in OM-A 12.19.10 (not assigned)."
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland callout - 40 ft RA",
+  "lvo": true,
+  "text": "40 ft RA - PM callout: \"FLARE\" or \"NO FLARE\". PF: if 'NO FLARE', carry out a go-around.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - 40' RA (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1041
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland callout - 30 ft RA",
+  "lvo": true,
+  "text": "30 ft RA - PM callout: \"IDLE\" or \"NO IDLE\". PF: if 'NO IDLE', move thrust levers to idle.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - 30' RA (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1042
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland callout - 10 ft RA",
+  "lvo": true,
+  "text": "10 ft RA - PM: monitor \"Retard, Retard.\" (auto callout). PF: retard both thrust levers to IDLE.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - 10' RA (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1043
+ },
+ {
+  "phase": "landing",
+  "topic": "Autoland callout - touchdown / rollout",
+  "lvo": true,
+  "text": "At touchdown - PM callout: \"ROLL OUT\" or \"NO ROLL OUT\". PF: if 'NO ROLL OUT', disengage the autopilot and take over the directional control. Disengage the APs at the end of the roll out.",
+  "ref": "A320 Operational References Ch 8 All Weather Operations - CAT II/III Approach and Landing, Task Sharing & Standard Callouts Review - At touchdown (Page 8-3, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1044
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM format figure",
+  "lvo": false,
+  "text": "Chapter 9 opens with a section titled SNOWTAM covering two pages (9-1 and 9-2) that contain only figures; nothing is present in the text extract.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM (Pages 9-1 and 9-2, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1081,
+  "note": "Figure not in text extract, verify against PDF. Revision highlights (line 137-138) state: Ch 9 'Updated SNOWTAM format', 9.1 'Updated SNOWTAM decoding'."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM structure",
+  "lvo": false,
+  "text": "The SNOWTAM has 2 sections and conforms to the Runway Condition Report (RCR) in content and format, an element of ICAO's Global Reporting Format (GRF) implemented in November 2021. Section 1 Aeroplane Performance Section: Item A Aerodrome Location Indicator; Item B Date and Time of Assessment; Item C Lower Runway Designator Number; Item D Runway Condition Code (each runway third); Item E Percent Coverage (each runway third); Item F Depth of Loose Contaminant (each runway third); Item G Condition Description for each third; Item H Width of RWY to which the RWY CCs apply. Section 2 Situational Awareness Section: Item I Reduced Runway Length; Item J Drifting Snow on the Runway; Item K Loose Sand on the Runway; Item L Chemical Treatment on RWY; Item M Snow Banks on the Runway; Item N Snow Banks on the Taxiway; Item O Snow Banks adjacent to the Runway; Item P Taxiway Conditions; Item R Apron Conditions; Item S Measured Friction Coefficient; Item T Plain Language Remarks.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding (Page 9-3, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1107
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item A / B / C",
+  "lvo": false,
+  "text": "Item A: Aerodrome location indicator (four-letter) of the aerodrome for which the SNOWTAM is issued (example: WSSS = Singapore/Changi). Item B: Date and time of assessment of the runway surface condition (eight-figure group: month, day, hour and minute in UTC; example 03011830 = March 1st 18 hours 30 minutes UTC). Item C: Lower runway designator number (example: for Runway 02L/20R, 02L should be reported as 02<20).",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Items A-C (Page 9-4, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1142,
+  "note": "Item C example text '02L should be reported as 02<20' is as extracted; looks garbled, verify against PDF."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item D - RWYCC",
+  "lvo": false,
+  "text": "Item D: Runway condition code for each third of the runway. Only one digit (0, 1, 2, 3, 4, 5 or 6) is inserted for each runway third, separated by an oblique stroke (n/n/n). RWYCC is determined during the assessment of the runway surface condition, in accordance with the provisions of the PANS-Aerodrome and the Runway Condition Assessment Matrix (RCAM). (Example 3/2/6: RWYCC for the first part of runway 02L is 3, second part is 2 and third part is 6.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Item D (Page 9-4, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1155
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 6",
+  "lvo": false,
+  "text": "RWYCC 6 - Runway state/contaminant: DRY. Downgrade assessment criteria: none (-). AIREP: none (-).",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 6 (Page 9-4, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1168,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 5",
+  "lvo": false,
+  "text": "RWYCC 5 - Damp; Wet (up to 3 mm (1/8 in) of water); Slush up to 3 mm (1/8 in); Dry snow up to 3 mm (1/8 in); Wet snow up to 3 mm (1/8 in); Frost. Observation: braking deceleration is normal for the wheel braking effort applied; directional control is normal. AIREP: GOOD.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 5 (Page 9-4, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1169,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 4",
+  "lvo": false,
+  "text": "RWYCC 4 - Compacted snow, OAT at or below -15 deg C. Observation: braking deceleration and controllability is between Good and Medium. AIREP: GOOD TO MEDIUM.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 4 (Page 9-4, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1180,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 3",
+  "lvo": false,
+  "text": "RWYCC 3 - Dry snow more than 3 mm (1/8 in), up to 100 mm (4 in); Wet snow more than 3 mm (1/8 in), up to 30 mm (6/5 in); Compacted snow, OAT above -15 deg C; Dry snow over compacted snow; Wet snow over compacted snow; Slippery wet. Observation: braking deceleration is noticeably reduced for the wheel braking effort applied; directional control may be reduced. AIREP: MEDIUM.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 3 (Page 9-5, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1200,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF. Extract prints 'snow Slippery wet' on one line: 'Slippery wet' is taken as a separate RWYCC 3 entry."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 2",
+  "lvo": false,
+  "text": "RWYCC 2 - Standing water more than 3 mm (1/8 in), up to 13 mm (1/2 in); Slush more than 3 mm (1/8 in), up to 13 mm (1/2 in). Observation: braking deceleration and controllability is between Medium and Poor; potential for hydroplaning exists. AIREP: MEDIUM TO POOR.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 2 (Page 9-5, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1217,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 1",
+  "lvo": false,
+  "text": "RWYCC 1 - Ice (cold & dry). Observation: braking deceleration is significantly reduced for the wheel braking effort applied; directional control may be significantly reduced. AIREP: POOR.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 1 (Page 9-5, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1228,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - RWYCC 0",
+  "lvo": false,
+  "text": "RWYCC 0 - Wet ice; Water on top of compacted snow; Dry snow or wet snow over ice. Observation: braking deceleration is minimal to non-existent for the wheel braking effort applied; directional control may be uncertain. AIREP: Less than Poor.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM row RWYCC 0 (Page 9-5, Issue 3 Rev 05, 27 JUL 2026). Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1231,
+  "note": "RCAM reconstructed from a scrambled multi-column layout; rows read as unambiguous but verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "RCAM - legend",
+  "lvo": false,
+  "text": "Source: A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS. AIREP: Special Air Report of Braking Action. RWYCC: Runway Condition Code.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Item D RCAM legend (Page 9-5, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1238,
+  "note": "The matrix shows no contaminant-depth entries above 100 mm dry snow / 30 mm wet snow / 13 mm water or slush, and no crosswind limits per RWYCC; those are not in this document."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item E - percent coverage",
+  "lvo": false,
+  "text": "Item E: Percent coverage is reported as NR (less than 10% or DRY), 25 (10-25 %), 50 (26-50 %), 75 (51-75 %) or 100 (76-100 %) for each runway third, separated by an oblique stroke. (Example 50/25/NR: coverage at the first runway third of RWY 08L is 50 % (between 26 to 50%), at the second part 25 % (between 10 to 25 %) and less than 10 % at the third part of the runway.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Item E (Page 9-5, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1241
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item F - depth of loose contaminant",
+  "lvo": false,
+  "text": "Item F: Depth of loose contaminant for each runway third. When provided, insert in millimetres for each runway third, separated by an oblique stroke (nn/nn/nn or nnn/nnn/nnn). Depth should be reported in 2 or 3 digits (i.e. 05 for 5mm, 115 for 115mm, etc.) and the units of measurement (mm) is not reported/inserted. This information is only reported for the following contamination types: [table missing in extract]. For contaminants other than STANDING WATER, SLUSH, WET SNOW or DRY SNOW, the depth is not reported; the position of this type of information in the information string is then identified by /NR/. (Example 06/05/04: depth of the contaminant in the first part of runway is 6mm, in the second part 5mm and in the third part 4mm.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Item F (Page 9-6, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1263,
+  "note": "The small table listing the contamination types (and probably the depths from which each is reported) is an image and is missing from the extract; verify against PDF. From the following sentence the types are STANDING WATER, SLUSH, WET SNOW, DRY SNOW."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item G - condition description",
+  "lvo": false,
+  "text": "Item G: Condition description for each runway third; insert any of the following, separated by an oblique stroke: 1 COMPACTED SNOW; 2 DRY SNOW; 3 DRY SNOW ON TOP OF COMPACTED SNOW; 4 DRY SNOW ON TOP OF ICE; 5 FROST; 6 ICE; 7 SLUSH; 8 STANDING WATER; 9 WATER ON TOP OF COMPACTED SNOW; 10 WET; 11 WET ICE; 12 WET SNOW; 13 WET SNOW ON TOP OF COMPACTED SNOW; 14 WET SNOW ON TOP OF ICE; 15 DRY (only reported when there is no contaminant). (Example WET SNOW/SLUSH/SLUSH: 'Wet snow' for the first part of runway, 'Slush' for the second and third parts.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Item G (Page 9-7, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1298
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item H - width",
+  "lvo": false,
+  "text": "Item H: Width of runway to which the runway condition codes apply. Insert the width in meters (without units of measurement), if it is less than the published runway width. (Example 35: published width of RWY 08L/26R is 45m and the RCR applies to 35m of it.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 1 Item H (Page 9-7, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1317
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Section 2 - general rules",
+  "lvo": false,
+  "text": "1. Elements in the situational awareness section end with a full stop. 2. Elements for which no information exists, or where the conditional circumstances for publication are not fulfilled, are left out completely. 3. The situational awareness section shall be separated from the aeroplane performance calculation section by an empty line.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - general 1-3 (Page 9-8, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1336
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item I - reduced runway length",
+  "lvo": false,
+  "text": "Item I: Reduced runway length. Insert the applicable runway designator and available length in meters. This information is conditional when a NOTAM has been published with a new set of declared distances, i.e. when the runway length is reduced, this item should be included in the SNOWTAM and a NOTAM should also be issued with the new available declared distances (TORA, TODA, ASDA and LDA). (Example: RWY 08L REDUCED TO 2800.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Item I (Page 9-8, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1344
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item J - drifting snow",
+  "lvo": false,
+  "text": "Item J: Drifting snow on the runway. When reported, insert \"DRIFTING SNOW\". Drifting snow is an ensemble of snow particles raised by the wind to small heights above the ground. In the SNOWTAM format it refers to the airport (the whole movement area), not a specific runway. However, for large airports with several runways where drifting snow could exist in one or some runways (not all), Item J might be reported with relevant runway designator. (Example: DRIFTING SNOW.)",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Item J (Page 9-8, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1352
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item K / L - loose sand, chemical treatment",
+  "lvo": false,
+  "text": "Item K: Loose sand on the runway. When reported on the runway, insert the lower runway designator and with a space \"LOOSE SAND\" (example: RWY 08L LOOSE SAND.). Item L: Chemical treatment on the runway. When chemical treatment has been reported applied, insert the lower runway designator and with a space \"CHEMICALLY TREATED\" (example: RWY 08L CHEMICALLY TREATED.).",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Items K-L (Page 9-8, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1361
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item M / N / O - snow banks",
+  "lvo": false,
+  "text": "Item M: Snow banks on the runway. Insert the lower runway designator and with a space \"SNOW BANK\" and with a space left \"L\" or right \"R\" or both sides \"LR\", followed by the distance in metres from centre line separated by a space FM CL (example: RWY 08L SNOW BANK L12 FM CL.). Item N: Snow banks on a taxiway. Insert the taxiway designator and with a space \"SNOW BANK\" (example: TWY B SNOW BANK.). Item O: Snow banks adjacent to the runway. When snow banks are present penetrating the height profile in the aerodrome snow plan, insert the lower runway designator and \"ADJ SNOW BANKS\" (example: RWY 08R ADJ SNOW BANKS.).",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Items M-O (Page 9-8 to 9-9, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1370
+ },
+ {
+  "phase": "taxi",
+  "topic": "SNOWTAM Item P / R - taxiway and apron conditions",
+  "lvo": false,
+  "text": "Item P: Taxiway conditions. When taxiway conditions are reported as poor, insert the taxiway designator followed by a space \"POOR\" (example: TWY C POOR.). Item R: Apron conditions. When apron conditions are reported as poor, insert the apron designator followed by a space \"POOR\" (example: APRON 1 POOR.).",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Items P, R (Page 9-9, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1400
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM Item S / T",
+  "lvo": false,
+  "text": "Item S: Measured friction coefficient. Where reported, insert the measured friction coefficient and friction measuring device. Item T: Plain language remarks.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Section 2 Situational Awareness Section - Items S-T (Page 9-9, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1408
+ },
+ {
+  "phase": "training",
+  "topic": "SNOWTAM worked examples",
+  "lvo": false,
+  "text": "Examples of SNOWTAM. SNOWTAM 0150 / EADD / 02170055 09L 5/5/4 100/100/100 NR/03/03 WET/WET SNOW/COMPACTED SNOW / 02170135 09R 5/2/2 75/50/75 NR/06/06 WET/SLUSH/SLUSH 40. SNOWTAM 0151 / EADD / 02170055 09L 5/5/5 100/100/100 NR/NR/03 WET/WET/WET SNOW / 02170135 09R 5/2/2 100/50/75 NR/06/06 WET/SLUSH/SLUSH / 02170225 09C 2/3/3 75/100/100 06/12/12 SLUSH/WET SNOW/WET SNOW / (blank line) RWY 09L SNOW BANK R20 FM CL. RWY 09R ADJ SNOW BANKS. TWY B POOR. APRON NORTH POOR. SNOWTAM 0152 / EADD / 02170345 09L 5/5/5 100/100/100 NR/NR/03 WET/WET/SLUSH / 02170134 09R 5/2/2 100/50/75 NR/06/06 WET/SLUSH/SLUSH / 02170225 09C 2/3/3 75/100/100 06/12/12 SLUSH/WET SNOW/WET SNOW 35 / (blank line) DRIFTING SNOW. RWY 09L LOOSE SAND. RWY 09R CHEMICALLY TREATED. RWY 09C CHEMICALLY TREATED TWY A AND TWY B CLSD.",
+  "ref": "A320 Operational References Ch 9 SNOWTAM - SNOWTAM Decoding, Examples of SNOWTAM (Pages 9-9 to 9-10, Issue 3 Rev 05, 27 JUL 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1413,
+  "note": "' / ' marks line breaks in the source. Trailing '40' and '35' are Item H widths. Example 0150 line 1 shows COMPACTED SNOW with RWYCC 4 and depth 03, although Item F says depth is not reported for compacted snow - as printed in source."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature altitude corrections - rule",
+  "lvo": false,
+  "text": "Apply corrections to all published minimum departure, en-route and approach altitudes, including missed approach altitudes, according to the table below. Advise ATC of the corrections.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet) (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1495,
+  "note": "No temperature threshold for when corrections start is stated in this chapter; the table's first row is 0 deg C."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature altitude corrections - MDA/DA",
+  "lvo": false,
+  "text": "MDA/DA settings should be set at the corrected minimum altitudes for the approach.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet) (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1498
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP 0 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature 0 deg C: 20 / 20 / 30 / 30 / 40 / 40 / 50 / 50 / 60 / 90 / 120 / 170.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP 0 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1503,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP -10 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature -10 deg C: 20 / 30 / 40 / 50 / 60 / 70 / 80 / 90 / 100 / 150 / 200 / 290.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP -10 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1504,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP -20 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature -20 deg C: 30 / 50 / 60 / 70 / 90 / 100 / 120 / 130 / 140 / 210 / 280 / 420.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP -20 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1505,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP -30 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature -30 deg C: 40 / 60 / 80 / 100 / 120 / 140 / 150 / 170 / 190 / 280 / 380 / 570.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP -30 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1506,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP -40 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature -40 deg C: 50 / 80 / 100 / 120 / 150 / 170 / 190 / 220 / 240 / 360 / 480 / 720.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP -40 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1507,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altitude correction table - APT TEMP -50 deg C",
+  "lvo": false,
+  "text": "Height above altimeter reference source (ft): 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000. Corrections to add (ft) at airport temperature -50 deg C: 60 / 90 / 120 / 150 / 180 / 210 / 240 / 270 / 300 / 450 / 590 / 890.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), table row APT TEMP -50 deg C (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1508,
+  "note": "Table rows are clean in the extract (12 values per row matching 12 column headings)."
+ },
+ {
+  "phase": "training",
+  "topic": "Cold temperature correction - worked example",
+  "lvo": false,
+  "text": "Example - How to Apply Temperature Correction. Airport elevation 1,200 ft; temperature -20 deg C; FAF altitude 3,000 ft. Height above airport: 3,000 - 1,200 = 1,800 ft. Access the Altitude Correction Table using the above data. Interpolate: (2000 - 1500) / (2000 - 1800) = (280 - 210) / (280 - x); x = 252 ft. Add this correction to the published FAF altitude: 3,000 + 252 = 3,252 ft. Use 3,300 ft (rounded up) as your minimum crossing altitude for the FAF.",
+  "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections - Altitude Correction Table (Heights and Altitude in Feet), Example (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1509,
+  "note": "Arithmetic checks: 500/200 = 70/(280 - x) gives x = 252."
+ },
+ {
+  "phase": "other",
+  "topic": "Operational References grep coverage",
+  "lvo": false,
+  "text": "Whole-file case-insensitive search of the A320 Operational References for autoland, RVR, icing, contaminated, snow, cold, callout, LAND GREEN, hundred above, minimum, slush, frost, freez, braking action, LVP, CAT II found operative content only in Ch 7 (ALAR), Ch 8 (LVTO, CAT II/III), Ch 9 (SNOWTAM/RCAM) and Ch 10 (cold temperature corrections). No hits for 'icing', 'LAND GREEN', de-icing, holdover or fuel temperature. Other hits are non-relevant ('Monitor MINIMUM callout' in the additional crew member guidance list at Ch 6 line 821; cabin announcement and cleaning text).",
+  "ref": "A320 Operational References Issue 3 Rev 5 - search result",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Braking action POOR: OM-A 12.18.4 para 3 permits landing when only the LAST third is POOR (1st and 2nd thirds better than POOR) provided landing and rollout are completed before the last third. OM-A 12.19.3 para 4 prohibits Low Visibility operations when braking action is reported 'poor' for ANY part of the runway, and Operational References Ch 8 requires braking action not reported as POOR or LESS THAN POOR for CAT II/III. Not a contradiction but a tighter LVO overlay: the last-third allowance does not apply in LVO.",
+  "ref": "OM-A 12.18.4 para 3 (Page 12-49) vs OM-A 12.19.3 para 4 (Page 12-61) vs A320 Operational References Ch 8 Weather Limits (Page 8-2)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10843
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Wording difference on LVO braking action limit: OM-A 12.19.3 para 4 and 12.19.9 para 5.f say braking action not 'Poor'; Operational References Ch 8 says not reported as 'POOR' or 'LESS THAN POOR'. Same intent; Operational References is the more complete wording.",
+  "ref": "OM-A 12.19.3 para 4, 12.19.9 para 5.f vs A320 Operational References Ch 8 (Page 8-2)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11297
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "A320 cold temperature correction source: OM-A 12.10.4 refers A320 crews to 'A320 FCTM NP-SP-10-1 Barometric Indications Altitude Correction Table' and does not mention the Operational References, while A320 Operational References Ch 10 publishes its own Altitude Correction Table and instructs crews to apply it to all published minimum departure, en-route and approach altitudes including missed approach altitudes, and to advise ATC. Whether the two tables are identical cannot be confirmed from the assigned text. Neither passage states the temperature at or below which corrections become mandatory.",
+  "ref": "OM-A 12.10.4 (Page 12-26, Issue 3 Rev 04, 01 OCT 2023) vs A320 Operational References Ch 10 (Page 10-1, Issue 3 Rev 04, 15 JAN 2026)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9813
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Coverage threshold wording: OM-A 12.18.5 para 5.a.ii says if contamination coverage is below 25% in each third the runway is 'assumed to be dry'; OM-A 12.18.6 para 3.b says for 10% to 25% coverage a RWYCC of 6 is generated and the contaminant is reported at 25%; OM-A 12.18.7 para 4.c and Operational References Ch 9 Item E say NR is used below 10% (Item E: 25 = 10-25%). Consistent in effect (RWYCC 6 up to 25%) but a contaminant can still be reported between 10% and 25%.",
+  "ref": "OM-A 12.18.5 para 5.a, 12.18.6 para 3, 12.18.7 para 4.c; A320 Operational References Ch 9 Item E",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11012
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "Call-out table row labels: the autoland / CAT II/III call-out table uses 'DA +100'' for the Hundred Above row and 'DH' for the Minimum row. OM-A 12.19.11 para 1 requires the Radio Altimeter to be used for all call-outs in Low Visibility approaches, so 'DA +100'' looks like an editorial inconsistency (DH +100 expected). Also this page (8-3) is stamped Issue 3 Rev 04, 15 JAN 2026 while pages 8-1 and 8-2 are Rev 05, 27 JUL 2026.",
+  "ref": "A320 Operational References Ch 8 Task Sharing & Standard Callouts Review (Page 8-3, Issue 3 Rev 04, 15 JAN 2026) vs OM-A 12.19.11 para 1",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1038
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "SNOWTAM example 0150 reports depth '03' for a third described as COMPACTED SNOW, whereas Item F states depth is reported only for STANDING WATER, SLUSH, WET SNOW or DRY SNOW (otherwise /NR/). Internal inconsistency in the source example.",
+  "ref": "A320 Operational References Ch 9 Item F (Page 9-6) vs Examples of SNOWTAM (Page 9-9)",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1418
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "A320 FCTM NP-SP-10-1 Barometric Indications Altitude Correction Table (A320 cold temperature altitude corrections).",
+  "ref": "OM-A 12.10.4",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9819
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "B787 FCOM Vol 1 - Supplementary Procedures - Adverse Weather; E190 AOM Limitations - Approach Limitations, AOM Normal Procedures - Temperature Compensation, AOM FGCS - VNAV Approach Temperature Compensation (other fleets).",
+  "ref": "OM-A 12.10.4",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9816
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Aircraft Ground De-icing / Anti-icing Manual published by Engineering Division (conduct and control of ground de-icing / anti-icing).",
+  "ref": "OM-A 12.24.14 para 1.a",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15530
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCTM; FCOM Supplementary Procedures Adverse Weather; FSI titled 'De-Icing / Anti-Icing Fluids & Holdover Times' (HOT).",
+  "ref": "OM-A 12.24.14 para 1.b",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15533
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FCOM 1A - guidance and procedures for management and prevention of runway excursions; FCOM Vol 1A Operational Guidelines - Briefings.",
+  "ref": "OM-A 12.9 paras 1 and 3",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9647
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Operational policy on wet / contaminated runway (referred to in 12.9 para 3.3.a.v; no dedicated OM-A section with that title was found - 12.18 GRF is the nearest).",
+  "ref": "OM-A 12.9 para 3",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 9667
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Aircraft manufacturer performance data correlated to RWYCC (landing performance) - i.e. FCOM / EFB performance application.",
+  "ref": "OM-A 12.18.2 para 5",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 10808
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "Respective aircraft type FCOMs for maximum surface wind components for CAT II/III automatic approach, landing and rollout.",
+  "ref": "OM-A 12.19.3 para 5",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11300
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "OM-A 12.19 All Weather Operations / Low Visibility Operations (whole section: definitions, operating limitations, crew certification, aircraft status, go-around criteria, ATC requirements, approved CAT II/III airports) - not assigned to this extractor apart from the braking-action hits.",
+  "ref": "OM-A 12.19.1 to 12.19.13 (lines ~11157-11900)",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 11157
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Jeppesen Reference Manual - Meteorological section and Tables & Codes section (SNOWTAM information); methods for determining aerodrome operating minima.",
+  "ref": "OM-A 12.24.2 para 1.c, 1.e",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14718
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "OM-A Para 1.9.8 First Officer Route Flying.",
+  "ref": "OM-A 12.24.2 para 6.a.vii",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 14897
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "EASA AMC 20-6 Rev 2 (EDTO critical fuel); OM-A 12.23.9.3.c.",
+  "ref": "OM-A 12.23.8 paras 2-3",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 13882
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Singapore AIP and foreign authority publications for meteorological / volcanic activity reporting.",
+  "ref": "OM-A 12.25.5 para 3",
+  "file": "Operations Manual Vol A Issue 3 Revision 7.txt",
+  "line": 15956
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "OM (A) list of approved CAT II/III aerodromes / runways ('Approved as per OM (A)') - OM-A 12.19.13.",
+  "ref": "A320 Operational References Ch 8 Approach Preparation",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 960
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "QRH OPS Required Equipment for CAT2 and CAT3; ECAM Status; Techlog (LAST SATIS AUTOLAND), DDL and MEL.",
+  "ref": "A320 Operational References Ch 8 Approach Preparation - Aircraft",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 964
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "FCOM-LIM-AFS-20 ENGINE OUT (A320 CEO OEI autoland - Config FULL only).",
+  "ref": "A320 Operational References Ch 8 NOTE 2",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1010
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "A320 FCOM-ELB-LDG-30 RUNWAY CONDITIONS (stated source of the RCAM).",
+  "ref": "A320 Operational References Ch 9 Item D",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1238
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "ICAO PANS-Aerodromes (RWYCC assessment provisions); ICAO GRF.",
+  "ref": "A320 Operational References Ch 9 Item D",
+  "file": "A320 Operational references Issue 3 Rev 5.txt",
+  "line": 1158
+ }
+]

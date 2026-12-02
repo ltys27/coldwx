@@ -1,0 +1,2429 @@
+[
+ {
+  "phase": "policy",
+  "topic": "FSI 2026-42 status and validity",
+  "lvo": false,
+  "text": "A320 Flight Staff Instruction FSI(OPS)-2026-42, title DE-ICING/ANTI-ICING FLUIDS AND HOLDOVER TIMES. Issued by CP A320, dated 20 Nov 2026. Reason for issue: to provide latest updates on Holdover Time (HOT) guidelines. Manual revision: NIL. HOT tables are for Winter 2026-2027 (table section stamped Issue 2, Revision 00, 20 NOV 2026).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para header, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 7,
+  "note": "The chapter-file header states this FSI supersedes FSI(OPS)-2025-37 and that the HOT tables are PDF pp.13-167; that statement is in the extract header, not in the FSI body."
+ },
+ {
+  "phase": "policy",
+  "topic": "HOT FSI issued every Northern Winter",
+  "lvo": false,
+  "text": "An FSI on de-icing/anti-icing Holdover Time (HOT) Tables is promulgated for each Northern Winter season.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 1.1, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 23
+ },
+ {
+  "phase": "policy",
+  "topic": "Source of HOT data",
+  "lvo": false,
+  "text": "This FSI incorporates the latest information published in the \"FAA Holdover Time Guidelines, Winter 2026-2027\" and the \"FAA-Approved Ground Deicing Program Issue 3 - General Information, Dated: 08/11/26\".",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 1.2, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 26
+ },
+ {
+  "phase": "policy",
+  "topic": "Commander's final authority for de-icing/anti-icing",
+  "lvo": false,
+  "text": "The Commander will always have the final authority to determine the need for de-icing/anti-icing operations to be carried out.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 1.3, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 30
+ },
+ {
+  "phase": "policy",
+  "topic": "Documents to be read with the HOT FSI",
+  "lvo": false,
+  "text": "This FSI shall be read in conjunction with: 1. A320 FCOM PRO_NOR_SUP_Adverse Weather, and 2. FCOM Vol.1A Supplementary Procedures_Supplementary Cold Weather Operations.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 1.4, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 33
+ },
+ {
+  "phase": "deice",
+  "topic": "Fluid types covered (SAE Type I, II, III, IV)",
+  "lvo": false,
+  "text": "The HOT tables in this FSI are applicable only to Society of Automotive Engineers (SAE) qualified Type I, II, III and IV fluids. SAE qualified fluids are available at all Scoot scheduled destinations with de-icing/anti-icing facilities.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.1.1, Page 1 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 40
+ },
+ {
+  "phase": "deice",
+  "topic": "How the HOT tables are organised",
+  "lvo": false,
+  "text": "The series of tables provide estimated holdover times (in hh:mm). Fluids are divided by fluid type (Type I, II, III, IV), aircraft construction materials (Type I only) and fluid brand (Type II, III, IV). Columns in the tables divide the information by precipitation type; rows in the tables divide the information by temperature and fluid dilution.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.1.2, Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 53
+ },
+ {
+  "phase": "deice",
+  "topic": "Fluids expected at Scoot destinations",
+  "lvo": false,
+  "text": "A list of fluids that are expected to be available at Scoot destinations are listed in Appendix A. Actual fluids used will be advised by engineers at the stations.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.1.3, Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 58
+ },
+ {
+  "phase": "deice",
+  "topic": "Generic HOT tables - definition",
+  "lvo": false,
+  "text": "The generic HOT tables comprise the generic HOT values derived from the minimum (worst case) HOT values for all similar Type fluids for a specific precipitation condition, precipitation rate, temperature range, and fluid mixture concentration.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (1), Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 64
+ },
+ {
+  "phase": "deice",
+  "topic": "Generic Type I HOT table - when to use",
+  "lvo": false,
+  "text": "The generic HOT tables for Type I fluids are to be used when: a. Manufacturer-specific HOT tables are not available, or b. The SAE fluid Type is known but the specific fluid name cannot be positively determined.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (2), Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 68
+ },
+ {
+  "phase": "deice",
+  "topic": "Generic Type II / IV HOT tables - condition for use",
+  "lvo": false,
+  "text": "To use the generic HOT tables for Type II and Type IV fluids, the fluid being used must be listed in list of fluids tested for Anti-Icing Performance and Aerodynamic Acceptance (Type II - Table 59, Type IV - Table 61).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (3), Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 72
+ },
+ {
+  "phase": "deice",
+  "topic": "Generic HOT tables - table numbers",
+  "lvo": false,
+  "text": "Refer to the following generic HOT tables for the respective fluid Types: a. Type I fluids - Table 2; b. Type II fluids - Table 4; c. Type IV fluids - Table 20.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (4), Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 75,
+  "note": "No generic Type III table is listed."
+ },
+ {
+  "phase": "deice",
+  "topic": "Type I table applicable to Scoot A320/A321 (aluminium)",
+  "lvo": false,
+  "text": "The generic Type I fluid HOT table for critical aircraft surfaces composed predominantly of aluminum is applicable to all Scoot A320 and A321 aircraft types (refer to Table 2).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (5), Page 2 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 80,
+  "note": "Full FSI extract: Table 2 pages carry 'WARNING: APPLICABLE FOR A320 ONLY'; Table 3 (composites) pages carry 'WARNING: APPLICABLE FOR B787 ONLY'."
+ },
+ {
+  "phase": "deice",
+  "topic": "Active Frost - use Table 1",
+  "lvo": false,
+  "text": "When operating in Active Frost weather conditions, use Table 1 to determine the holdover times for SAE Type I, II, III and IV fluids. NOTE: When operating in Active Frost weather conditions, consider applying SAE Type II or IV fluids to the surfaces, as these fluids provide longer holdover times than Type I fluids, along with better safety margins to prevent frost accumulation.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.1 (6) and NOTE, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 93
+ },
+ {
+  "phase": "deice",
+  "topic": "Manufacturer-specific HOT tables - shall be used when fluid name known",
+  "lvo": false,
+  "text": "Manufacturer-specific HOT tables shall be used whenever the specific fluid name is known, as they provide longer holdover times than generic HOT tables for the same weather conditions and outside air temperature (OAT).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.2 (1), Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 103
+ },
+ {
+  "phase": "deice",
+  "topic": "Manufacturer-specific HOT tables - table numbers",
+  "lvo": false,
+  "text": "Refer to the following manufacturer-specific HOT tables for the respective fluid Types: a. Type II fluids - Tables 5 to 16; b. Type III fluids - Tables 17 to 19; c. Type IV fluids - Tables 21 to 52.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.2 (2), Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 107
+ },
+ {
+  "phase": "deice",
+  "topic": "FAA HOT tables location",
+  "lvo": false,
+  "text": "The FAA HOT tables for Winter 2026 - 2027 can be found in this FSI.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.3, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 116
+ },
+ {
+  "phase": "deice",
+  "topic": "Read all Notes and Cautions on HOT tables",
+  "lvo": false,
+  "text": "Flight Crew shall read and understand all Notes and Cautions depicted on the HOT tables when using them.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.2.4, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 118
+ },
+ {
+  "phase": "deice",
+  "topic": "Holdover time - what it is",
+  "lvo": false,
+  "text": "Holdover times in the HOT Tables provide an estimate of the length of time de-icing/anti-icing fluids will be effective in preventing ice, snow or frost from forming or accumulating on the protected surfaces of an aircraft, ensuring the aircraft is aerodynamically clean for take-off.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.3.1, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 123
+ },
+ {
+  "phase": "deice",
+  "topic": "Factors influencing HOT",
+  "lvo": false,
+  "text": "HOTs are influenced by factors such as weather conditions, OAT, fluid dilution, etc.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.3.2, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 128
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT start time",
+  "lvo": false,
+  "text": "The HOT begins at the start of the de-icing/anti-icing application in the case of a one-step process or the start of anti-icing application in a two-step process.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.3.3, Page 3 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 130
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT range - light vs moderate precipitation",
+  "lvo": false,
+  "text": "As a general rule, the maximum time within the HOT range applies to light precipitation rate and the minimum time applies to moderate precipitation rate.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.3.4, Page 4 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 141
+ },
+ {
+  "phase": "deice",
+  "topic": "Keep de-icing to take-off interval short",
+  "lvo": false,
+  "text": "The time interval between de-icing/anti-icing the aircraft and take-off shall be kept as short as possible.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.3.5, Page 4 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 144
+ },
+ {
+  "phase": "deice",
+  "topic": "Determining the HOT - four inputs required",
+  "lvo": false,
+  "text": "To determine the HOT range, the following are required: 1. Fluid Type or Fluid manufacturer/name; 2. Fluid Dilution; 3. Precipitation Type and Rate; 4. OAT.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.1, Page 4 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 149
+ },
+ {
+  "phase": "deice",
+  "topic": "Determining the HOT - fluid name and table selection",
+  "lvo": false,
+  "text": "The Fluid manufacturer/name of the actual fluid used will be advised by the engineers at the station. a. Identify the HOT Table for the actual fluid being used. b. If the HOT table for the actual fluid being used is unavailable, use the Generic HOT tables for the appropriate fluid Type (refer to Paragraph 2.2.1.2 & 2.2.1.3).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.2, Page 4 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 159
+ },
+ {
+  "phase": "deice",
+  "topic": "Standard fluid dilutions",
+  "lvo": false,
+  "text": "Standard fluid dilutions (fluid/water by % volume) listed in the HOT tables are: a. 100/0; b. 75/25; c. 50/50.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.3 (1), Page 4 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 171
+ },
+ {
+  "phase": "deice",
+  "topic": "Non-standard dilutions of Type II, III, IV not authorized",
+  "lvo": false,
+  "text": "HOTs for non-standard dilutions of Type II, III, and IV fluids: Use of Type II, III, or IV fluids diluted to other than the standard published 100/0, 75/25, or 50/50 dilutions, is not authorized as HOTs for other concentrations do not exist, and the relationship between fluid concentrations and HOT are not linear.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.3 (2), Page 5 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 185
+ },
+ {
+  "phase": "deice",
+  "topic": "Snowfall intensity - use the more restrictive of METAR rate and visibility table",
+  "lvo": false,
+  "text": "To determine Snowfall intensity: a. Use the more restrictive of the following: i. Precipitation rate as specified in the ATIS, METAR or SPECI. ii. Snowfall Intensities As A Function of Prevailing Visibility Table (Table 57). NOTE: If the visibility is being reduced by snow along with other forms of obscuration such as fog, haze, smoke, etc., the Snowfall Intensities Table does not need to be used to estimate the snowfall intensity for HOT determination during the presence of these obscurations. Use of the Snowfall Intensities as a Function of Prevailing Visibility Table under these conditions may needlessly overestimate the actual snowfall intensity.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.4 (1)(a), Page 5 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 192,
+  "note": "See CONFLICT item: the note under Table 57 itself recommends using the visibility table in all snow conditions with or without obscurations."
+ },
+ {
+  "phase": "deice",
+  "topic": "Snow columns in the HOT tables",
+  "lvo": false,
+  "text": "Once Snowfall intensity is determined, refer to the appropriate column: i. Very Light Snow, Snow Grains or Snow Pellets; ii. Light Snow, Snow Grains or Snow Pellets; iii. Moderate Snow, Snow Grains or Snow Pellets.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.4 (1)(b), Page 5 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 202
+ },
+ {
+  "phase": "deice",
+  "topic": "Precipitation other than snow - rate and columns",
+  "lvo": false,
+  "text": "To determine precipitation rates for precipitation types other than Snow: a. Use the precipitation rate as specified in the ATIS, METAR or SPECI. b. Once precipitation rate is determined, refer to the appropriate column: i. Freezing Fog, Freezing Mist or Ice Crystals; ii. Snow mixed with Freezing Fog; iii. Freezing Drizzle; iv. Very Light or Light Snow mixed with Light Rain or Drizzle; v. Moderate Snow mixed with Rain; vi. Rain on Cold-Soaked Wing.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.4 (2), Page 5 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 207
+ },
+ {
+  "phase": "deice",
+  "topic": "OAT - respect the LOUT (Tables 58-61)",
+  "lvo": false,
+  "text": "Ensure that the LOUT is respected as follows: a. Type I fluids - Table 58; b. Type II fluids - Table 59; c. Type III fluids - Table 60; d. Type IV fluids - Table 61.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.5, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 226,
+  "note": "Para 3.2.14 (2) instead says LOUT information is in 'Tables 55 to 58' - see CONFLICT item."
+ },
+ {
+  "phase": "deice",
+  "topic": "Enter table and identify the HOT cell",
+  "lvo": false,
+  "text": "Using the above information, enter the appropriate HOT table and identify the HOT cell containing the range of holdover times available.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.6, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 233
+ },
+ {
+  "phase": "deice",
+  "topic": "Use the lowest HOT value in the cell",
+  "lvo": false,
+  "text": "Due to many variables that can influence holdover times, the highest precipitation rate within the HOT cell must be assumed. Hence, the lowest HOT value in the cell, for the conditions, should be chosen.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.7, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 235
+ },
+ {
+  "phase": "deice",
+  "topic": "Flaps/Slats retracted before fluid application",
+  "lvo": false,
+  "text": "As stipulated in A320 FCOM PRO_NOR_SUP_Adverse Weather, the Flaps/Slats shall be in the retracted position prior to de-icing/anti-icing fluid application. The HOT tables in this FSI shall only be used when the Flaps/Slats remained retracted during the application of de-icing/anti-icing fluids.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.8, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 238
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT degradation - use with Before Take-off Contamination Check",
+  "lvo": false,
+  "text": "Severe weather conditions, high wind velocity, jet blast and aircraft skin temperature can cause a degradation of the protective film of the anti-icing fluid, and the period of protection may be shortened considerably. Therefore, the indicated holdover times should be used only in conjunction with a Before Take-off Contamination Check (refer to FCOM Vol.1A Supplementary Procedures_Supplementary Cold Weather Operations).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.9, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 242
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off prohibited when HOT exceeded in icing conditions",
+  "lvo": false,
+  "text": "Take-off is prohibited when the holdover time is exceeded, and icing conditions exist.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 2.4.10, Page 6 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 248
+ },
+ {
+  "phase": "deice",
+  "topic": "Conditions for which HOT guidelines are not applicable",
+  "lvo": false,
+  "text": "The HOT tables do not include guidelines for all meteorological conditions. The conditions not covered are generally expected to result in short times of protection; they include: 1. Freezing Rain of all intensities; 2. Hail*; 3. Ice Pellets; 4. Heavy Snow; 5. Heavy Snow Grains; 6. Heavy Snow Pellets*.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.1.1, Page 7 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 263
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off NOT allowed in conditions outside HOT guidelines",
+  "lvo": false,
+  "text": "Take-off is NOT allowed in the above weather conditions [Freezing Rain of all intensities, Hail, Ice Pellets, Heavy Snow, Heavy Snow Grains, Heavy Snow Pellets].",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.1.2, Page 7 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 279,
+  "note": "The FSI table section also contains Allowance Times tables for ice pellets/small hail (Tables 54-56), but each carries 'WARNING: NOT FOR USE FOR A320 / B787' in the full FSI extract."
+ },
+ {
+  "phase": "deice",
+  "topic": "METAR code GS - snow pellets vs small hail",
+  "lvo": false,
+  "text": "NOTE: *The World Meteorological Organization (WMO) states that the METAR code \"GS\" is used for two types of precipitation - Snow Pellets and Small Hail. If METAR code \"GS\" is reported and the precipitation is Small Hail, take-off is not allowed. If additional information is provided in the METAR that makes it clear the precipitation is Snow Pellets and not Small Hail, the appropriate Snow Pellets holdover times shall be used, and take-off is permitted.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.1 NOTE, Page 7 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 281
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Active Frost",
+  "lvo": false,
+  "text": "Active Frost is a condition when frost is forming. Active frost occurs when aircraft surface temperature is at or below 0°C and at or below dew point.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.1, Page 7 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 291
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Cold-Soak Effect",
+  "lvo": false,
+  "text": "The wings of aircraft are said to be \"cold-soaked\" when they contain very cold fuel as a result of having just landed after a flight at high altitude or from having been re-fueled with very cold fuel. Whenever precipitation falls on a cold-soaked aircraft on the ground, clear icing may occur. Even in ambient temperatures between -2°C and +15°C, ice or frost can form in the presence of visible moisture or high humidity if the aircraft structure remains at 0°C or below.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.2, Page 7 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 293
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Freezing Drizzle",
+  "lvo": false,
+  "text": "Freezing drizzle is drizzle that freezes upon impact with the ground or other exposed objects.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.3, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 309
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Freezing Fog",
+  "lvo": false,
+  "text": "Freezing fog is a suspension of numerous minute ice crystals in the air, or water droplets at temperatures below 0°C, and visibility less than 5/8 statute miles (1000m), based at the earth's surface. A report of freezing fog does not necessarily mean that ice is forming on surfaces.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.4, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 312
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Freezing Mist",
+  "lvo": false,
+  "text": "Similar to freezing fog but with visibility of more than 5/8 statute miles (1000m), based at the earth's surface.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.5, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 317
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Freezing Rain",
+  "lvo": false,
+  "text": "Freezing rain is rain that freezes upon impact with the ground or other exposed objects.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.6, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 320
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Frost / Hoar Frost",
+  "lvo": false,
+  "text": "Ice crystals that form from ice saturated air at temperatures below 0°C by direct sublimation on the ground or to other exposed objects.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.7, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 323
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Hail",
+  "lvo": false,
+  "text": "Hail is precipitation in the form of small balls or other pieces of ice falling separately or frozen together in irregular lumps. Hailstones consist of alternate opaque and clear layers of ice in most cases.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.8, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 326
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Ice Crystals",
+  "lvo": false,
+  "text": "Ice crystals are unbranched and fall in the form of needles, columns, or plates. These are often so tiny that they seem to be suspended in the air. They may fall from a cloud or from clear air. The crystals are visible mainly when they glitter in the sunshine or other bright light.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.9, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 330
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Ice Pellets",
+  "lvo": false,
+  "text": "Ice pellets are transparent or translucent pellets of ice, which are round or irregular, rarely conical, and which have a diameter of 0.2 inch/5 mm or less. The pellets usually rebound when striking hard ground, and make a sound on impact.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.10, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 335
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Snow",
+  "lvo": false,
+  "text": "Snow is composed of crystals, mostly branched in the form of six-pointed stars. At temperatures higher than about -5°C, the crystals are generally clustered to form snowflakes.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.11, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 339
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Snow Grains",
+  "lvo": false,
+  "text": "Snow grains are defined as precipitation of very small, white, opaque grains of ice. When the grains hit hard ground, they do not bounce or shatter. They usually fall in small quantities, mostly from stratus type clouds, and never as showers.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.12, Page 8 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 343
+ },
+ {
+  "phase": "deice",
+  "topic": "Definition - Snow Pellets",
+  "lvo": false,
+  "text": "Snow pellets are defined as white, opaque grains of ice. The pellets are round or sometimes conical. Diameters range from about 0.08 to 0.2 inch (2 to 5 mm). Snow pellets are brittle and easily crushed. When they fall on hard ground, they bounce and often break up.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.13, Page 9 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 356
+ },
+ {
+  "phase": "deice",
+  "topic": "Lowest Operational Use Temperature (LOUT) - definition",
+  "lvo": false,
+  "text": "The LOUT is the lowest temperature at which a fluid has been determined to flow off aircraft critical surfaces in an aerodynamically acceptable manner while maintaining the required freezing point buffer.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.14, Page 9 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 361
+ },
+ {
+  "phase": "deice",
+  "topic": "LOUT - how it is determined",
+  "lvo": false,
+  "text": "The LOUT for a given fluid is the higher (warmer) of: a. The lowest temperature at which the fluid meets the aerodynamic acceptance test for a given aircraft type; b. The actual freezing point of the fluid plus its freezing point buffer (Type I = 10°C/18°F, Type II/III/IV = 7°C/13°F); c. For diluted Type II, III or IV fluid, the coldest temperature for which holdover times are published.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.14 (1), Page 9 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 366
+ },
+ {
+  "phase": "deice",
+  "topic": "LOUT - where the data is published",
+  "lvo": false,
+  "text": "LOUT information is provided for Type I, II, III, and IV fluids in the document \"FAA Holdover Time Guidelines, Winter 2026-2027\" (refer to Tables 55 to 58 - Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance).",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 3.2.14 (2), Page 9 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 377,
+  "note": "Table numbers here (55 to 58) disagree with para 2.4.5 and the table of contents, where the 'Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance' tables are Tables 58 to 61 (Tables 55-56 are allowance times, 57 is snowfall intensity). See CONFLICT item."
+ },
+ {
+  "phase": "planning",
+  "topic": "Diversion to an airport without SAE fluids",
+  "lvo": false,
+  "text": "In the event of a diversion to an airport which does not have SAE fluids, and icing conditions exist, IOCC must be contacted for guidance.",
+  "ref": "FSI(OPS)-2026-42 De-icing/Anti-icing Fluids and Holdover Times (issued by CP A320, 20 Nov 2026), para 4.1, Page 9 of 9",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 383
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - Active Frost",
+  "lvo": false,
+  "text": "ACTIVE FROST HOLDOVER TIME (HOT) GUIDELINES WINTER 2026-2027: TABLE 1: Active Frost Holdover Times for SAE Type I, Type II, Type III, and Type IV Fluids.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-1",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 403
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - SAE Type I",
+  "lvo": false,
+  "text": "HOT GUIDELINES FOR SAE TYPE I FLUIDS WINTER 2026-2027: TABLE 2: Holdover Times for SAE Type I Fluid on Critical Aircraft Surfaces Composed Predominantly of Aluminum; TABLE 3: Holdover Times for SAE Type I Fluid on Critical Aircraft Surfaces Composed Predominantly of Composites.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-1",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 406,
+  "note": "Full FSI extract: Table 2 pages marked 'WARNING: APPLICABLE FOR A320 ONLY'; Table 3 pages marked 'WARNING: APPLICABLE FOR B787 ONLY'. FSI para 2.2.1 (5): Table 2 applies to all Scoot A320 and A321."
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - SAE Type II",
+  "lvo": false,
+  "text": "HOT GUIDELINES FOR SAE TYPE II FLUIDS WINTER 2026-2027: TABLE 4: Generic Holdover Times for SAE Type II Fluids; TABLE 5: ABAX Ecowing AD-2; TABLE 6: Aviation Xi'an High-Tech Cleanwing II; TABLE 7: Clariant Safewing MP II Flight; TABLE 8: Cryotech Polar Guard II; TABLE 9: ESSPO Chemicals d.o.o Nordwing PG2; TABLE 10: Kilfrost ABC-K Plus; TABLE 11: Kilfrost Ice Clear II; TABLE 12: LNT Solutions P250; TABLE 13: MKS DevO Chemicals Coreicephob Type II; TABLE 14: Newave Aerochemical FCY-2; TABLE 15: Romchim ADD-Protect NG Type II; TABLE 16: Romchim ADD-Protect Type II.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-1",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 412
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - SAE Type III",
+  "lvo": false,
+  "text": "HOT GUIDELINES FOR SAE TYPE III FLUIDS WINTER 2026-2027: TABLE 17: Type III Holdover Times for AllClear AeroClear MAX Applied Unheated on Low Speed Aircraft; TABLE 18: ... Applied Unheated on Middle Speed Aircraft; TABLE 19: ... Applied Unheated on High Speed Aircraft.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-1 / TOC-2",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 427,
+  "note": "The FSI instruction text does not say which of the low/middle/high speed Type III tables applies to the A320."
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - SAE Type IV",
+  "lvo": false,
+  "text": "HOT GUIDELINES FOR SAE TYPE IV FLUIDS WINTER 2026-2027: TABLE 20: Generic Holdover Times for SAE Type IV Fluids; 21: ABAX Ecowing AD-49; 22: AFLRUS LLC Green Flo Type 4; 23: ALAB International Proflight EG4; 24: ALAB International Proflight PG4; 25: AllClear Clear IV Flight; 26: AllClear ClearWing EG; 27: ASGlobal 4Flite EG; 28: ASGlobal 4Flite PG; 29: Aviafluid Aviaflight PG; 30: Chemco ChemR EG IV; 31: Chemco ChemR Nordik IV; 32: Chongqing Joba Chemical FW-IV; 33: Clariant Safewing MP IV Launch; 34: Clariant Safewing MP IV Launch Plus; 35: Cryotech Polar Guard Advance; 36: Cryotech Polar Guard Xtend; 37: Dow Inc. UCAR Endurance EG106 ADF/AAF; 38: Dow Inc. UCAR Flightguard AD-49; 39: ESSPO Chemicals d.o.o Nordwing PG4; 40: Inland Technologies Eco-Shield; 41: JSC RCP Nordix Defrost ECO 4; 42: JSC RCP Nordix Defrost North 4; 43: Kilfrost ABC-S Plus; 44: LNT Solutions P450; 45: Max Tech LLC MTL 4-EG; 46: Max Tech LLC MTL 4-PG; 47: MKS DevO Chemicals Coreicephob Type-IV PG; 48: Newave Aerochemical FCY 9311; 49: Newave Aerochemical FCY-EGIV; 50: Newave Aerochemical FCY-EGIV Plus; 51: Shaanxi Cleanway Cleansurface IV; 52: Xinjiang Zhongtian Liyang Aviation Clearice-IV.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-2 / TOC-3",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 444,
+  "note": "TOC page numbers in the extract are irregular (e.g. Tables 23 and 24 both '-8', Table 13 '-13'); use table numbers, not TOC page numbers."
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - Allowance Times",
+  "lvo": false,
+  "text": "ALLOWANCE TIMES TABLES FOR WINTER 2026-2027: TABLE 53: Validation Status of Fluid for Use with Allowance Times; TABLE 54: Allowance Times for SAE Type III Fluids; TABLE 55: Allowance Times for SAE Type IV Ethylene Glycol (EG) Fluids; TABLE 56: Allowance Times for SAE Type IV Propylene Glycol (PG) Fluids.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-3",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 491,
+  "note": "Allowance times are not mentioned anywhere in the 9-page FSI instruction. In the full FSI extract the allowance-time tables (54, 55, 56) are marked 'WARNING: NOT FOR USE FOR A320 / B787' (11 occurrences); section cautions include 'Allowance time cannot be extended by an inspection of the aircraft critical surfaces'; Table 53 note 1: allowance times are for undiluted (100/0) Type III, Type IV EG and Type IV PG fluids only, none exist for Type II."
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - Supplemental Guidance",
+  "lvo": false,
+  "text": "SUPPLEMENTAL GUIDANCE FOR WINTER 2026-2027: TABLE 57: Snowfall Intensities as a Function of Prevailing Visibility; TABLE 58: Type I Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance; TABLE 59: Type II Fluids Tested ...; TABLE 60: Type III Fluids Tested ...; TABLE 61: Type IV Fluids Tested ...; Cautions and Notes for Tables 58, 59, 60, 61; TABLE 62: Viscosity Measurement Methods for Type II, III, and IV Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance; TABLE 63: Guidelines for the Application of SAE Type I Fluid; TABLE 64: Guidelines for the Application of SAE Type II and IV Fluid; TABLE 65: Guidelines for the Application of Unheated SAE Type III Fluid.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-3",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 497
+ },
+ {
+  "phase": "deice",
+  "topic": "HOT table list - Appendix A",
+  "lvo": false,
+  "text": "Appendix A: De-icing/Anti-icing Fluids in Use at Scoot Destinations.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Table of Contents (Issue 2, Revision 00, 20 NOV 2026), Page TOC-3",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 510
+ },
+ {
+  "phase": "deice",
+  "topic": "Table 57 - Snowfall intensity as a function of prevailing visibility",
+  "lvo": false,
+  "text": "TABLE 57 (visibility statute miles / metres -> intensity; columns: DAY at -1°C (30°F) and below | DAY above -1°C | NIGHT at -1°C and below | NIGHT above -1°C): <=1/4 SM (<=3/8) / <=400 m (<=600): Heavy | Heavy | Heavy | Heavy. 1/2 SM (>3/8 to <=5/8) / 800 m (>600 to <=1000): Moderate | Heavy | Heavy | Heavy. 3/4 SM / 1200 m (>1000 to <=1400): Moderate | Moderate | Moderate | Heavy. 1 SM / 1600 m (>1400 to <=1800): Light | Light | Moderate | Moderate. 1 1/4 SM / 2000 m (>1800 to <=2200): Light | Light | Moderate | Moderate. 1 1/2 SM / 2400 m (>2200 to <=2600): Light | Light | Moderate | Moderate. 1 3/4 SM / 2800 m (>2600 to <=3000): Very Light | Light | Light | Light. 2 SM / 3200 m (>3000 to <=3600): Very Light | Very Light | Light | Light. 2 1/2 SM / 4000 m (>3600 to <=4400): Very Light | Very Light | Light | Light. 3 SM / 4800 m (>4400 to <=5200): Very Light | Very Light | Very Light | Light. >=3 1/2 SM / >=5600 m (>5200): Very Light in all columns. NOTES: METAR/SPECI reported visibility or flight crew observed visibility is used with this table for Type I, II, III and IV HOT during snow, snow grain or snow pellet precipitation (also with blowing/drifting snow, or snow mixed with ice crystals or freezing fog). The use of Runway Visual Range (RVR) is not permitted for determining visibility used with the holdover tables. Where surface visibility is available from an official source, prefer it over tower visibility. Example given: CYVO ... 1SM -SN DRSN ... M06/M08 at night = moderate (not the METAR 'light').",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Supplemental Guidance for Winter 2026-2027, Table 57 and notes, section Pages -2 / -3 (Issue 2, Revision 00, 20 NOV 2026)",
+  "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
+  "line": 5696,
+  "note": "Consulted from the full FSI extract to clarify para 2.4.4. Column order (Day cold / Day warm / Night cold / Night warm) inferred from the extracted header order: table header slightly scrambled, verify against PDF."
+ },
+ {
+  "phase": "deice",
+  "topic": "Appendix A - fluids in use at Scoot destinations",
+  "lvo": false,
+  "text": "Appendix A (No. / Destination / Type / Manufacturer / Fluid): 1 NKG: I Newave FCY-1A; IV Newave FCY-9311. 2 XIY: I Aviation Xi'an High-Tech CleanWing I; II CleanWing II. 3 TSN: I Newave FCY-1 BIO+; II Newave FCY-2. 4 HGH: I Aviation Xi'an High-Tech KHF-1; II CleanWing II. 5 WUH: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 6 CSX: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 7 TAO: I CleanWing I; II CleanWing II. 8 KWE: I Aviation Xi'an High-Tech KHF-1; II CleanWing II. 9 KMG: I Newave FCY-1A; II Newave FCY-2; IV Newave FCY-9311. 10 CGO: I CleanWing I; II CleanWing II. 11 SHE: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 12 CJU: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 13 ICN: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 14 NRT: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 15 KIX: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 16 CTS: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 17 HND: I Clariant Safewing MP I LFD80; IV Clariant Safewing MP IV LAUNCH. 18 ATH: II Cryotech ('Cyrotech' in source) Polar Guard. 19 VIE: I Kilfrost DF PLUS; IV Kilfrost ABC-S PLUS.",
+  "ref": "FSI(OPS)-2026-42 HOT tables section, Appendix A: De-icing/Anti-icing Fluids in Use at Scoot Destinations, section Pages -1 / -2 (Issue 2, Revision 00, 20 NOV 2026)",
+  "file": "A320 FSI(OPS)-2026-42 DE-ICING_ANTI-ICING FLUIDS AND HOLDOVER TIMES.txt",
+  "line": 7214,
+  "note": "Read from the full FSI extract; destination-to-row grouping reconstructed from a merged-cell table: verify against PDF. FSI para 2.1.3: actual fluids used will be advised by engineers at the stations. Not all listed stations are A320 destinations (list is company-wide). HRB, TNA, NGB, KHN, BER, LGW and other cold stations are not in the list."
+ },
+ {
+  "phase": "policy",
+  "topic": "FSI 2026-30 status",
+  "lvo": true,
+  "text": "A320 Flight Staff Instruction FSI(OPS)-2026-30, LOWER THAN STANDARD TAKE-OFF MINIMA IN INDONESIA. Issued by VPFO, 05 OCT 2026. Reason for issue: implementation of DGCA Indonesia operator authorisation. Manual revision: OM-A.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para header, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 7
+ },
+ {
+  "phase": "policy",
+  "topic": "Indonesia take-off minima - background",
+  "lvo": true,
+  "text": "Indonesia prescribes standard IFR take-off minima in accordance with its applicable regulations and Aeronautical Information Publication (AIP). Where conditions are below the standard state take-off minima, lower-than-standard take-off minima may be applied when authorised by the Directorate General of Civil Aviation (DGCA), Indonesia and subject to the applicable conditions and limitations.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 1.1, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 20
+ },
+ {
+  "phase": "policy",
+  "topic": "Scoot DGCA authorisation",
+  "lvo": true,
+  "text": "Scoot has been granted a DGCA authorisation permitting the use of lower-than-standard take-off minima at Indonesian civil aerodromes, subject to the conditions and limitations specified in the authorised operator's approved operating procedures.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 1.2, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 26
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Indonesia take-off minimum 400 m and required visual aids",
+  "lvo": true,
+  "text": "With immediate effect, Flight Crew may commence take-off from Indonesian civil aerodromes with a reported visibility or reported RVR of not less than 400 metres, provided Runway Centreline Markings (RCLM) are available, and at least one of the following visual aids is available: (i) Operative High Intensity Runway Lights (HIRL); or (ii) Operative Runway Centreline Lights (CL).",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 2.1, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 31
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Indonesia - HIRL and CL both unavailable (daylight only)",
+  "lvo": true,
+  "text": "When HIRL and CL are both unavailable, a reported visibility of 1/4 statute mile (400 metres) may still be used in daylight only, provided the available runway markings and/or runway lighting provide adequate visual reference for Flight Crew to continuously identify the take-off surface and maintain directional control throughout the take-off run.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 2.2, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 40
+ },
+ {
+  "phase": "planning",
+  "topic": "Indonesia - NOTAM check of visual aids",
+  "lvo": true,
+  "text": "Flight Crew shall review the latest NOTAMs to verify the availability and serviceability of any required visual aids and centreline markings.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 2.3, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 45
+ },
+ {
+  "phase": "planning",
+  "topic": "Indonesia - take-off alternate",
+  "lvo": true,
+  "text": "Where the reported weather at the departure aerodrome is below the applicable landing minima, a suitable take-off alternate aerodrome shall be nominated and reflected in the OFP in accordance with OM-A requirements.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 2.4, Page 1 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 48
+ },
+ {
+  "phase": "taxi",
+  "topic": "Indonesia - when ATC provides visibility / RVR",
+  "lvo": true,
+  "text": "Flight Crew should anticipate ATC providing visibility and/or RVR information: a. upon request for departure information or clearance; b. at the holding position; c. and immediately prior to the issuance of take-off clearance.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 3.1, Page 2 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 61
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Indonesia - Commander's determination before take-off",
+  "lvo": true,
+  "text": "Prior to commencing take-off, the Commander shall determine the minimum visibility or RVR acceptable for the conduct of the take-off and be satisfied that: a. the reported visibility or RVR meets the applicable minima; b. the available visual references are adequate; c. runway conditions are suitable; d. aircraft performance requirements are met; and e. no operational, meteorological or technical factor exists that would adversely affect the safe conduct of the take-off.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 3.2, Page 2 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 67
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Indonesia - Commander may apply more conservative minimum",
+  "lvo": true,
+  "text": "Nothing in this authorisation removes the Commander's responsibility to apply a more conservative take-off minimum where operational circumstances warrant.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 3.3, Page 2 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 77
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Indonesia - Commander's authority to delay or discontinue",
+  "lvo": true,
+  "text": "The Commander retains the authority to delay or discontinue the take-off, or to apply a higher take-off minimum, whenever, in the Commander's judgement, the prevailing conditions do not provide an acceptable level of safety.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 3.4, Page 2 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 80
+ },
+ {
+  "phase": "other",
+  "topic": "Indonesia - Voyage Report required",
+  "lvo": true,
+  "text": "A Voyage Report (VR) is required whenever a flight takes off using the lower-than-standard take-off minima at Indonesian civil aerodromes. The VR shall include the following details: a. the reported visibility or RVR. b. any applicable NOTAMS affecting the availability or serviceability of any required visual aids or centreline markings. c. the take-off alternate filed, if required.",
+  "ref": "FSI(OPS)-2026-30 Lower Than Standard Take-off Minima in Indonesia (issued by VPFO, 05 OCT 2026), para 3.5, Page 2 of 2",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 84
+ },
+ {
+  "phase": "approach",
+  "topic": "RA used for all call-outs in low visibility approaches",
+  "lvo": true,
+  "text": "OM-A Chapter 12.19.11 Autoland and CAT II/III Call-Outs (amended: removal of reference to Operational References): 1. The Radio Altimeter (RA) shall be used for all call-outs, when conducting approaches in Low Visibility.",
+  "ref": "FSI(OPS)-2026-32 Amendments in OM Volume A Issue 3 Revision 7 (issued by VPFO, 13 OCT 2026), para 2.7 (OM-A 12.19.11 (1)), Page 3 of 4",
+  "file": "chapters\\FSI\\FSI 2026-32 Amendments in OM-A Issue 3 Revision 7.txt",
+  "line": 117,
+  "note": "Amendment 'will be incorporated into the next revision of the OM Volume A' (FSI para 1.1)."
+ },
+ {
+  "phase": "approach",
+  "topic": "Autoland / CAT II/III call-outs - where to find them",
+  "lvo": true,
+  "text": "OM-A Chapter 12.19.11 (2): Refer to respective aircraft type FCOM1A (A320) and QRH (B787) for the call-outs that are required for all autolands (which include CAT II/III landings) in addition to the Standard Call-outs.",
+  "ref": "FSI(OPS)-2026-32 Amendments in OM Volume A Issue 3 Revision 7 (issued by VPFO, 13 OCT 2026), para 2.7 (OM-A 12.19.11 (2)), Page 3 of 4",
+  "file": "chapters\\FSI\\FSI 2026-32 Amendments in OM-A Issue 3 Revision 7.txt",
+  "line": 121,
+  "note": "The only LVO/cold-weather related amendment in FSI 2026-32; the other amendments (documents on board, organisation chart, pre-flight documents, PA, DG, display cleaning, fuel uplift, PBN) are not relevant."
+ },
+ {
+  "phase": "after_landing",
+  "topic": "SETI after landing - ENG 2 ANTI ICE OFF before shutdown",
+  "lvo": false,
+  "text": "FCOM 1A Chapter 2.21.2 Task Sharing Table - After Landing (amended), 'Consider One Engine Taxi (SETI)': To conduct SETI operations - Call: \"Continue SETI\"; Accomplish and Announce: \"Continue SETI\" (Read and Do): COOLING TIME ELAPSED - VERIFIED (BOTH); APU START pb-sw - CHECK AVAIL (CEO); ENG 2 ANTI ICE pb sw - OFF; ENG 2 MASTER lever - OFF; YELLOW ELEC PUMP pb-sw - ON. For no conduct of SETI or after SETI completed: Call \"After Landing Checklist Below the Line\" (NEO); APU START pb-sw - ON (NEO). NOTE: If Crew elects to conduct SETI after completion of the \"AFTER LANDING\" checklist, call for the standalone \"SETI CHECKLIST\".",
+  "ref": "FSI(OPS)-2026-26R1 Amendments in OM-B FCOM Vol 1A Issue 4 Rev 3 (issued by CP A320, 02 Nov 2026), para 2.12 (FCOM 1A 2.21.2), Pages 5-6 of 7",
+  "file": "chapters\\FSI\\FSI 2026-26R1 Amendments in OM-B FCOM1A Issue 4 Rev 3.txt",
+  "line": 220,
+  "note": "PF/PM columns are merged in the text extract (which pilot performs each action cannot be determined): table garbled, verify against PDF. This is the only icing-related line in FSI 2026-26R1; nothing in it addresses LVO, CAT II/III, RVR, autoland or contaminated runways."
+ },
+ {
+  "phase": "approach",
+  "topic": "Approach task sharing - RWY COND and Auto Brake confirm",
+  "lvo": false,
+  "text": "FCOM 1A Chapter 2.15.1 Task Sharing Table - Approach (amended for SEAT BELTS sw at 20,000 ft AAL) lists among the approach items: RWY COND (If installed) - CONFIRM; Auto Brake - CONFIRM; ENG Mode selector - AS RQRD.",
+  "ref": "FSI(OPS)-2026-26R1 Amendments in OM-B FCOM Vol 1A Issue 4 Rev 3 (issued by CP A320, 02 Nov 2026), para 2.10 (FCOM 1A 2.15.1), Page 4 of 7",
+  "file": "chapters\\FSI\\FSI 2026-26R1 Amendments in OM-B FCOM1A Issue 4 Rev 3.txt",
+  "line": 160,
+  "note": "PF/PM columns merged in the extract: verify against PDF. Included only because RWY COND / autobrake confirmation bears on contaminated-runway arrivals; the amendment itself concerns the seat belt switch altitude."
+ },
+ {
+  "phase": "landing",
+  "topic": "Late touchdown on contaminated, wet or short runways",
+  "lvo": false,
+  "text": "An aircraft that touches down beyond the touchdown zone at excessive energy may have insufficient runway remaining to stop safely, particularly on contaminated, wet or short runways.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 1.3, Page 1 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 38
+ },
+ {
+  "phase": "landing",
+  "topic": "Safe landing criteria (apply from threshold to safe taxi speed)",
+  "lvo": false,
+  "text": "Safe landing criteria shall apply from threshold crossing until the aircraft decelerates to a safe taxi speed. The safe landing criteria include: a. Touch down within the touchdown zone (first 3,000 ft/900m or first third of the runway, whichever is shorter) and stop within the available runway. b. Thrust appropriate for aircraft configuration and progressively reducing towards idle at touchdown. c. Airspeed within stabilised approach criteria with an appropriate reducing trend. d. A trajectory that will achieve touchdown within the touchdown zone. e. Sufficient deceleration capability to stop within the available runway. f. Landing performance margins that remain acceptable considering runway condition, weather and operational factors.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), paras 3.1-3.2, Page 2 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 80
+ },
+ {
+  "phase": "landing",
+  "topic": "Factors affecting a safe landing (incl. wet/contaminated runway, reduced braking action)",
+  "lvo": false,
+  "text": "Flight crews shall consider the cumulative effects of the following factors: a. Excessive approach speed; b. Increasing or sustained thrust; c. Excessive aircraft energy; d. High/Low flare initiation; e. Excessive float; f. Variable wind conditions (e.g. wind changing from crosswind to tailwind); g. Windshear and gusts; h. Wet or contaminated runways; i. Reduced braking action; j. Visual illusions; k. Fatigue, distraction or high workload.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 3.3, Pages 2-3 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 94
+ },
+ {
+  "phase": "landing",
+  "topic": "Rejected landing decision before reverser deployment",
+  "lvo": false,
+  "text": "Before thrust reverser deployment and below MDA/DH/DA, if safe landing criteria cannot be met, or the safety of continuing the approach is in doubt, a rejected/balked landing shall be initiated. Non-exhaustive examples include high bounce, long float, over flare resulting in climb, etc. The decision to reject a landing shall not be delayed in an attempt to salvage an unstable or deteriorating landing situation. A go-around or rejected/balked landing is a normal and positive safety manoeuvre and shall be initiated whenever safe landing criteria cannot be assured.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 3.4 a, Page 3 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 117,
+  "note": "General (not LVO-specific), but governs go-around below DH/DA."
+ },
+ {
+  "phase": "landing",
+  "topic": "After reverser deployment - MAX BRAKES, MAX REVERSE",
+  "lvo": false,
+  "text": "After thrust reverser deployment, if safe landing criteria cannot be met and stopping performance becomes doubtful, the PM shall monitor remaining runway length available and call \"MAX BRAKES, MAX REVERSE\". For aircraft equipped with runway overrun awareness and alerting system, Flight Crew shall follow the applicable FCOM/FCTM procedures.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 3.4 b, Page 3 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 128
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Arrival briefing - rejected/balked landing content",
+  "lvo": false,
+  "text": "The arrival briefing shall include a reminder that a go-around initiated on or near the ground may require setting the go-around thrust manually. In addition, a review of the rejected/balked landing procedures contained in the applicable Fleet FCOM and FCTM shall be conducted, along with a review of conditions that require a rejected/balked landing. The safety considerations associated with a rejected landing (e.g. Low energy state of the aircraft and time to spool up the engines) should be considered in the briefing.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 4.1, Page 3 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 135
+ },
+ {
+  "phase": "approach",
+  "topic": "Go-around below MDA/DH/DA - Commander executes as PF",
+  "lvo": false,
+  "text": "Once below MDA/DH/DA, the Commander retains the final responsibility for all rejected/balked landings and shall execute the manoeuvre as PF. If the FO is the PF and the FO initiates the go-around below MDA/DH/DA, the Commander shall take over control at the earliest opportunity when safe to do so. If the FO is the PF and the Commander initiates the rejected/balked landing, the Commander shall clearly use the phraseology \"I HAVE CONTROL, REJECT\". Only one pilot shall fly the aircraft at any time, and for Airbus fleets, the sidestick priority pushbutton shall be used when taking over control.",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), para 4.3, Page 4 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 162,
+  "note": "FO Sector Landing Briefing wording is in para 4.2; call-out table in para 4.4 (table columns merged in extract: verify against PDF). NOTE in 4.4: during a rejected/balked landing the \"FLAPS\" callout is made only when safely established on the go-around trajectory."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "Take-off briefing - 'STOP' replaces 'REJECT'",
+  "lvo": false,
+  "text": "Flight crew shall use the word \"STOP\" in place of \"REJECT\" during takeoff briefings. Standard Takeoff Briefing (Airbus Fleet): \"Call out any malfunction or warning. Should any malfunction occur before V1, I will call 'STOP' or 'GO'. Before V1, I will stop the takeoff for engine failure, any Master Warning, Master Caution or condition that significantly affects the safety of the flight.\"",
+  "ref": "FSI-2026-39R2 Safe Landing Criteria and Rejected/Balked Landing Decision Making (issued by VPFO, 27 Nov 2026), paras 5.4-5.5, Page 5 of 5",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 216,
+  "note": "General item (applies equally to LVTO / contaminated-runway RTO briefings); not specific to cold weather or LVO."
+ },
+ {
+  "phase": "training",
+  "topic": "Induction - LVO academic module (Pre-Simulator Training)",
+  "lvo": true,
+  "text": "3.3.1 Pre-Simulator Training: Academic Training consisting of the following modules: a. Airline Aircraft Performance; b. Approach And Landing Accidents Reduction (ALAR); c. CFIT; d. Low Visibility Operations; e. Performance Based Navigation; f. Take-off Safety; g. TCAS; h. TCAS.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.1, Page 3-7 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 2651,
+  "note": "'TCAS' is listed twice (g and h) in the source."
+ },
+ {
+  "phase": "training",
+  "topic": "Pre-IOE academic module - Cold Weather Operations (All Fleet)",
+  "lvo": false,
+  "text": "3.3.2 Pre-Initial Operating Experience (IOE) Training - all the following items shall be completed prior to the commencement of IOE flights: Academic Training modules: a. A320 Family Differences for Flight Crew (A320 Only); b. Cold Weather Operations (All Fleet); c. CPDLC/ADS (A320 and E190 Only); d. Diversion Check (B787 Only); e. EDTO (A320 and B787 Only); f. PBCS (B787 Only); g. Pilot Transit Inspection (A320 Only); h. RVSM (All Fleet). 2. Management Pre-IOE Briefing.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.2, Page 3-7 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 2669
+ },
+ {
+  "phase": "training",
+  "topic": "LVO and PBN Simulator Training / Initial Line-PBN-LVO Check Simulator",
+  "lvo": true,
+  "text": "3.20 LVO and PBN Simulator Training: Refer to LVO and PBN Simulator Training Program in Chapter 4. 3.21 Initial Line/PBN/LVO Check Simulator: Minimum instructor rank AFE; session scheduled time 2h; Form TRG-SC-3001. Syllabus: test conducted in the FSTD to check the candidate's competency to conduct normal flight operations; simulation of a 2 sector COP in which the candidate acts as PF and PM respectively in each sector. It includes: dispatch of the operational documentation; flight duties from the initial aircraft cockpit preparation to the after landing and parking procedures; PBN and LVO Check elements.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.20 and 3.21, Page 3-27 / 3-28 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 3298
+ },
+ {
+  "phase": "training",
+  "topic": "Adverse Weather Operations - review and discussion items",
+  "lvo": false,
+  "text": "Academic training topic 'Adverse Weather Operations' - review and discussion items: 1. Weather Radar, features and operational use; 2. Weather Avoidance; 3. Operations in Heavy Rain, Hail or Sleet (Ground and Air); 4. Windshear; 5. Weather Turbulence; 6. Wake Turbulence; 7. Operations in Contaminated Airports; 8. Hot Weather Operations; 9. Operations with Volcanic Ash, Sand or Dust.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4 Flight Crew Training Programs (academic topics table), Page 4-4 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 3697,
+  "note": "Section number of this table is above the assigned range and was not read."
+ },
+ {
+  "phase": "training",
+  "topic": "Cold Weather Operations - training syllabus",
+  "lvo": false,
+  "text": "Academic training topic 'Cold Weather Operations' - review and discussion items: 1. Use of engine and wing anti-ice; 2. Ground Operations in Cold Weather; 3. Deicing/Anti-icing Procedures; 4. Holdover Times; 5. SNOWTAM/OPNET/MOTNET/SNOWPLAN decoding; 6. Operations in contaminated runways; 7. Use of Runway Condition Assessment Matrix to determine braking action for IFLD; 8. Landing and braking techniques on icy/wet and slippery runways; 9. Cold temperature altitude corrections; 10. Minimum Speed with Ice accretion; 11. Aircraft Cold Soak.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4 Flight Crew Training Programs (academic topics table), Page 4-5 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 3722,
+  "note": "Section number of this table is above the assigned range and was not read. 'OPNET/MOTNET' as printed."
+ },
+ {
+  "phase": "training",
+  "topic": "LVO training - structure",
+  "lvo": true,
+  "text": "4.9 Low Visibility Operations (LVO): LVO Training will be accomplished during the Induction Training programs. The program comprises Academic Training, Simulator Training and Simulator Proficiency Check.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9, Page 4-17 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4244
+ },
+ {
+  "phase": "training",
+  "topic": "LVO Academic Training - syllabus",
+  "lvo": true,
+  "text": "4.9.1 The LVO Academic Training includes: 1. LVO Concepts and Definitions; 2. Flight Crew Qualification and Recency; 3. Flight Crew Seating Position; 4. CAT II/III Approved Airports; 5. Required Visual References; 6. Airport Lighting, Markings and Signs; 7. Weather and Visibility - Operational Limitations; 8. Airplane Equipment and Recency Requirements; 9. Automation System Characteristics, Requirements and Limitations; 10. Operational Procedures; 11. Contingency Procedures during LVO Approaches; 12. Regional Procedures.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.1, Page 4-17 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4249
+ },
+ {
+  "phase": "training",
+  "topic": "Minima used for LVO simulator training and proficiency check",
+  "lvo": true,
+  "text": "4.9.2 The following minima shall be used for LVO Simulator Training and Proficiency Check: Taxi: 150m. Take-off: 150m* (NOTE: *Refer to OM A for the respective aircraft type take-off minima). CAT II: DH 100ft / RVR 300m. CAT IIIB: A320 - DH 25ft / RVR 100m; B787 - AH 200ft, DH 20ft / RVR 100m; E190 - NA. NOTE: For E190, approval for conduct of CAT II is Without Autoland.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.2, Page 4-17 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4265,
+  "note": "Table garbled, verify against PDF: column alignment for A320/B787/E190 is shifted in the extract (Taxi 150m and Take-off 150m* appear under two columns; CAT II DH 100ft/RVR 300m appears once spanning A320/B787 and once under E190). The A320 CAT IIIB value 'DH 25ft / RVR 100m' is as read from the A320 column."
+ },
+ {
+  "phase": "training",
+  "topic": "LVO Simulator Training - Section 1 (taxi/take-off, 1:00)",
+  "lvo": true,
+  "text": "4.9.3 LVO Simulator Training, Section 1 (instructor FI / AFE; Training Form TRG-ST-3032), first 1:00: Taxi / Takeoff, RVR 150m: taxi, line up, takeoff; vacate the runway, taxi to gate. RVR 400m reducing to 150m: takeoff; takeoff (HUD failure - B787 only). Takeoff, RVR 150m: takeoff - engine failure at 50kts, RTO; takeoff - engine failure at V1-10kts, RTO; takeoff - engine failure above V1; takeoff - engine failure above V1 (without HUD - B787 only). APP/LDG, variable visibility: Demo in CAVOK, RVR 300m & RVR 100m (FLT FRZ at 200', 100', 50', 20' & 0'); for E190, demo in CAVOK & RVR 300m (FLT FRZ at 200', 100' & 50').",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.3, Page 4-18 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4295,
+  "note": "Table garbled, verify against PDF: the pairing of the 'RVR 150m' / 'RVR 400m reducing to 150m' visibility cells with individual manoeuvres is reconstructed from a multi-column layout."
+ },
+ {
+  "phase": "training",
+  "topic": "LVO Simulator Training - Section 1 (CAT II and CAT IIIB, 1:00)",
+  "lvo": true,
+  "text": "4.9.3 Section 1 continued, second 1:00: CAT II APP/LDG/GA, RVR 300m: for A320, B787 - APP and Autoland; for E190 - APP and manual landing; loss of LOC transmitter at 400' - GA (A/THR failure during GA); for E190 - loss of visual reference below 100' - GA; for E190 - engine failure at 300' during APP - GA. CAT IIIB APP/LDG/GA (A320, B787 only), RVR 100m: APP and Autoland; loss of visual reference below 20' - GA; system failure during APP - GA; A320: 1. CHECK ATT at 500' - Manual GA on STBY ATT; 2. Engine failure below 50' - Autoland & rollout until exiting runway; B787: 1. NO AUTOLAND below 200' (AH) - GA; 2. Engine failure below AH - Autoland & rollout until exiting runway.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.3, Page 4-19 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4351,
+  "note": "Table garbled, verify against PDF (three-column layout interleaved in the extract)."
+ },
+ {
+  "phase": "training",
+  "topic": "LVO Simulator Training - Section 2 (1:00)",
+  "lvo": true,
+  "text": "4.9.3 Section 2 (1:00; FI / AFE; Training Form TRG-ST-3032): CAT IIIB APP/LDG/GA (A320, B787 only), RVR 100m: loss of visual reference below 200' - GA; APP and Autoland. For E190: CAT II APP/LDG/GA, RVR 300m: loss of visual reference below 100' - GA; APP and manual landing.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.3, Page 4-20 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4416,
+  "note": "Table garbled, verify against PDF."
+ },
+ {
+  "phase": "training",
+  "topic": "Crew seating positions during LVO Simulator Training",
+  "lvo": true,
+  "text": "4.9.4 Crew seating positions during LVO Simulator Training (crew / training requirement / role and seat): LIP - Section 1 - PF in RHS. Captain - Section 1 - PF in LHS; Section 2 - PM in RHS. Command Upgrade Candidate - Section 1 - PF in LHS; Section 2 - PM in LHS. FO / SO - Section 1 - PM in RHS.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.4, Page 4-20 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4439
+ },
+ {
+  "phase": "training",
+  "topic": "LVO Simulator Proficiency Check - elements",
+  "lvo": true,
+  "text": "4.9.5 LVO Simulator Proficiency Check (time 0:30; instructor AFE; Check Form TRG-SC-3001): 1. Take-off (RVR 150m) (All Fleets); 2. One CAT II (RVR 300M) Approach and Landing (All Fleets); 3. One CAT IIIB (RVR 100m) Approach and Landing (A320 & B787 Only); 4. One Cat II / IIIB approach and Go-around* (A320 & B787 Only); 5. One CAT II approach and Go-around* (E190 Only). NOTE: *A failure requiring appropriate pilot actions shall be introduced. NOTE: E190 CAT II Without Autoland.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 4, 4.9.5, Page 4-21 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4463
+ },
+ {
+  "phase": "training",
+  "topic": "Command IOE under actual LVO - candidate is PM in LHS",
+  "lvo": true,
+  "text": "NOTE: During Command IOE flights under actual LVO, Command Upgrade Candidates shall operate as PM in the LHS.",
+  "ref": "OM-D (Operations Manual Part D) Chapter 5 area (Command training / IOE section; section number not read), NOTE, Page (page number not captured) (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 5593,
+  "note": "Found by keyword search outside the assigned line ranges; section heading and page number not read - verify. Directly relevant to command upgrade."
+ },
+ {
+  "phase": "training",
+  "topic": "EBT - Scoot Additional Requirements include Cold Weather Operations",
+  "lvo": false,
+  "text": "EBT 'Scoot Additional Requirements' list: ART/IRT/OPC Requirements; Cold Weather Operations; EGPWS/CFIT; Emergency Operations of undercarriage; Hydraulic Failure; Pilot Monitoring; Raw data crosswind visual circuit (Without AP/AT/FD/FPV); Reject Take Off with passenger evacuation; Take-over Control; TCAS; Windshear; Fleet specific requirements (if any).",
+  "ref": "OM-D (Operations Manual Part D) Chapter 8 Evidence Based Training (EBT), Scoot Additional Requirements list, Page 8-20 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 8365
+ },
+ {
+  "phase": "training",
+  "topic": "EBT - LVO Proficiency Check (Day 1)",
+  "lvo": true,
+  "text": "LOW VISIBILITY OPERATIONS^ - LVO Proficiency Check: Conducted after Maneuvers Validation Phase (MUST be completed on Day 1 as the LVO Proficiency Check has to be conducted and signed by AFE / OPC Check Pilot only). - 1 Low Visibility Takeoff (RVR 150M); - 1 CAT II (RVR 300M) Approach and Landing; - 1 CAT IIIB (RVR 100M) Approach and Landing; - 1 CAT II/IIIB Approach and Go-Around#. (#A failure requiring appropriate pilot actions shall be introduced. NOTE: ^ All crew will accomplish the following exercises to meet proficiency and recency requirements for continued validity of the Certificate of Competence.)",
+  "ref": "OM-D (Operations Manual Part D) Chapter 8 EBT, item 7 Scoot Additional Requirement, Page 8-21 (footnotes on 8-22) (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 8415
+ },
+ {
+  "phase": "training",
+  "topic": "EBT - LVO Recency (Day 2)",
+  "lvo": true,
+  "text": "LVO Recency: Conducted on Day 2 (Can be completed by a SI / FI / AFE). - 1 Engine Failure RTO (RVR 150M)*; - 1 Low Visibility Takeoff (RVR 150M); - 1 CAT II (RVR 300M) Approach and Landing; - 1 CAT IIIB (RVR 100M) Approach and Landing; - 1 CAT II/IIIB Approach and Go-Around#. (*An Engine Failure RTO shall be conducted as part of recency requirements in EBT Cycle 1, 3 & 5. #A failure requiring appropriate pilot actions shall be introduced.)",
+  "ref": "OM-D (Operations Manual Part D) Chapter 8 EBT, item 7 Scoot Additional Requirement, Page 8-21 (footnotes on 8-22) (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 8425
+ },
+ {
+  "phase": "training",
+  "topic": "EBT - RHS check for Line Captains and SUCs (context of the LVO block)",
+  "lvo": false,
+  "text": "RHS Check for Line Captains & SUCs (MUST be conducted and signed by AFE / OPC Check Pilot only): RHS Take-off and Landing (Time permitting, may be completed as a RHS Visual Circuit).",
+  "ref": "OM-D (Operations Manual Part D) Chapter 8 EBT, item 7 Scoot Additional Requirement, Page 8-21 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 8410,
+  "note": "Not cold-weather/LVO content; included because it sits in the assigned range immediately above the LVO block."
+ },
+ {
+  "phase": "policy",
+  "topic": "Cabin - PEDs off and stowed during LVP operations",
+  "lvo": true,
+  "text": "2.15.5 LOW VISIBILITY OPERATIONS: During adverse weather conditions, Low Visibility Procedures (LVP) is applied to ensure safe operations during low visibility take-off, approach and landing. When such operations are conducted, all PEDs must be switched off and stowed until after take-off or taxi-in after landing.",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.15.5, Page 2-116 (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 9146,
+  "note": "What the flight crew should expect: the cabin needs to be told LVP is in force so the PED-off announcement/checks can be made; the SEPM passage does not state who informs the cabin or how - check OM-A / FCOM 1A."
+ },
+ {
+  "phase": "policy",
+  "topic": "Cabin - medical PEDs permitted in LVO if RTCA DO-160 tested",
+  "lvo": true,
+  "text": "2.15.7 MEDICAL PORTABLE ELECTRONIC DEVICES (MPEDs): Medical portable electronic devices refer to PEDs such as portable oxygen concentrators (POCs), nebulisers and positive airway pressure devices (such as CPAPs, BiPAPs). The use of medical PEDs may be permitted for all phases of flight, including low visibility operations, if they are designed and tested in accordance with RTCA DO-160. The usage of the MPEDs onboard would be similar to that of POCs (refer to section on Portable Oxygen Concentrator (POC) Devices).",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.15.7, Page 2-119 (approx.) (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 9230,
+  "note": "Page number inferred from surrounding pages (2-118 footer precedes the heading); verify."
+ },
+ {
+  "phase": "policy",
+  "topic": "Cabin - suspected PED interference with aircraft systems",
+  "lvo": false,
+  "text": "(2.15, passage immediately before 2.15.5) If interference with aircraft systems is suspected, FC shall alert the CIC. c) Cabin crew are to check the cabin and if located, instruct the passengers to switch off their electronic devices; take note of their seat location and obtain from the passenger the brand, type and mode of the equipment. d) If unable to locate the source of the interference, crew should make an announcement. e) Report abnormal occurrence; information should include seat location where PEDs were switched on and used; the Incident Report should include the brand and model details of the device(s).",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.15 (sub-section above 2.15.5; number not read), Page 2-116 (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 9130,
+  "note": "Start of this sub-section (items a, b) lies above the assigned range; first sentence is partly reconstructed from a truncated line ('...systems is suspected, FC shall alert the CIC')."
+ },
+ {
+  "phase": "deice",
+  "topic": "Cabin crew manual - wing contamination, general",
+  "lvo": false,
+  "text": "2.20.1 GENERAL: The most significant effect of ice, frost and snow on the wing surface is its influence on the smooth flow of air over the surface contour. This disrupted airflow over the wings can substantially alter flight characteristics. Longer take-off roll, or an inability to fly at all may be the result. It is the CMD's responsibility to ensure that the required precautions are taken before departure.",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.20 Wing Contamination, 2.20.1, Page 2-139 (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 10074
+ },
+ {
+  "phase": "deice",
+  "topic": "Cabin crew manual - what de/anti-icing looks like",
+  "lvo": false,
+  "text": "2.20.1: When necessary, the aircraft will be sprayed with de/anti-icing fluid, which is usually hot, to remove any frost, ice or snow and to provide a measure of protection against further ice formation. The wing surface should appear glossy smooth and wet. During severe icing conditions, the effects of de/anti-icing spray last for a limited time and, with airport delays during bad weather, spraying may have to be repeated. The de/anti-icing fluids form a coating on the critical surfaces of the aircraft, providing protection against freezing precipitation. Therefore, a thin coating of viscous fluid on the wings before take-off can be considered normal. As the aircraft accelerates during take-off roll, the coating changes viscosity and is removed from the aircraft, leaving clean wings etc.",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.20 Wing Contamination, 2.20.1, Page 2-139 (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 10084
+ },
+ {
+  "phase": "deice",
+  "topic": "Cabin crew report frost/ice/snow on wings via CIC to CMD",
+  "lvo": false,
+  "text": "2.20.2 CREW ACTIONS: Before take-off, any cabin crew who observes frost, ice or snow on the wings must alert the CIC to report the observation to the CMD.",
+  "ref": "SEPM (Safety and Emergency Procedures Manual) Chapter 2 Standard Operating Procedures, 2.20 Wing Contamination, 2.20.2, Page 2-139 (Issue 04, Revision 00, 25-Aug-2025)",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 10103,
+  "note": "SEPM table of contents lists 2.20 at page 2-140 in one place and 2-139 in another."
+ },
+ {
+  "phase": "station",
+  "topic": "DEL VIDP - RWY 28 only CAT III holding markings",
+  "lvo": true,
+  "text": "RWY 28: There are no CAT I holding point markings or Stop bar lines for RWY 28. Only CAT III markings are available. Crew to exercise caution to prevent runway incursion.",
+  "ref": "Airport Briefing DEL/VIDP Indira Gandhi International, AB VIDP 20260301, Page 1-2 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 218,
+  "note": "Briefing header category: CAT III. Listed under 'Chartered Destinations'."
+ },
+ {
+  "phase": "station",
+  "topic": "ASP YBAS - winter frost",
+  "lvo": false,
+  "text": "Weather: The climate of Alice Springs is one of extremes; hot summers and cold winters, diurnal range in temperature can be up to 28°C. From June to August expect temperatures to fall below 0°C with thick frost forming early mornings.",
+  "ref": "Airport Briefing ASP/YBAS Alice Springs, AB YBAS 20260301, Page 1-4 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 290,
+  "note": "Listed under 'Chartered Destinations'. Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "BNE YBBN - fog season",
+  "lvo": true,
+  "text": "Weather: May to September - High probability of early morning fog.",
+  "ref": "Airport Briefing BNE/YBBN Brisbane International, AB YBBN 20260301, Page 1-7 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 444,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "UPG WAAA - slippery when wet, no centreline lights",
+  "lvo": false,
+  "text": "Rubber deposits could be present on Rwy 13/31. Flight Crew to exercise caution due possible engine ingestion of these deposits. Runway surface could potentially be slippery when wet. Runway centre line lights are not available. Taxiway centre line lights are not available.",
+  "ref": "Airport Briefing UPG/WAAA Sultan Hasanuddin, AB WAAA 20260701, Page 2-2 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 707
+ },
+ {
+  "phase": "station",
+  "topic": "DPS WADD - autoland restriction",
+  "lvo": true,
+  "text": "Autoland: Autoland is not approved for RWY 27. RWY Exit: RWY and Taxiway Centerline Lights not available.",
+  "ref": "Airport Briefing DPS/WADD I Gusti Ngurah Rai International, AB WADD 20260801, Page 2-5 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 847
+ },
+ {
+  "phase": "station",
+  "topic": "YIA WAHI - heavy precipitation landing technique; fog",
+  "lvo": false,
+  "text": "During periods of heavy precipitation, crew should consider the use of CONF FULL and Autobrake selected to at least \"MED\" if reported braking action is less than good. Full symmetrical reverse thrust should be deployed immediately after touchdown. Early morning fog can be expected during the rainy season.",
+  "ref": "Airport Briefing YIA/WAHI Yogyakarta International, AB WAHI 20260701, Page 2-10 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 1108,
+  "note": "First sentence starts above the line read; verify the lead-in text on the page."
+ },
+ {
+  "phase": "station",
+  "topic": "SRG WAHS - landing in heavy rain (possible contamination)",
+  "lvo": false,
+  "text": "Landing during heavy rain conditions: Due to possible Rwy contamination during heavy rain. It is recommended to use flaps FULL, MAX reverser and autobrakes MED when heavy rain is reported.",
+  "ref": "Airport Briefing SRG/WAHS Jenderal Ahmad Yani International, AB WAHS 20260601, Page 2-12 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 1202
+ },
+ {
+  "phase": "station",
+  "topic": "SUB WARR - RWY 10 G/S below DA; no autoland",
+  "lvo": true,
+  "text": "Possible steeper than normal RWY 10 ILS G/S signal below DA: There have been reports from other operators of a steeper than normal G/S signal below DA for RWY 10. Flight Crew are reminded not to use ILS guidance below the DA. Autolands are not authorised. Execute a go around if the approach is not stabilized. Do not attempt to land from an unstable approach.",
+  "ref": "Airport Briefing SUB/WARR Juanda International, AB WARR 20260601, Page 2-22 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 1717
+ },
+ {
+  "phase": "station",
+  "topic": "PKU WIBB - fog/haze; autoland RWY 36 not approved",
+  "lvo": true,
+  "text": "Weather: Fog could be present in early mornings. Haze conditions prevail during the months of July to October due to forest burning. Autoland RWY 36: Automatic landing is not approved for Runway 36. Runway: to avoid runway and taxiway incursions, Flight Crew to be wary of non-availability of Stop Bars and Runway Guard Lights.",
+  "ref": "Airport Briefing PKU/WIBB Sultan Syarif Kasim II, AB WIBB 20260701, Page 2-28 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 2043
+ },
+ {
+  "phase": "station",
+  "topic": "BDO WICC - fog and haze seasons",
+  "lvo": true,
+  "text": "Weather: During dry season, from March to September, expect poor visibility due to haze. During wet season, from November to April, expect fog to be present in the morning.",
+  "ref": "Airport Briefing BDO/WICC Husein Sastranegara International, AB WICC 20261101, Page 2-35 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 2376,
+  "note": "Header category: Non-Precision."
+ },
+ {
+  "phase": "station",
+  "topic": "CGK WIII - Apron G taxi lines in low visibility",
+  "lvo": true,
+  "text": "Taxiway Caution (Apron G): New taxi lines present with remnants of previous taxy lines in the background even though they were removed. At low light, wet and low visibility (fog, haze and rain etc) conditions, Flight Crew are to exercise caution during docking as the taxy lines are not easily identified.",
+  "ref": "Airport Briefing CGK/WIII Soekarno-Hatta International, AB WIII 20260601, Page 2-42 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 2706
+ },
+ {
+  "phase": "station",
+  "topic": "KNO WIMM - false LOC capture; no autoland RWY 23",
+  "lvo": true,
+  "text": "Approach: There have been reports of false localizer capture for ILS RWY 23. Autoland is not permitted on RWY 23. PAPIs may be difficult to see on occasion.",
+  "ref": "Airport Briefing KNO/WIMM Kualanamu International, AB WIMM 20261001, Page 2-48 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 2982
+ },
+ {
+  "phase": "station",
+  "topic": "SBW WBGS - early morning fog/mist; no RCL lights",
+  "lvo": true,
+  "text": "Weather: Predominantly heavy rains during monsoon season: Nov to Feb. Low visibility conditions due to Fog and Mist in the early morning between 2200Z-0000Z & haze season between May to Jul. RWY: RWY Centreline Lights are not available.",
+  "ref": "Airport Briefing SBW/WBGS Sibu, AB WBGS 20260601, Page 2-66 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 3802
+ },
+ {
+  "phase": "station",
+  "topic": "KUL WMKK - SETO not on slippery/contaminated taxiways",
+  "lvo": false,
+  "text": "A320 SETO Operation Restrictions: SETO is NOT permitted when crossing a runway. SETO is NOT recommended on steep uphill sloped taxiways and on surface depressions, sharp left turns from a stopped position and slippery or contaminated taxiways.",
+  "ref": "Airport Briefing KUL/WMKK Kuala Lumpur International, AB WMKK 20260801, Page 2-82 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 4606
+ },
+ {
+  "phase": "station",
+  "topic": "LGK WMKL - autoland restriction",
+  "lvo": true,
+  "text": "Autoland RWY 03: Autoland not approved for RWY 03.",
+  "ref": "Airport Briefing LGK/WMKL Langkawi International, AB WMKL 20260601, Page 2-84 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 4711
+ },
+ {
+  "phase": "station",
+  "topic": "CRK RPLC - autoland restriction",
+  "lvo": true,
+  "text": "Autoland: Automatic landing is not approved for RWY 02.",
+  "ref": "Airport Briefing CRK/RPLC Diosdado Macapagal International, AB RPLC 20260601, Page 2-93 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 5159
+ },
+ {
+  "phase": "station",
+  "topic": "MNL RPLL - autoland restriction",
+  "lvo": true,
+  "text": "Autoland: Autoland is not approved on ALL RWYs.",
+  "ref": "Airport Briefing MNL/RPLL Ninoy Aquino International, AB RPLL 20260601, Page 2-97 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 5347
+ },
+ {
+  "phase": "station",
+  "topic": "KBV VTSG - low visibility winter mornings",
+  "lvo": true,
+  "text": "Weather: Tropical weather conditions prevail. Low visibility conditions during winter mornings. Northeast Monsoon affects the airport through November and December.",
+  "ref": "Airport Briefing KBV/VTSG Krabi International, AB VTSG 20260601, Page 2-134 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7153
+ },
+ {
+  "phase": "station",
+  "topic": "KBV VTSG - autoland restriction",
+  "lvo": true,
+  "text": "Autoland: Automatic landing is not approved for Rwy 32 on A320. Automatic landing is not approved for all runways on E190.",
+  "ref": "Airport Briefing KBV/VTSG Krabi International, AB VTSG 20260601, Page 2-135 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7200
+ },
+ {
+  "phase": "station",
+  "topic": "HKT VTSP - low visibility winter mornings; autoland RWY 27",
+  "lvo": true,
+  "text": "Weather: Low visibility conditions during winter mornings. Autoland: Automatic landing is not approved for Runway 27. RWY 09/27 Exit: Rwy and Taxiway Centerline Lights not available.",
+  "ref": "Airport Briefing HKT/VTSP Phuket International, AB VTSP 20260601, Page 2-137 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7334
+ },
+ {
+  "phase": "station",
+  "topic": "HDY VTSS - low visibility winter mornings; autoland RWY 26",
+  "lvo": true,
+  "text": "Weather: Low visibility conditions during winter mornings. Autoland: Automatic landing is not approved for Runway 26.",
+  "ref": "Airport Briefing HDY/VTSS Hat Yai International, AB VTSS 20260601, Page 2-140 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7473
+ },
+ {
+  "phase": "station",
+  "topic": "USM VTSM - slippery runway when wet",
+  "lvo": false,
+  "text": "Inclement Weather in USM: During wet conditions, runway surfaces may become slippery on landing. When Landing on Runway 35 in wet weather, consider using the turning pad and backtrack, rather than attempting an immediate vacate via taxiway 'A'.",
+  "ref": "Airport Briefing USM/VTSM Samui International, AB VTSM 20260801, Page 2-146 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7774,
+  "note": "Header category: Non-Precision. Fleet applicability not stated in the passage read."
+ },
+ {
+  "phase": "station",
+  "topic": "HAN VVNB - autoland Rwy 11R LOC after touchdown; mist/fog",
+  "lvo": true,
+  "text": "Autoland: When conducting Autoland on Rwy 11R, please be cognizant on the use of the Localiser signal after touchdown as highlighted in the Airport Chart 10-9. Weather: Mist and fog frequently occur during the February to April. Haze conditions prevail during autumn season.",
+  "ref": "Airport Briefing HAN/VVNB Noi Bai International, AB VVNB 20260901, Page 2-148 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 7868,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "MEL YMML - fog",
+  "lvo": true,
+  "text": "Weather: Early morning fog is fairly common in May and June.",
+  "ref": "Airport Briefing MEL/YMML Melbourne Tullamarine, AB YMML 20261101, Page 3-5 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 8803,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "PER YPPH - fog",
+  "lvo": true,
+  "text": "Weather: Early morning fog is most frequent between April and October.",
+  "ref": "Airport Briefing PER/YPPH Perth, AB YPPH 20261101, Page 3-9 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 8982,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "SYD YSSY - fog",
+  "lvo": true,
+  "text": "Weather: Fog is common in August especially near sunrise and usually dissipates by 1000LT. Morning fog is prevalent in May and June each year.",
+  "ref": "Airport Briefing SYD/YSSY Sydney Kingsford Smith, AB YSSY 20261101, Page 3-19 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 9464,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "SYD YSSY - RWY 16R CAT I/II holding point",
+  "lvo": true,
+  "text": "RWY 16R Holding Point: RWY 16R has two holding points. RWY 16R CAT I/II holding point is located on taxiway A, abeam parking bay 4/4A. Aircraft should not proceed beyond the holding point unless specifically cleared by ATC to hold at A1.",
+  "ref": "Airport Briefing SYD/YSSY Sydney Kingsford Smith, AB YSSY 20261101, Page 3-23 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 9656
+ },
+ {
+  "phase": "station",
+  "topic": "TSN ZBTJ - cold winters; fog Sep-Feb",
+  "lvo": true,
+  "text": "Weather: Monsoon-influenced humid subtropical climate characterized by hot, humid summers and dry cold winters. Low visibility due foggy conditions from Sep-Feb and thunderstorms are common between Jun-Aug.",
+  "ref": "Airport Briefing TSN/ZBTJ Tianjin Binhai International, AB ZBTJ 20261101, Page 4-1 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 9791,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "TSN ZBTJ - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing TSN/ZBTJ Tianjin Binhai International, AB ZBTJ 20261101, Page 4-2 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 9850
+ },
+ {
+  "phase": "station",
+  "topic": "TSN ZBTJ - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing TSN/ZBTJ Tianjin Binhai International, AB ZBTJ 20261101, Page 4-3 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 9906
+ },
+ {
+  "phase": "station",
+  "topic": "CSX ZGHA - winter freezing, low cloud/visibility",
+  "lvo": false,
+  "text": "Weather: Winter is chilly and overcast with lighter rainfall more likely than downpours; cold snaps occur with temperatures occasionally dropping below freezing. Occasional stationary front oscillations may cause low cloud and low visibility weather during the approach and landing.",
+  "ref": "Airport Briefing CSX/ZGHA Changsha Huanghua International, AB ZGHA 20260801, Page 4-12 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 10248,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "NNG ZGNN - morning fog",
+  "lvo": true,
+  "text": "Weather: Obstruction to visibility, mostly due to morning fog, averages 12 days per month from August to April.",
+  "ref": "Airport Briefing NNG/ZGNN Nanning Wuxu International, AB ZGNN 20261101, Page 4-14 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 10369,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "CGO ZHCC - cold winter, snow",
+  "lvo": false,
+  "text": "Weather: Winter weather in Zhengzhou is cold and even though snow is infrequent, the highest chance of snow is during the month of November.",
+  "ref": "Airport Briefing CGO/ZHCC Zhengzhou Xinzheng International, AB ZHCC 20260801, Page 4-20 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 10682,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "WUH ZHHH - light snow; fog",
+  "lvo": false,
+  "text": "Weather: Expect light snow during winter months. Fog can be expected during early mornings and late evenings.",
+  "ref": "Airport Briefing WUH/ZHHH Wuhan Tianhe International, AB ZHHH 20260801, Page 4-23 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 10801,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "XIY ZLXY - report position after vacating in low visibility",
+  "lvo": true,
+  "text": "Taxi Instructions After Landing: After vacating RWY and initial contact with the GND Control, especially under the condition of low visibility, report the vacated runway designation and taxiway designation in use, as well as the current position. Exercise caution while vacating the runway. Expect last minute change in or a delay in the issue of taxi instructions.",
+  "ref": "Airport Briefing XIY/ZLXY Xi'an Xianyang International, AB ZLXY 20260601, Page 4-31 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11187,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "XIY ZLXY - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing XIY/ZLXY Xi'an Xianyang International, AB ZLXY 20260601, Page 4-32 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11239
+ },
+ {
+  "phase": "station",
+  "topic": "XIY ZLXY - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing XIY/ZLXY Xi'an Xianyang International, AB ZLXY 20260601, Page 4-32 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11242
+ },
+ {
+  "phase": "station",
+  "topic": "KMG ZPPP - fog Nov-Jan",
+  "lvo": true,
+  "text": "Weather: Low visibility due to fog occurs mostly between Nov - Jan. Airport elevation is 6903ft.",
+  "ref": "Airport Briefing KMG/ZPPP Kunming Changshui International, AB ZPPP 20261101, Page 4-33 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11296,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "KMG ZPPP - de-icing / anti-icing fluids",
+  "lvo": false,
+  "text": "De-icing / Anti-icing Fluids: 1. Type I - Newave Aerochemical Co. - FCY-1A - Refer HOT FSI. 2. Type 2 - Newave Aerochemical Co. - FCY-2 - Refer HOT FSI.",
+  "ref": "Airport Briefing KMG/ZPPP Kunming Changshui International, AB ZPPP 20261101, Page 4-35 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11414,
+  "note": "FSI 2026-42 Appendix A additionally lists Type IV Newave FCY-9311 for KMG."
+ },
+ {
+  "phase": "station",
+  "topic": "KHN ZSCN - winter, light snow",
+  "lvo": false,
+  "text": "Weather: Winter from December to mid-March. Light snow is possible during winter.",
+  "ref": "Airport Briefing KHN/ZSCN Nanchang Changbei International, AB ZSCN 20260601, Page 4-39 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11600,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "FOC ZSFZ - fog Mar-May",
+  "lvo": true,
+  "text": "Weather: Low visibility due to fog occurs mostly between Mar - May. Broken to overcast ceilings is predominant year-round.",
+  "ref": "Airport Briefing FOC/ZSFZ Fuzhou Changle International, AB ZSFZ 20261001, Page 4-41 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11685,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "HGH ZSHC - winter temperatures, light snow",
+  "lvo": false,
+  "text": "Weather: Min / Max temp 25° / 32°C in July and 1° / 8°C in January. Winter from December to mid-March. Light snow is possible during winter.",
+  "ref": "Airport Briefing HGH/ZSHC Hangzhou Xiaoshan International, AB ZSHC 20260601, Page 4-44 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11814,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "HGH ZSHC - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing HGH/ZSHC Hangzhou Xiaoshan International, AB ZSHC 20260601, Page 4-45 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11875
+ },
+ {
+  "phase": "station",
+  "topic": "HGH ZSHC - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Flight Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing HGH/ZSHC Hangzhou Xiaoshan International, AB ZSHC 20260601, Page 4-45 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 11889
+ },
+ {
+  "phase": "station",
+  "topic": "TNA ZSJN - cold weather review",
+  "lvo": false,
+  "text": "Cold Weather Operations: Crew are advised to review the Contaminated Runway and Cold Weather Operational Procedures.",
+  "ref": "Airport Briefing TNA/ZSJN Jinan Yaoqiang International, AB ZSJN 20260201, Page 4-48 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12013,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "NGB ZSNB - winter, occasional snow",
+  "lvo": false,
+  "text": "Weather: Ningbo is characterized by hot, humid summers and chilly, cloudy and drier winters (with occasional snow). It also suffers from smog and haze as a result of air pollution.",
+  "ref": "Airport Briefing NGB/ZSNB Ningbo Lishe International, AB ZSNB 20260301, Page 4-49 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12054,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "NKG ZSNJ - fog / poor visibility periods",
+  "lvo": true,
+  "text": "Weather: Early morning fog is common in the summer. Low cloud and poor visibility may be expected between 0500 to 0700LT during September to December.",
+  "ref": "Airport Briefing NKG/ZSNJ Nanjing Lukou International, AB ZSNJ 20260801, Page 4-52 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12208,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "NKG ZSNJ - cold weather review; de-icing at bay, staff experience",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Flight Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations. For De-icing/Anti-icing procedures, sometimes may be conducted at bay. Vigilance should be exercised as ground de-icing/anti-icing staff have limited experience in handling cold weather procedures and have a limited command in the English language.",
+  "ref": "Airport Briefing NKG/ZSNJ Nanjing Lukou International, AB ZSNJ 20260801, Page 4-54 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12308
+ },
+ {
+  "phase": "station",
+  "topic": "TAO ZSQD - winter below 0°C, light snowfall",
+  "lvo": false,
+  "text": "Weather: The winter season from December to February is cold and dry with temperatures falling below 0°C. Sunny days are frequent with precipitation rare, however given the low temperatures, there may be the occasional light snowfall.",
+  "ref": "Airport Briefing TAO/ZSQD Qingdao Jiaodong International, AB ZSQD 20260701, Page 4-56 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12396,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "TAO ZSQD - CAT II approved runways",
+  "lvo": true,
+  "text": "Low Visibility Approaches: Only Rwy 16 and 17 are approved for Scoot CAT II operations.",
+  "ref": "Airport Briefing TAO/ZSQD Qingdao Jiaodong International, AB ZSQD 20260701, Page 4-56 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12413
+ },
+ {
+  "phase": "station",
+  "topic": "TAO ZSQD - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing TAO/ZSQD Qingdao Jiaodong International, AB ZSQD 20260701, Page 4-57 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12461
+ },
+ {
+  "phase": "station",
+  "topic": "TAO ZSQD - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing TAO/ZSQD Qingdao Jiaodong International, AB ZSQD 20260701, Page 4-57 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12472
+ },
+ {
+  "phase": "station",
+  "topic": "TAO ZSQD - de-icing procedure",
+  "lvo": false,
+  "text": "De-Icing Procedure: 1. Crew shall inform GHA of the need to de-ice/anti-ice. 2. Aircraft will be instructed by ATC to taxi to the de-icing stand. Taxiing into the de-icing stand will be under the guidance of ground personnel. 3. After setting the park brake on, use the interphone to contact the de-icing controller, and follow their instructions. 4. Keep the thrust on \"GND idle\" while de-icing. 5. After completion of de-icing, the de-icing controller will provide the relevant information to crew. 6. The crew can then request for taxi.",
+  "ref": "Airport Briefing TAO/ZSQD Qingdao Jiaodong International, AB ZSQD 20260701, Page 4-57 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12477
+ },
+ {
+  "phase": "station",
+  "topic": "HRB ZYHB - very cold, long winter",
+  "lvo": false,
+  "text": "Weather: Monsoon-influenced and humid continental climate. Known for cold and long winter with an average of -31 to -15°C. Summer an average of 18 to 23°C in July.",
+  "ref": "Airport Briefing HRB/ZYHB Harbin Taiping International, AB ZYHB 20260301, Page 4-64 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12758,
+  "note": "Header category: CAT II. ILS DME approaches: DME distances are referenced to the HRB VOR and not the ILS (same page)."
+ },
+ {
+  "phase": "station",
+  "topic": "HRB ZYHB - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Flight Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing HRB/ZYHB Harbin Taiping International, AB ZYHB 20260301, Page 4-64 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12783
+ },
+ {
+  "phase": "station",
+  "topic": "HRB ZYHB - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing HRB/ZYHB Harbin Taiping International, AB ZYHB 20260301, Page 4-64 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12786
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - no autoland RWY 06/24",
+  "lvo": true,
+  "text": "No Autoland: Due to unreliable G/S signal for RWY 06/24, No Autoland to be performed for RWY 06/24 until further notice.",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-66 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12850,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - winter temperatures; radiation fog",
+  "lvo": false,
+  "text": "Weather: Min / Max temp 13° / 23°C in July and -18° / -5°C in January. Frequent poor visibility is observed in spring and fall due to yellow sand and haze, also from mid-November and February by radiation fog. Northwesterly wind prevails in winter.",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-66 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12855
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - parking brake ON in winter",
+  "lvo": false,
+  "text": "Parking: During winter operations, the airport regulations require Flight Crew to leave the parking brakes ON after chocks-in. Inform the ground engineer if unable to comply due to technical reasons (e.g. BRAKE TEMP).",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-67 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12902
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - CAT I holding point",
+  "lvo": true,
+  "text": "CAT I Holding Point: Aircraft taxying for departure may be instructed by ATC to hold short of CAT I Holding point. CAT I holding point is located on parallel Taxiway A.",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-67 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12907
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Flight Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-68 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12975
+ },
+ {
+  "phase": "station",
+  "topic": "SHE ZYTX - ATC clearance in low visibility",
+  "lvo": true,
+  "text": "Compliance of ATC Clearance in Low Visibility Conditions: Flight Crew are advised to be vigilant in accepting ATC clearances, especially in low visibility conditions. Tower / Ground Controllers may not have full visual reference of the aircraft when issuing take-off clearance.",
+  "ref": "Airport Briefing SHE/ZYTX Shenyang Taoxian International, AB ZYTX 20261101, Page 4-68 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12982
+ },
+ {
+  "phase": "station",
+  "topic": "KWE ZUGY - snow showers, winter fog",
+  "lvo": false,
+  "text": "Weather: Rain is common throughout the year, with occasional snow showers in winter. Possibility of fog during the winter months. Airport elevation is 3737ft.",
+  "ref": "Airport Briefing KWE/ZUGY Guiyang Longdongbao International, AB ZUGY 20261101, Page 4-73 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13196,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "KWE ZUGY - de-icing / anti-icing fluids",
+  "lvo": false,
+  "text": "De-icing / Anti-icing Fluids: 1. Type I - TBA - TBA - Refer HOT FSI. 2. Type 2 - TBA - TBA - Refer HOT FSI.",
+  "ref": "Airport Briefing KWE/ZUGY Guiyang Longdongbao International, AB ZUGY 20261101, Page 4-74 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13273,
+  "note": "Conflict: FSI 2026-42 Appendix A lists KWE fluids as Type I Aviation Xi'an High-Tech KHF-1 and Type II CleanWing II."
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - cold weather operations Dec-Feb, heavy snowfall, fog",
+  "lvo": false,
+  "text": "Weather: December to February - Expect Cold weather operations with heavy snowfall in January. Fog can also be expected, especially in winter.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-6 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13563,
+  "note": "Header category: CAT III. Fleet not stated (de-icing bays item refers to B787)."
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - LVO minima",
+  "lvo": true,
+  "text": "Low Visibility Operations: Flight Crew shall only operate to the CAAS approved minima when no minima is published or when the published minima is lower than the CAAS approved minima. CAT IIIB Approaches - Crew conducting CAT IIIB approaches shall operate to the following minima: DH 20FT / RVR 100m.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-7 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13608,
+  "note": "DH 20 ft matches the B787 CAT IIIB value in OM-D 4.9.2 (A320 there is DH 25 ft); fleet applicability of this station item is not stated - verify for A320."
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - de-icing request via DCL",
+  "lvo": false,
+  "text": "Departure Clearance: Pre-Departure Clearance via Datalink or VHF is available 15 minutes prior to EOBT. Request for De-icing services is available via DCL.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-8 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13681
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - cold weather review; de-icing bays and standby area",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Flight Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations. De-icing Bays: Only the following bays are suitable for B787: South (F43, F45, F47, F53, F55, F57), North (F44, F46, F48). De-icing Standby Area: Positions E48 - E52 and E97 - E99.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-9 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13709
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - de-icing procedure",
+  "lvo": false,
+  "text": "De-icing Procedure: 1. Crew shall inform GHA of the need to de-ice/anti-ice 30 minutes before published schedule departure. 2. For de-icing request via DCL submit one of the following keywords: DEICE, DE-ICE or ICE. For cancellation of de-icing request submit one of the following keywords: NO ICE, NOT DEICE, CNL DEICING or CANCEL DE-ICE. 3. Fan blades will be deiced (Hot Air) on parking position prior to departure to remote de-icing positions. 4. Report necessity for deicing to ATC, who will release aircraft to remote de-icing positions. 5. Engines do not have to be turned off on remote de-icing positions. 6. Vienna Airport (Callsign: Iceman) is responsible for correct selection of type 1 fluid. Flight crew is responsible for selection of type 4 fluid mixture. 7. Final check after de-ice/anti-icing will be performed by trained and qualified de-icing ground staff and results will be forwarded to Flight crew including holdover time. 8. Marshaller guidance to the de-icing standby area is mandatory, guidance is issued via display on Follow-me car or hand signals.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-10 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13735
+ },
+ {
+  "phase": "station",
+  "topic": "VIE LOWW - de-icing / anti-icing fluids",
+  "lvo": false,
+  "text": "De-icing / Anti-icing Fluids: 1. Type I - Kilfrost - DF PLUS - Refer to FSI. 2. Type IV - Kilfrost - ABC-S PLUS - Refer to FSI.",
+  "ref": "Airport Briefing VIE/LOWW Vienna International Wien-Schwechat, AB LOWW 20261101, Page 5-11 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13783,
+  "note": "Agrees with FSI 2026-42 Appendix A."
+ },
+ {
+  "phase": "station",
+  "topic": "BER EDDB - climate, snowfall",
+  "lvo": false,
+  "text": "Weather: Berlin is classified as a temperate continental climate. Obstruction to visibility, mostly due to haze and smoke, averages 25 days per month throughout the year. Annual snowfall averages 5cm (2.0 in). Broken to overcast ceilings are predominant sky conditions from June through April.",
+  "ref": "Airport Briefing BER/EDDB Berlin Brandenburg Willy Brandt, AB EDDB 20260601, Page 5-13 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13844,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "BER EDDB - LVO minima",
+  "lvo": true,
+  "text": "Low Visibility Operations: Crew shall only operate to the CAAS approved minima when no minima is published or when the published minima is lower than the CAAS approved minima. 1. CAT IIIB Approaches - Crew conducting CAT IIIB approaches shall operate to the following minima: DH 20FT / RVR 100m. 2. CAT II Approaches - Crew conducting CAT II approaches into EDDB shall operate to the following minima: DH 100FT / RVR 300M.",
+  "ref": "Airport Briefing BER/EDDB Berlin Brandenburg Willy Brandt, AB EDDB 20260601, Page 5-14 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13887,
+  "note": "DH 20 ft matches the B787 CAT IIIB value in OM-D 4.9.2 (A320: DH 25 ft); fleet applicability not stated - verify for A320."
+ },
+ {
+  "phase": "station",
+  "topic": "LGW EGKK - winter fog; low visibility at night illusion",
+  "lvo": true,
+  "text": "Weather: In winter (December to March) early morning fog associated with anti-cyclones is common. In low visibility at night, the apron and car park floodlighting may be seen before the approach lights on RWY 26L and 26R approaches.",
+  "ref": "Airport Briefing LGW/EGKK London Gatwick, AB EGKK 20260301, Page 5-17 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14057,
+  "note": "Header reads 'B787 CAT III' (B787 station)."
+ },
+ {
+  "phase": "station",
+  "topic": "LGW EGKK - LVO minima",
+  "lvo": true,
+  "text": "Low Visibility Operations: Crew shall only operate to the CAAS approved minima when no minima is published or when the published minima is lower than the CAAS approved minima. 1. CAT IIIB Approach ILS 08R/26L - Crew conducting CAT IIIB approaches into EGKK shall operate to the following minima: DH 20FT / RVR 100m. 2. CAT II Approach ILS 08R - Crew conducting CAT II approaches into EGKK shall operate to the following minima: DH 100FT / RVR 300M.",
+  "ref": "Airport Briefing LGW/EGKK London Gatwick, AB EGKK 20260301, Page 5-18 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14106,
+  "note": "Header reads 'B787 CAT III' (B787 station)."
+ },
+ {
+  "phase": "station",
+  "topic": "KHH RCKH - haze and fog",
+  "lvo": true,
+  "text": "Weather: Visibility is usually reduced below 5km due to haze and fog.",
+  "ref": "Airport Briefing KHH/RCKH Kaohsiung International, AB RCKH 20260301, Page 6-1 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14395,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "NRT RJAA - gear down early to prevent falling ice blocks",
+  "lvo": false,
+  "text": "Gear down operation during Rwy 34L/R approach: In order to prevent ice blocks falling from aircraft onto the ground, all flights making an approach to Rwy 34L/R from the sea are required to complete gear down and locked before reaching: IYQ 11.8 DME (NRE 14.3 DME) for Rwy 34L; ITJ 13.6 DME (NRE 14.0 DME) for Rwy 34R, as far as the safety of the flight is not compromised.",
+  "ref": "Airport Briefing NRT/RJAA Narita International, AB RJAA 20260701, Page 6-6 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14642,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "NRT RJAA - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing NRT/RJAA Narita International, AB RJAA 20260701, Page 6-8 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14747
+ },
+ {
+  "phase": "station",
+  "topic": "KIX RJBB - cold weather / LVO review",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations.",
+  "ref": "Airport Briefing KIX/RJBB Kansai International, AB RJBB 20260601, Page 6-12 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 14931,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "CTS RJCC - cold, snowy winters",
+  "lvo": false,
+  "text": "Weather: Sapporo is characterized by four distinct seasons. Cool summers and cold, snowy winters with no rainy season. The average annual temperature is 7.6 °C and annual rainfall is 1095.1mm.",
+  "ref": "Airport Briefing CTS/RJCC New Chitose, AB RJCC 20260601, Page 6-14 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15012,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "CTS RJCC - A1 holding point RWY 19R in reduced visibility",
+  "lvo": true,
+  "text": "A1 Holding Point RWY 19R: A1 holding point for RWY 19R is hard to discern at night and in reduced visibility. Exercise caution. Refer to Chart 10-9B for more details and restrictions.",
+  "ref": "Airport Briefing CTS/RJCC New Chitose, AB RJCC 20260601, Page 6-14 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15025
+ },
+ {
+  "phase": "station",
+  "topic": "CTS RJCC - cold weather operations; reduced taxi speed",
+  "lvo": false,
+  "text": "Cold Weather Operations: Crew are advised to review FCOM supplementary procedures on Cold Weather Operations. Also be familiar with contaminated runway operations and restrictions. Reduce taxi speeds shall be used when taxiing on contaminated TWY/RWYs.",
+  "ref": "Airport Briefing CTS/RJCC New Chitose, AB RJCC 20260601, Page 6-15 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15087
+ },
+ {
+  "phase": "station",
+  "topic": "HND RJTT - winter cold weather and low visibility",
+  "lvo": false,
+  "text": "Weather: In winter, possible cold weather and low visibility conditions may be expected.",
+  "ref": "Airport Briefing HND/RJTT Tokyo-Haneda International, AB RJTT 20260901, Page 6-19 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15221,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "HND RJTT - cold weather operations; reduced taxi speed",
+  "lvo": false,
+  "text": "Cold Weather Operations: Crew are advised to review FCOM supplementary procedures on Cold Weather Operations. Also be familiar with contaminated runway operations and restrictions. Reduce taxi speeds shall be used when taxiing on contaminated TWY/RWYs.",
+  "ref": "Airport Briefing HND/RJTT Tokyo-Haneda International, AB RJTT 20260901, Page 6-23 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15415
+ },
+ {
+  "phase": "station",
+  "topic": "CJU RKPC - winter crosswinds, cold weather operations, fog",
+  "lvo": false,
+  "text": "Weather: Expect strong North-westerly winds with frequent crosswind conditions occurring during December to March. June - Sea fog common. Nov to Feb - Winter season. Possible cold weather operations. Fog may be expected.",
+  "ref": "Airport Briefing CJU/RKPC Jeju International, AB RKPC 20260601, Page 6-40 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 15984,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "CJU RKPC - de-icing / anti-icing fluids",
+  "lvo": false,
+  "text": "De-icing / Anti-icing Fluids: 1. Type I - Kilfrost - DF PLUS - Refer HOT FSI. 2. Type IV - Kilfrost - ABC-S PLUS - Refer HOT FSI.",
+  "ref": "Airport Briefing CJU/RKPC Jeju International, AB RKPC 20260601, Page 6-41 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16070,
+  "note": "Agrees with FSI 2026-42 Appendix A. Table spans Pages 6-41 / 6-42."
+ },
+ {
+  "phase": "station",
+  "topic": "ICN RKSI - winter winds; fog",
+  "lvo": true,
+  "text": "Weather: In winter, strong northwesterly winds prevail (average wind 6~7kts, maximum 32~33kts). Fog is frequent in spring and summer. Fog usually becomes heavier from 1700UTC to 2100UTC, and then begins to diminish.",
+  "ref": "Airport Briefing ICN/RKSI Incheon International, AB RKSI 20260901, Page 6-43 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16162,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "ICN RKSI - cold weather review; de/anti-icing pilot brief sheet",
+  "lvo": false,
+  "text": "Cold Weather / Low Visibility Operations: Crew are advised to review the Contaminated Runway and Cold Weather in the FCOM Supplementary Procedures on Cold Weather operations. De-icing / Anti-icing Procedures: Airport authorities have issued an document that can be found online: ICN De/Anti-Icing Procedure Pilot Brief Sheet - or refer to appendix. Crew should familiarize themselves with these procedures.",
+  "ref": "Airport Briefing ICN/RKSI Incheon International, AB RKSI 20260901, Page 6-45 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16251,
+  "note": "The ICN Appendix 1 (Pages 6-47 to 6-58) contains no extractable text (image pages): its de/anti-icing content could not be extracted - read the PDF."
+ },
+ {
+  "phase": "station",
+  "topic": "HKG VHHH - unsatisfactory autolands; ILS signal deviations",
+  "lvo": true,
+  "text": "Unsatisfactory Autoland: Unsatisfactory Autolands have been reported by other airlines. One aircraft reported veering to the left during Autoland rollout. Exercise caution when conducting Autoland on ALL Runways and be vigilant for ILS signal disturbances. Erroneous ILS Signal Deviation: There have been multiple reported incidents of adverse flight path deviations at low altitude as a result of significant localizer and/or glideslope deviation involving various aircraft. Crew are reminded to be vigilant and to monitor localizer and glideslope raw data for significant deviations.",
+  "ref": "Airport Briefing HKG/VHHH Hong Kong International, AB VHHH 20260601, Page 6-59 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16456,
+  "note": "Header category: CAT III."
+ },
+ {
+  "phase": "station",
+  "topic": "JED OEJN - morning fog; RWY 34L CAT I holding point without stop bar",
+  "lvo": true,
+  "text": "Weather: Morning Fog, Dust Storms are most common in the spring and autumn months. RWY 34L Holding Point: RWY34L has CAT 1 holding point markings and signage, however there are no stop bar lights. Crew to exercise caution.",
+  "ref": "Airport Briefing JED/OEJN King Abdulaziz International, AB OEJN 20260901, Page 7-1 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16912,
+  "note": "Holding point item is at line 16930 (Page per ref may differ by one page)."
+ },
+ {
+  "phase": "station",
+  "topic": "ATQ VIAR - winter fog to zero visibility",
+  "lvo": true,
+  "text": "Weather: FOG - During the winter months of December to January, thick fog that reduces visibility to zero and lasting from early evening till the following afternoon is common. Landing: The Captain shall be the PF for flights into ATQ.",
+  "ref": "Airport Briefing ATQ/VIAR Sri Guru Ram Das Ji International, AB VIAR 20260901, Page 7-7 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 17192,
+  "note": "Header category: CAT III. Same page refers to a B787 OMB NPD (B787 station?)."
+ },
+ {
+  "phase": "station",
+  "topic": "LKO VILK - winter fog; wet and slippery runway",
+  "lvo": false,
+  "text": "Weather: Winter from October till February with the average temperature revolving around 5-11°C. Fog is common. Due monsoonal weather, crew to observe stabilization criteria and be prepared for landing on wet and slippery runway conditions. Possibility of windshear on approach and landing.",
+  "ref": "Airport Briefing LKO/VILK Chaudhary Charan Singh International, AB VILK 20260301, Page 7-11 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 17401,
+  "note": "Header category: CAT II."
+ },
+ {
+  "phase": "station",
+  "topic": "HYD VOHS - fog (rare)",
+  "lvo": true,
+  "text": "Weather: Rare occurrences of fog have been reported from December to February.",
+  "ref": "Airport Briefing HYD/VOHS Rajiv Gandhi International, AB VOHS 20250601, Page 7-22 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 17935,
+  "note": "Header category: CAT II. AB date stamp is 20250601."
+ },
+ {
+  "phase": "station",
+  "topic": "MAA VOMM - fog; no autoland; loss of glide path ILS 25",
+  "lvo": true,
+  "text": "Weather: Early morning fog can be expected from Oct to Feb. Autoland: Autoland is not permitted on ALL RWYS. Report of loss of glide path signal: Other operators have reported sudden loss of glide path signal from 200 feet AGL down to touchdown during approach on ILS 25. Remain vigilant and include the possibility of this occurrence and intended actions in the approach briefing.",
+  "ref": "Airport Briefing MAA/VOMM Chennai International, AB VOMM 20260601, Page 7-24 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 18016,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "TRV VOTV - occasional fog",
+  "lvo": true,
+  "text": "Weather: Occasional fog may occur during Dec - Apr.",
+  "ref": "Airport Briefing TRV/VOTV Thiruvananthapuram International, AB VOTV 20260601, Page 7-29 (compilation footer 01 NOV 2026)",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 18283,
+  "note": "Header category: CAT I."
+ },
+ {
+  "phase": "station",
+  "topic": "Briefing header approach category by station (CAT II / CAT III stations)",
+  "lvo": true,
+  "text": "Category label printed in each airport briefing title line - CAT III: DEL, MEL, PER, VIE, BER, LGW ('B787 CAT III'), NRT, CTS, HND, ICN, HKG, ATQ. CAT II: SIN, DMK, BKK, HAN, SYD, CGO, WUH, HAK, XIY, KMG, HGH, NKG, TAO, HRB, KWE, ATH, TPE, KIX, MFM, LKO, HYD. Cold-weather stations labelled CAT I: TSN, CSX, KHN, TNA, NGB, SHE, CJU.",
+  "ref": "Airport Briefing title lines (each 'AB <ICAO> <date>' section header), Combined Airport Briefing compilation 01 NOV 2026",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 6222,
+  "note": "The briefing text read does not define what the header category means (presumably the lowest approach category approved for Scoot at that station) or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Verify against OM-A CAT II/III approved airports list."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altimeter corrections - who is responsible",
+  "lvo": false,
+  "text": "4 ALTIMETER CORRECTIONS NOTE: This chapter deals with altimeter corrections for pressure, temperature and, where appropriate, wind and terrain effects. The pilot is responsible for these corrections except when under radar vectoring. In that case, the radar controller issues clearances such that the prescribed obstacle clearance will exist at all times, taking the cold temperature correction into account.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4 NOTE, p.270 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 94957
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature - pilot, operator and State responsibility",
+  "lvo": false,
+  "text": "4.1.1 Pilot's responsibility: The pilot-in-command is responsible for the safety of the operation and the safety of the aeroplane and of all persons on board during flight time (Annex 6, 4.5.1). This includes responsibility for obstacle clearance, except when an IFR flight is being vectored. 4.1.2 Operator's responsibility: The operator is responsible for establishing minimum flight altitudes, which may not be less than those established by States that are flown over (Annex 6, 4.2.6), and for specifying a method for determining these minimum altitudes. 4.1.3 State's responsibility: States should publish in AIP Section GEN 3.3.5 'The criteria used to determine minimum flight altitudes'. If nothing is published, it should be assumed that no corrections have been applied by the State.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.1.1-4.1.3, p.270 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 94964
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature - ATC cleared altitude unacceptable",
+  "lvo": false,
+  "text": "4.1.4 Air traffic control (ATC): If an aircraft is cleared by ATC to an altitude which the pilot-in-command finds unacceptable due to low temperature, then the pilot-in-command should request a higher altitude. If such a request is not received, ATC will consider that the clearance has been accepted and will be complied with.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.1.4, p.270 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 94990
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Altimeter corrections outside controlled airspace",
+  "lvo": false,
+  "text": "4.1.5.1 For IFR flights outside controlled airspace, including flights operating below the lower limit of controlled airspace, the determination of the lowest usable flight level is the responsibility of the pilot-in-command. Current or forecast QNH and temperature values should be taken into account. 4.1.5.2 It is possible that altimeter corrections below controlled airspace may accumulate to the point where the aircraft's position may impinge on a flight level or assigned altitude in controlled airspace. The pilot-in-command must then obtain clearance from the appropriate control agency.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.1.5, pp.270-271 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 94997
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Pressure correction",
+  "lvo": false,
+  "text": "4.2.1 Flight levels: When flying at levels with the altimeter set to 1013.2 hPa, the minimum safe altitude must be corrected for deviations in pressure when the pressure is lower than the standard atmosphere (1013 hPa). An appropriate correction is 10 m (30 ft) per hPa below 1013 hPa. Alternatively, the correction can be obtained from standard correction graphs or tables supplied by the operator. 4.2.2 QNH/QFE: When using the QNH or QFE altimeter setting (giving altitude or height above QFE datum respectively), a pressure correction is not required.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.2, p.271 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95036
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature correction - requirement and 4% rule",
+  "lvo": false,
+  "text": "4.3.1 Requirement for temperature correction: The calculated minimum safe altitudes/heights must be adjusted when the ambient temperature on the surface is much lower than that predicted by the standard atmosphere. In such conditions, an approximate correction is 4 per cent height increase for every 10°C below standard temperature as measured at the altimeter setting source. This is safe for all altimeter setting source altitudes for temperatures above -15°C.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4.3.1, p.271 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95052
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Cold temperature correction - tabulated, accurate and small corrections",
+  "lvo": false,
+  "text": "4.3.2 Tabulated corrections: For colder temperatures, a more accurate correction should be obtained from Tables 2-4-1 a) and 2-4-1 b). These tables are calculated for a sea level aerodrome. They are therefore conservative when applied at higher aerodromes. 4.3.4 Accurate corrections: when a more accurate temperature correction is required, it may be obtained from Equation 24 of the ESDU publication, Performance, Volume 2, Item Number 7702 (assumes an off-standard atmosphere). 4.3.6 Small corrections: For practical operational use, it is appropriate to apply a temperature correction when the value of the correction exceeds 20 per cent of the associated minimum obstacle clearance (MOC).",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.3.2-4.3.6, p.271 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95067,
+  "note": "Paras 4.3.3 and 4.3.5 are not legible in the two-column extract (only formula fragments)."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ICAO cold temperature correction table (feet)",
+  "lvo": false,
+  "text": "Table 2-4-1 b). Values to be added by the pilot to minimum promulgated heights/altitudes (ft). Aerodrome temperature (°C) vs height above the elevation of the altimeter setting source (feet) 200 / 300 / 400 / 500 / 600 / 700 / 800 / 900 / 1000 / 1500 / 2000 / 3000 / 4000 / 5000: 0°C: 20 20 30 30 40 40 50 50 60 90 120 170 230 280. -10°C: 20 30 40 50 60 70 80 90 100 150 200 290 390 490. -20°C: 30 50 60 70 90 100 120 130 140 210 280 420 570 710. -30°C: 40 60 80 100 120 140 150 170 190 280 380 570 760 950. -40°C: 50 80 100 120 150 170 190 220 240 360 480 720 970 1210. -50°C: 60 90 120 150 180 210 240 270 300 450 590 890 1190 1500.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, Table 2-4-1 b), p.271 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95122,
+  "note": "Rows read cleanly; the same values appear again as EASA GM8 CAT.OP.MPA.110 Table 20. Scoot's own method/table (FCOM / OM-A) takes precedence - not in my assigned text."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "ICAO cold temperature correction table (metres)",
+  "lvo": false,
+  "text": "Table 2-4-1 a). Values to be added by the pilot to minimum promulgated heights/altitudes (m). Aerodrome temperature (°C) vs height above the elevation of the altimeter setting source (metres) 60 / 90 / 120 / 150 / 180 / 210 / 240 / 270 / 300 / 450 / 600 / 900 / 1200 / 1500: 0°C: 5 5 10 10 10 15 15 15 20 25 35 50 70 85. -10°C: 10 10 15 15 25 20 25 30 30 45 60 90 120 150. -20°C: 10 15 20 25 25 30 35 40 45 65 85 130 170 215. -30°C: 15 20 25 30 35 40 45 55 60 85 115 170 230 285. -40°C: 15 25 30 40 45 50 60 65 75 110 145 220 290 365. -50°C: 20 30 40 45 55 65 75 80 90 135 180 270 360 450.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, Table 2-4-1 a), pp.271-272 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95105,
+  "note": "The -10°C row reads '15 15 25 20' at 120/150/180/210 m exactly as extracted (possible source or extraction error at 180 m): verify against PDF."
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "Mountainous areas margin and wind altimeter error",
+  "lvo": false,
+  "text": "4.4 Mountainous areas - en-route: where no State information is available, the margins in Tables 2-4-2 and 2-4-3 may be used when: a. the selected cruising altitude or flight level or one engine inoperative stabilizing altitude is at or close to the calculated minimum safe altitude; and b. the flight is within 19 km (10 NM) of terrain having a maximum elevation exceeding 900 m (3000 ft). Table 2-4-2/3 Margin in mountainous areas: terrain variation between 3000 ft and 5000 ft (900 m and 1500 m) - MOC 1476 ft (450 m); greater than 5000 ft (1500 m) - MOC 1969 ft (600 m). Table 2-4-4/5 Altimeter error due to wind speed: 20 kt - 53 ft (17 m); 40 kt - 201 ft (62 m); 60 kt - 455 ft (139 m); 80 kt - 812 ft (247 m). 4.5.2 Corrections for wind speed should be applied in addition to the standard corrections for pressure and temperature, and ATC should be advised.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, paras 4.4-4.5 and Tables 2-4-2 to 2-4-5, pp.271-272 (22 MAY 20)",
+  "file": "Jeppesen text manual.txt",
+  "line": 95054
+ },
+ {
+  "phase": "descent_prep",
+  "topic": "EASA low temperature correction to DA/H",
+  "lvo": false,
+  "text": "GM8 CAT.OP.MPA.110 Aerodrome operating minimums - LOW TEMPERATURE CORRECTION: a. An operator may determine the aerodrome temperature below which a correction should be applied to the DA/H. b. Table 20 may be used to determine the correction that should be applied. c. The calculations in the table are for a sea-level aerodrome; they are therefore conservative when applied at higher-level aerodromes. d. Guidance on accurate corrections for specific conditions (if required) is available in PANS-OPS, Volume I (ICAO Doc 8168) Section 1 Chapter 4. Table 20 (Temperature corrections to be applied to barometric DH/MDH) has the same values as ICAO Table 2-4-1 b).",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, GM8 CAT.OP.MPA.110 and Table 20, approx. p.833 (3 FEB 23)",
+  "file": "Jeppesen text manual.txt",
+  "line": 107895,
+  "note": "EASA rule text, not Scoot/CAAS policy. Exact page number not captured (p.832 header precedes it)."
+ },
+ {
+  "phase": "planning",
+  "topic": "GRF - general and implementation",
+  "lvo": false,
+  "text": "New ICAO procedures for assessing and reporting runway surface conditions, commonly known as the Global Reporting Format (GRF), aim at harmonising internationally the methodology for assessing runway conditions, the reporting channels and the operational use for determining the required take-off and landing distances. Current runway conditions will be disseminated as a Runway Condition Report (RCR) via ATIS and radiotelephony as well as by means of SNOWTAM, if applicable. NOTE: The ICAO implementation date is 4th November 21; EASA and Canada applicability date is 12th August 21; Iceland 1st of October 21.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, p.301 (Eff 12 Aug, 30 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77550
+ },
+ {
+  "phase": "planning",
+  "topic": "GRF - RCAM, RWYCC, RCR terms and RCR content",
+  "lvo": false,
+  "text": "The GRF methodology implies: new terms and definitions - runway condition assessment matrix (RCAM), runway condition code (RWYCC), runway condition report (RCR). For the RCR, the following elements will be transmitted: runway condition code (RWYCC), type of runway contamination, depth, and coverage, for each third of the runway, in the order from the threshold having the lower runway designation number. A new definition of SNOWTAM, which now also includes hazards due to (standing > 3 mm) water on the movement areas (a SNOWTAM may be published not only in the winter season). Determination of the runway condition by means of the RWYCC, which is derived from the RCAM, including the downgrading and upgrading criteria. The maximum validity of a SNOWTAM was changed to 8 hours; after these 8 hours a new SNOWTAM shall be issued until a message describing the surface condition as WET or DRY can be issued.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, Description of Procedures, p.301 (Eff 12 Aug, 30 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77582
+ },
+ {
+  "phase": "landing",
+  "topic": "GRF - procedural steps and pilot AIREP",
+  "lvo": false,
+  "text": "Description of the procedural steps: a. The aerodrome operator shall assess the runway condition for each third of the runway and create an RCR (RWYCC plus depth, type and coverage of contamination). b. The RCR will be transmitted to the local ATS provider; ATS shall disseminate the information via ATIS, D-ATIS or radiotelephony, as appropriate; SNOWTAM will be disseminated on the basis of this information. c. Aircraft operators will use the information received for aircraft performance calculations and to determine the required take-off and landing distances. Whenever the runway condition encountered is not as good as currently reported, the pilot shall inform ATS by transmitting an air-report (AIREP). d. ATS shall forward AIREPs received to the aerodrome operator who will then reassess the runway condition and initiate a downgrade of the RWYCC, if necessary.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, Description of the procedural steps, p.301 (Eff 12 Aug, 30 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77554
+ },
+ {
+  "phase": "landing",
+  "topic": "Runway Condition Assessment Matrix (RCAM) - RWYCC 6 to 0",
+  "lvo": false,
+  "text": "RCAM (RWYCC / runway surface description / downgrade assessment: aircraft deceleration or directional control observation / special air-report of braking action): 6 - DRY. 5 - FROST; WET (surface covered by any visible dampness or water up to and including 3 mm depth); up to and including 3 mm depth: SLUSH, DRY SNOW, WET SNOW / braking deceleration is normal for the wheel braking effort applied and directional control is normal / GOOD. 4 - -15°C and lower outside air temperature: COMPACTED SNOW / braking deceleration or directional control is between Good and Medium / GOOD TO MEDIUM. 3 - WET (\"slippery wet\" runway); DRY SNOW or WET SNOW (any depth) ON TOP OF COMPACTED SNOW; more than 3 mm depth: DRY SNOW, WET SNOW; higher than -15°C outside air temperature: COMPACTED SNOW / braking deceleration is noticeably reduced for the wheel braking effort applied or directional control is noticeably reduced / MEDIUM. 2 - more than 3 mm depth of water or slush: STANDING WATER, SLUSH / between Medium and Poor / MEDIUM TO POOR. 1 - ICE / braking deceleration is significantly reduced or directional control is significantly reduced / POOR. 0 - WET ICE; WATER ON TOP OF COMPACTED SNOW; DRY SNOW or WET SNOW ON TOP OF ICE / braking deceleration is minimal to non-existent or directional control is uncertain / LESS THAN POOR. NOTE: States that follow EASA Regulations additionally use SPECIALLY PREPARED WINTER RUNWAY for runway condition code 4 and the descriptor WET for runway condition code 3 is replaced by SLIPPERY WET.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, RCAM table and NOTE, pp.301-302 (Eff 12 Aug, 30 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77603,
+  "note": "Table reconstructed from a multi-column extract split across two pages: verify row boundaries against the PDF. For performance use the Airbus/Scoot RCAM in FCOM/QRH (not in my assigned text)."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM decode - validity and aeroplane performance items A-H",
+  "lvo": false,
+  "text": "SNOWTAM validity: maximum validity reduced from 24 hours to 8 hours; if not replaced within this period it is invalidated automatically. Items (letters are for reference only and are not included in the message; when reporting on more than one runway, Items B to H are repeated for each runway): Item A - 4-letter ICAO location indicator. Item B - date and time of the assessment (8-figure group: month, day, hours and minutes UTC). Item C - the lower runway designator number. Item D - RWYCC, one digit (0 to 6) for each runway third, separated by oblique strokes. Item E - extent of runway contamination in percent for each runway third (only provided when RWYCC is other than 6 and the condition description is other than DRY; 'NR' = not reported). Item F - depth of loose contaminant in millimetres for each runway third (only for standing water, slush, wet or dry snow; 3 mm (4 mm for standing water) is the reported value if the assessed value is 3 mm (4 mm for standing water) or less). Item G - condition description for each runway third (COMPACTED SNOW, DRY SNOW, DRY SNOW ON TOP OF COMPACTED SNOW, DRY SNOW ON TOP OF ICE, FROST, ICE, SLIPPERY WET, SLUSH, SPECIALLY PREPARED WINTER RUNWAY, STANDING WATER, WATER ON TOP OF COMPACTED SNOW, WET, WET ICE, WET SNOW, WET SNOW ON TOP OF COMPACTED SNOW, WET SNOW ON TOP OF ICE, DRY). Item H - width of runway in metres to which the RWYCC apply, if less than the published runway width.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, SNOWTAM, pp.302-303 (Eff 12 Aug, 16/30 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77683,
+  "note": "Item F wording 'NOTE 2: mm (4mm ...)' is truncated in the extract (leading '3' missing); reconstructed - verify."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM decode - situational awareness items I-T",
+  "lvo": false,
+  "text": "Item I - reduced runway length in metres (\"RWY nn REDUCED TO nnnn.\"). Item J - drifting snow on the runway (\"RWY nn DRIFTING SNOW.\"). Item K - loose sand on the runway (\"RWY nn LOOSE SAND.\"). Item L - chemical treatment on the runway (\"RWY nn CHEMICALLY TREATED.\"). Item M - snow banks on the runway, with distance in metres left, right or both from the centerline (\"RWY nn SNOW BANK Lnn FM CL.\" / Rnn / LRnn). Item N - snow banks on a taxiway (\"TWY nn SNOW BANK.\"). Item O - snow banks adjacent to the runway that penetrate the height profile in the aerodrome snow plan (\"RWY nn ADJ SNOW BANKS.\"). Item P - taxiway conditions reported as poor (\"TWY nn POOR.\" or \"ALL TWYS POOR.\"). Item R - apron conditions reported as poor (\"APRON nnn POOR.\" or \"ALL APRONS POOR.\"). Item S - measured friction coefficient (States that follow EASA Regulations do not report it; 'NR' is inserted). Item T - plain language remarks.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, SNOWTAM Items I-T, p.303 (Eff 12 Aug, 16 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77774,
+  "note": "Tables and Codes p.45 assigns Item N to snow banks adjacent to the runway and Item O to snow banks on the taxiway (reverse order) - see CONFLICT item."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM decode - worked example",
+  "lvo": false,
+  "text": "Example 2: (SNOWTAM 0150 EADD 02170055 09L 5/5/5 100/100/100 NR/NR/03 WET/WET/WET SNOW; 02170135 09R 5/2/2 100/50/75 NR/06/06 WET/SLUSH/SLUSH). Read as: aerodrome EADD; assessment 17 Feb 0055 UTC, RWY 09L, RWYCC 5/5/5 per third, coverage 100/100/100 %, depth not reported/not reported/03 mm, condition WET/WET/WET SNOW; assessment 17 Feb 0135 UTC, RWY 09R, RWYCC 5/2/2, coverage 100/50/75 %, depth NR/06/06 mm, WET/SLUSH/SLUSH. Example 3 adds situational awareness text: RWY 09L SNOWBANK R20 FM CL. RWY 09R ADJ SNOWBANKS. TWY B POOR. APRON NORTH POOR.",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, Global Reporting Format (GRF) for Runway Surface Conditions, Examples 1-4, pp.303-304 (Eff 12 Aug, 16 JUL 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 77754,
+  "note": "The plain-language reading is my field-by-field application of Items A-H to the printed example string; the printed examples themselves are quoted exactly."
+ },
+ {
+  "phase": "planning",
+  "topic": "SNOWTAM - completion instructions (Tables and Codes)",
+  "lvo": false,
+  "text": "Instructions for the completion of the SNOWTAM format - General: c. Metric units shall be used and the unit of measurement not reported. d. The maximum validity of a SNOWTAM is 8 hours; new SNOWTAM shall be issued whenever a new runway condition report is received. e. A SNOWTAM cancels the previous SNOWTAM. f. Abbreviated heading 'TTAAiiii CCCC MMYYGGgg (BBB)': TT = SW; AA = geographical designator; iiii = serial number; CCCC = location indicator; MMYYGGgg = date/time of observation; (BBB) optional, COR = correction (example: SWLS0149 LSZH 11070620). i. Mandatory information: aerodrome location indicator; date and time of assessment; lower runway designator number; runway condition code for each third of runway; condition description for each third of runway (when RWYCC is reported 1-5). Item E percent coverage: insert 25, 50, 75 or 100. Item F depth: standing water - values reported 04, then assessed value (significant changes 3 mm up to and including 15 mm); slush - 03, then assessed value (significant changes 3 mm up to and including 15 mm); wet snow - 03, then assessed value (significant change 5 mm); dry snow - 03, then assessed value (significant change 20 mm). Situational awareness elements end with a full stop; elements with no information are left out completely.",
+  "ref": "Jeppesen Airway Manual (text), Tables and Codes, SNOWTAM - Instructions for the completion of the SNOWTAM format, pp.44-45 (Eff 4 Nov, 29 OCT 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 84816,
+  "note": "Tables and Codes also contains 'SNOWTAM (OLD FORMAT)' pages 47-49 (not read)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Japan - SNOWTAM / RWYCC specifics (state-specific)",
+  "lvo": false,
+  "text": "JAPAN Meteorology - SNOW PLAN / SNOWTAM: RWYCC, percent coverage contaminant, depth of loose contaminant and condition description are given per runway third as seen from the lower designation number. Validity 8 hours from date and time of assessment. Japan RWYCC table: 6 - when percent coverage is 'NR' or '25' (DRY); 5 - WET, SLUSH / DRY SNOW / WET SNOW up to and including 3mm depth; 4* - COMPACTED SNOW (OAT minus 15°C and below) (*when OAT is not available, RWYCC '3' is replaced); 3 - DRY SNOW or WET SNOW more than 3mm depth, DRY/WET SNOW ON TOP OF COMPACTED SNOW, COMPACTED SNOW (OAT above minus 15°C); 2 - SLUSH (more than 3mm depth); 1 - ICE; 0 - WET ICE, WATER ON TOP OF COMPACTED SNOW, DRY/WET SNOW ON TOP OF ICE. Percent coverage codes: less than 10% = NR; 10-25% = 25; 26-50% = 50; 51-75% = 75; 76-100% = 100. Depth: up to and including 3mm = 03; more than 3mm = measured value in 2 digits. Remarks example: RWYCC RWY 01R DOWNGRADED. In Japan: wet runway is not reported except for wet condition associated with snow or ice; FROST, STANDING WATER, LOOSE SAND and CHEMICALLY TREATED are not reported; downgrading is considered but upgrading is not when assigning RWYCC; TWY and apron with friction coefficient less than 0.26 (or more than 3mm SLUSH covering over 25% of the surface) are notified by NOTAM as 'POOR' (validity 8 hours).",
+  "ref": "Jeppesen Airway Manual (text), Meteorology, JAPAN, pp.JAPAN-2 to JAPAN-5 (27 MAR 26 / 26 SEP 25)",
+  "file": "Jeppesen text manual.txt",
+  "line": 82427,
+  "note": "State-specific AIP-derived entry (relevant to NRT/HND/KIX/CTS). Table reconstructed from the extract: verify. The '6' row wording is as extracted and is ambiguous."
+ },
+ {
+  "phase": "planning",
+  "topic": "Jeppesen charted take-off minimums and LVP",
+  "lvo": true,
+  "text": "TAKE-OFF MINIMUMS: Low visibility take-off operations below a visibility of 800m require that the operator verifies that Low Visibility Procedures (LVP) or equivalent procedures have been established and are in force. Jeppesen charts the lowest possible take-off minimums (including LVTO) because the LVP information is not always published in the AIP. Only if there is a clear statement within the AIP that LVP are not available for the specific airport, the take-off minimum will be charted as RVR 550m VIS 800m (or higher State value). Jeppesen charted minimums are not below any State-provided minimums.",
+  "ref": "Jeppesen Airway Manual (text), Introduction, chart legend - aerodrome operating minimums, 2. TAKE-OFF MINIMUMS, p.171 (25 AUG 17)",
+  "file": "Jeppesen text manual.txt",
+  "line": 7682,
+  "note": "Jeppesen charting convention; company minima are in OM-A (not in my assigned text)."
+ },
+ {
+  "phase": "planning",
+  "topic": "Jeppesen AOM notes - LVP in force, approvals, RVR vs CMV",
+  "lvo": true,
+  "text": "AERODROME OPERATING MINIMUMS - JEPPESEN: NOTE 8: Jeppesen charts will provide the lowest possible minimums for the airport. Pilots are reminded that for all take-off minimums below RVR 550m/VIS 800m low visibility procedures might be required, and that for take-offs in RVR below 400m a specific approval might be required. NOTE 9: The minimums are charted as RVR unless a State provides VIS or CMV values. Depending on the available lighting an ATC reported visibility can be converted into a CMV to compare it against a charted RVR/CMV. Whenever a VIS value is charted in the minimums box, an ATC reported visibility must not be converted. NOTE 10: It is the operator/pilot responsibility to verify that low visibility procedures (LVP) are in force if they are required. Some States do not use the term 'low visibility procedures' or they do not publish the procedures within the AIP. If CAT II/III operations are in progress, then low visibility procedures are in force.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - Jeppesen, Notes 8-10, p.810 (7 FEB 25)",
+  "file": "Jeppesen text manual.txt",
+  "line": 106472
+ },
+ {
+  "phase": "policy",
+  "topic": "EASA definitions - LVP and LVTO",
+  "lvo": true,
+  "text": "Low-visibility procedures (LVP) - means procedures applied by an aerodrome for the purpose of ensuring safety during low-visibility operations. NOTE: LVP can be very simple (like simply state that only one operation at the airport is allowed) or can be more complex. Low-visibility take-off (LVTO) - means a take-off with an RVR less than 550m. Only LVTO operations in an RVR of less than 400m require a specific approval. According AMC2 SPA.LVO.105(c)(b)(7)(ii) LVP are required for LVTOs with RVR less than 400m.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, definitions, p.832 (3 FEB 23)",
+  "file": "Jeppesen text manual.txt",
+  "line": 107800,
+  "note": "EASA definitions (general reference); Scoot operates under CAAS - see OM-A for company definitions."
+ },
+ {
+  "phase": "approach",
+  "topic": "EASA - CMV not to be used for take-off or for continuing an approach in LVOs",
+  "lvo": true,
+  "text": "CONVERSION OF VISIBILITY TO CMV - AEROPLANES: a. If the reported RVR is not available, a CMV may be substituted for the RVR, except: 1. to satisfy the take-off minimums; or 2. for the purpose of continuation of an approach in LVOs.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Aerodrome Operating Minimums - EASA Air Operations, Conversion of visibility to CMV, approx. p.833 (3 FEB 23)",
+  "file": "Jeppesen text manual.txt",
+  "line": 107924,
+  "note": "EASA rule text; exact page not captured."
+ },
+ {
+  "phase": "taxi",
+  "topic": "Stop bars and runway guard lights (chart legend)",
+  "lvo": true,
+  "text": "STOP BARS - Characteristics: Stop bars consist of lights spaced at intervals across the taxiway, showing red in the intended direction of approach to the intersection or runway-holding position. Stop bars installed at a runway-holding position will be unidirectional, showing red in the direction of approach to the runway. RUNWAY GUARD LIGHTS - Application: Runway guard lights, configuration A, are located at each taxiway/runway intersection associated with a runway intended for use in: RVR conditions less than 550m where a stop bar is not installed; and RVR conditions between 550m and 1200m where traffic density is medium or low.",
+  "ref": "Jeppesen Airway Manual (text), Introduction, chart legend - airport lighting (Stop bars / Runway guard lights), p.165 (30 DEC 05)",
+  "file": "Jeppesen text manual.txt",
+  "line": 7436
+ },
+ {
+  "phase": "policy",
+  "topic": "Definitions - LVP and runway-holding position (ILS critical/sensitive area)",
+  "lvo": true,
+  "text": "LOW VISIBILITY PROCEDURES - Procedures applied at an aerodrome for protecting aircraft operations during conditions of reduced visibility or low cloud. RUNWAY-HOLDING POSITION - A designated position intended to protect a runway, an obstacle limitation surface, or an ILS critical/sensitive area [definition continues in the source]. Precision Approach Runway, CAT I - an instrument runway served by a precision approach procedure and visual aids intended for operations with a decision height not lower than 60m (200 ft) and either a visibility not less than 800m, or a RVR not less than 550m.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, AUSTRALIA - definitions, pp.AU-6 to AU-7 (14 MAR 25)",
+  "file": "Jeppesen text manual.txt",
+  "line": 110369,
+  "note": "These definitions were found in the Australia state pages (state-specific placement; the wording follows ICAO). The runway-holding position definition is cut at the page break in the extract."
+ },
+ {
+  "phase": "approach",
+  "topic": "Germany - LVP definitions and thresholds (state-specific, BER)",
+  "lvo": true,
+  "text": "GERMANY Rules and Procedures - LOW VISIBILITY PROCEDURES (DFS airports incl. Berlin Brandenburg): Low Visibility Operations (LVO): arrival and take-off operations at an RVR below 550m and/or a decision height below 200ft or taxi movements in RVRs below 550m. Guided Take-off (not provided by DAS): a take-off in which the take-off run is not solely controlled with the aid of external visual references, but also with the aid of instrument references (e.g. ILS localizer); applied at RVRs less than 125m but not less than 75m. Low Visibility Take-off (LVTO): a take-off with a RVR below 550m. NOTE: to ensure stable operations, the low visibility procedures will be applied at an RVR of 600m or less. Provision of the LVP: RVR less or equal 1000m (or higher, if locally agreed) and/or ceiling less or equal 300ft: secondary power supply for visual and non-visual landing aids switched on (rapid switchover) as far as locally required; the respective sensitive and critical area of the relevant CAT level is clear of vehicles, persons and mobile technical equipment. Low Visibility Operations, RVR less or equal 600m and/or ceiling less than 200ft: visual approach slope indicator system switched off; EFAS switched off; runway centerline lighting switched on; red side row barrettes switched on; taxiway centerline lighting switched on (if available). If visual conditions cause missed approaches before the specified values are reached, or if ATC deems it necessary, LVO may also be initiated in weather conditions above the specified values.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, GERMANY - Rules and Procedures, Low Visibility Procedures, pp.GERMANY-1 to GERMANY-2 (11 SEP 26)",
+  "file": "Jeppesen text manual.txt",
+  "line": 134387,
+  "note": "State-specific AIP entry. The list under 'RVR <= 600m' may continue beyond the lines read."
+ },
+ {
+  "phase": "approach",
+  "topic": "Germany - ATIS promulgation of LVP (state-specific, BER)",
+  "lvo": true,
+  "text": "Promulgation of Low Visibility Procedures through the ATIS - LVP are only available if announced via ATIS or radiotelephony: a. \"LOW VISIBILITY PROCEDURES IN OPERATION, CAT II AND III AVAILABLE\" (NOTE: in this case, LVTO procedures will be available without special announcement). b. \"LOW VISIBILITY TAKE-OFF PROCEDURES RUNWAY (number) IN OPERATION\" (broadcast for a CAT I runway which has been approved for LVTO, or a CAT II/III runway in the case of ILS failure or downgrading; procedures provided at an RVR of less or equal 1000m, ATIS broadcast at an RVR of less or equal 600m; guided take-off procedures not available in these cases). c. \"LOW VISIBILITY PROCEDURES IN OPERATION, CAT III AND GUIDED TAKE-OFF AVAILABLE FOR RWY (number)\" (GUIDED TAKE-OFF AVAILABLE only broadcast when all RVR values are available, the RVR for at least one measuring site is 125m, 100m or 75m, no RVR value is below 75m, and there are no relevant equipment failures / downgrading of the ILS facility; no special clearance will be issued). d. \"LOW VISIBILITY PROCEDURES IN OPERATION, CAT III AVAILABLE FOR RWY (number), CAT I AVAILABLE FOR RWY (number)\".",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, GERMANY - Rules and Procedures, Promulgation of LVP through the ATIS, p.GERMANY-2 (11 SEP 26)",
+  "file": "Jeppesen text manual.txt",
+  "line": 134434,
+  "note": "State-specific AIP entry."
+ },
+ {
+  "phase": "takeoff",
+  "topic": "India - LVTO / LVP rules and take-off RVR table (state-specific)",
+  "lvo": true,
+  "text": "INDIA Rules and Procedures: Low Visibility Take-off Operations (LVTO): flight operations referring to a take-off on a runway where the RVR is less than 400m. Low Visibility Procedures (LVP): specific procedures applied at an aerodrome for the purpose of ensuring safe operations during CAT II and III approaches and/or low visibility take-offs. An operator shall verify that LVP have been established and will be enforced at those airports where LVP are to be conducted. An operator shall not conduct take-off with less than Standard CAT I conditions of RVR 550m/VIS 800m, unless low visibility procedures are enforced. LVTO Authorization: use of take-off minimums less than 400m (LVTO) requires authorization by DGCA; operators may be authorized to LVTO minimum of up to 75m; foreign operators authorized by their State for LVTO shall submit requisite documents to DGCA for approval of LVTO at Indian airports. Table 7 RVR/VIS for Take-off (Commercial Transport Aircraft): adequate visual reference (day only) - 500m; runway edge lights or runway centerline markings - 400m; runway edge lights and runway centerline markings - 300m; runway edge lights and runway centerline lights - 200m. NOTE 4: the required RVR must be achieved for all relevant RVR reporting points (touchdown, mid-point and stop-end/roll-out); the governing RVR shall be the lowest of the reported RVRs.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, INDIA - Rules and Procedures, Take-off minimums / LVTO / LVP, p.INDIA-6 (25 OCT 24)",
+  "file": "Jeppesen text manual.txt",
+  "line": 138016,
+  "note": "State-specific AIP entry. Table 7 footnotes 1-3 and any rows below 200m were not read; table may continue."
+ },
+ {
+  "phase": "policy",
+  "topic": "China - CAT II/III operations require CAAC approval (state-specific)",
+  "lvo": true,
+  "text": "CHINA, P.R. OF Rules and Procedures - ILS CAT II/III OPERATIONS: Air operators shall make an application to Civil Aviation Administration of China (CAAC) for approval for CAT II/III operations minimums at the aerodromes providing ILS CAT II/III operations before the execution of such operations. The application should include: name of operator; aircraft type; copy of document of the aircraft type approved by the Civil Aviation Authority of the home country to carry out ILS CAT II/III operations.",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, CHINA, P.R. OF - Rules and Procedures, ILS CAT II/III Operations, first page of the China section (page label not captured)",
+  "file": "Jeppesen text manual.txt",
+  "line": 132733,
+  "note": "State-specific AIP entry."
+ },
+ {
+  "phase": "other",
+  "topic": "Jeppesen search result - LVP / ILS critical-sensitive area protection is state-specific",
+  "lvo": true,
+  "text": "No section of general (ICAO-wide) applicability on low visibility procedures, ILS critical/sensitive area protection or CAT II/III holding point rules was found in the Jeppesen text beyond the definitions, chart-legend lighting notes and AOM notes itemised here. The detailed material is in state Rules and Procedures pages: Germany (GERMANY-1/2), India (INDIA-5/6), Iran (IRAN-1, LVP when RVR less than 800m or ceiling less than 200ft), Turkey (LVTO, near line 147286), Canada ('ILS critical and sensitive area protection' table by ceiling/visibility, near line 210028), USA (AIM ILS critical area, near line 58684), Australia (phraseology 'ILS CRITICAL AREA NOT PROTECTED' when a pilot advises an autoland, near line 122953), Hong Kong and Japan (CAT II/III minimums, near lines 136670 and 140536).",
+  "ref": "Jeppesen Airway Manual (text), Air Traffic Control, state Rules and Procedures pages (various)",
+  "file": "Jeppesen text manual.txt",
+  "line": 134387,
+  "note": "Summary of search coverage, not a quotation. No entries on LVP/cold temperature were found by keyword in the Indonesia or Korea state pages."
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "FSI 2026-42 para 2.4.5 and the table of contents place LOUT / 'Fluids Tested for Anti-Icing Performance and Aerodynamic Acceptance' in Tables 58 (Type I), 59 (Type II), 60 (Type III) and 61 (Type IV); para 3.2.14 (2) refers to 'Tables 55 to 58' for the same information (Tables 55-56 are allowance times and 57 is snowfall intensity). Treat 58-61 as correct; 3.2.14 (2) looks like an un-updated table reference.",
+  "ref": "FSI(OPS)-2026-42 para 2.4.5 (Page 6 of 9) vs para 3.2.14 (2) (Page 9 of 9) vs TOC-3",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 377
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "FSI 2026-42 para 2.4.4 NOTE says that when visibility is reduced by snow together with other obscurations (fog, haze, smoke) the Snowfall Intensities table 'does not need to be used' because it may needlessly overestimate intensity. The note printed under Table 57 in the same FSI says the METAR-reported intensity may underestimate, and that 'Use of the visibility table in all snow conditions with or without obscurations is recommended.' Para 2.4.4 (1)(a) also requires the more restrictive of METAR rate and Table 57.",
+  "ref": "FSI(OPS)-2026-42 para 2.4.4 (Page 5 of 9) vs Supplemental Guidance Table 57 notes (section Page -3)",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 196
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "FSI 2026-42 para 3.1 states take-off is NOT allowed in ice pellets, hail, heavy snow, freezing rain etc., while the table section includes Allowance Times tables (53-56) for ice pellets / small hail. In the full FSI the allowance tables 54, 55 and 56 are overprinted 'WARNING: NOT FOR USE FOR A320 / B787', which resolves it: allowance times are not available to the A320. The 9-page instruction never mentions allowance times.",
+  "ref": "FSI(OPS)-2026-42 para 3.1 (Page 7 of 9) vs Allowance Times Tables 53-56",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 279
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "KWE (Guiyang) de-icing fluids: Airport Briefing AB ZUGY 20261101 shows 'Type I TBA / Type 2 TBA', whereas FSI 2026-42 Appendix A (20 Nov 2026) lists KWE Type I Aviation Xi'an High-Tech KHF-1 and Type II CleanWing II. KMG (Kunming): Airport Briefing lists Type I FCY-1A and Type 2 FCY-2 only; Appendix A adds Type IV Newave FCY-9311. The FSI is the later document; actual fluid is advised by station engineers (FSI para 2.1.3).",
+  "ref": "Airport Briefing AB ZUGY 20261101 Page 4-74 and AB ZPPP 20261101 Page 4-35 vs FSI(OPS)-2026-42 Appendix A",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13273
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "CAT IIIB minima: station briefings for VIE, BER and LGW state DH 20FT / RVR 100m, which matches the B787 value in OM-D 4.9.2 (B787: AH 200ft, DH 20ft / RVR 100m), whereas OM-D 4.9.2 gives the A320 CAT IIIB training minima as DH 25ft / RVR 100m. The VIE and BER briefings do not state fleet applicability (LGW header says B787). Do not apply DH 20 ft to the A320 without checking OM-A / FCOM 1A.",
+  "ref": "Airport Briefing AB LOWW 20261101 Page 5-7, AB EDDB 20260601 Page 5-14, AB EGKK 20260301 Page 5-18 vs OM-D 4.9.2 Page 4-17",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 13613
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": true,
+  "text": "LVTO threshold definitions differ between sources: EASA text in Jeppesen defines LVTO as RVR less than 550m (specific approval below 400m); India state pages define LVTO as RVR less than 400m; FSI 2026-30 permits take-off in Indonesia at not less than 400 m as 'lower-than-standard take-off minima' without using the term LVTO; OM-D trains take-off at RVR 150m. The company definition is in OM-A (not in my assigned text).",
+  "ref": "Jeppesen ATC p.832 (EASA) and INDIA-6 vs FSI(OPS)-2026-30 para 2.1 vs OM-D 4.9.2",
+  "file": "Jeppesen text manual.txt",
+  "line": 107806
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "SNOWTAM item letters: Jeppesen Meteorology p.303 gives Item N = snow banks on a taxiway and Item O = snow banks adjacent to the runway; Jeppesen Tables and Codes p.45 gives Item N = snow banks adjacent to the runway and Item O = snow banks on the taxiway. The letters are not transmitted in the message, so decode by the plain-language phrase (SNOWBANK / ADJ SNOWBANKS).",
+  "ref": "Jeppesen Meteorology GRF p.303 (16 JUL 21) vs Tables and Codes SNOWTAM p.45 (29 OCT 21)",
+  "file": "Jeppesen text manual.txt",
+  "line": 84940
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "Airport Briefing page-date stamps: every page footer shows the compilation date 01 NOV 2026, while each station section header carries its own AB date (e.g. AB ZYHB 20260301, AB VOHS 20250601). References in this file quote both; the AB date is the station briefing's issue date.",
+  "ref": "Combined Airport Briefing 20261101, section headers vs page footers",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 12749
+ },
+ {
+  "phase": "other",
+  "topic": "CONFLICT",
+  "lvo": false,
+  "text": "OM-D file name says 'Issue 8 Revision 1' but every page footer read in the assigned ranges shows 'Issue 8, Revision 00, 01 APR 2025'.",
+  "ref": "OM-D page footers (e.g. Pages 4-17, 8-21)",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4285
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FSI 2026-42 refers to: A320 FCOM PRO_NOR_SUP_Adverse Weather (flaps/slats retracted before fluid application); FCOM Vol.1A Supplementary Procedures_Supplementary Cold Weather Operations (Before Take-off Contamination Check); FAA Holdover Time Guidelines Winter 2026-2027; FAA-Approved Ground Deicing Program Issue 3 - General Information dated 08/11/26; IOCC guidance for diversion to an airport without SAE fluids.",
+  "ref": "FSI(OPS)-2026-42 paras 1.2, 1.4, 2.4.8, 2.4.9, 4.1",
+  "file": "chapters\\FSI\\FSI 2026-42 De-icing anti-icing fluids and holdover times (instruction + HOT table TOC).txt",
+  "line": 33
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "FSI 2026-30 refers to OM-A requirements for nominating a take-off alternate and to the Indonesian AIP / DGCA authorisation ('authorised operator's approved operating procedures'); FSI header shows 'Manual revision: OM-A'.",
+  "ref": "FSI(OPS)-2026-30 paras 1.1, 1.2, 2.4",
+  "file": "chapters\\FSI\\FSI 2026-30 Lower than standard take-off minima in Indonesia.txt",
+  "line": 48
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "FSI 2026-32 (OM-A 12.19.11) refers to FCOM 1A (A320) for the call-outs required for all autolands including CAT II/III landings.",
+  "ref": "FSI(OPS)-2026-32 para 2.7",
+  "file": "chapters\\FSI\\FSI 2026-32 Amendments in OM-A Issue 3 Revision 7.txt",
+  "line": 121
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FSI 2026-39R2 shall be read in conjunction with the Fleet FCOM 1A and FCTM on Go-Around, Rejected/Balked Landing procedures; refers to FCOM/FCTM procedures for the runway overrun awareness and alerting system.",
+  "ref": "FSI-2026-39R2 paras 2.4, 3.4 b",
+  "file": "chapters\\FSI\\FSI 2026-39R2 Safe landing criteria and rejected-balked landing decision making.txt",
+  "line": 76
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "FSM-2026-003 (Managing weather radar validity and operations, CP A320, 03 JUL 2026) was read in full: it contains nothing on cold weather, icing, contaminated runways, LVO, CAT II/III, RVR or autoland (it covers suspected radar anomalies, manual gain, MAP mode check, Tech Log/VR reporting). It refers to the Honeywell IntuVue RDR-4000 Pilot Guide (Comply365 folder '9. Technical Library').",
+  "ref": "FSM-2026-003 paras 1-3",
+  "file": "chapters\\FSI\\FSM 2026-003 Managing weather radar validity and operations.txt",
+  "line": 25
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "OM-D 4.9.2 NOTE refers to OM-A for the respective aircraft type take-off minima; OM-D 4.9.1 lists 'CAT II/III Approved Airports' and 'Flight Crew Qualification and Recency' as academic topics whose content is in OM-A (not in my assigned text). Training/check forms referenced: TRG-ST-3032, TRG-SC-3001.",
+  "ref": "OM-D 4.9.1, 4.9.2, 4.9.3, 4.9.5",
+  "file": "Operations Manual Vol D Issue 8 Revision 1.txt",
+  "line": 4277
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": true,
+  "text": "SEPM 2.15.7 refers to the SEPM section on Portable Oxygen Concentrator (POC) Devices; SEPM 2.15.6 refers to 'Supplementary Information - Guidance to Cabin Crew for Stowage of Lightweight PEDs in Seat Pockets'. The SEPM passages do not say how the flight crew notify the cabin that LVP is in force.",
+  "ref": "SEPM 2.15.5-2.15.7",
+  "file": "SEPM Issue 04 Rev 00 - 25 Aug 2025 - E-Copy - Compressed.txt",
+  "line": 9146
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Airport Briefing cross-references: 'FCOM Supplementary Procedures on Cold Weather operations' / Contaminated Runway (all cold stations); 'Refer HOT FSI' (KMG, KWE, VIE, CJU fluids tables); HAN Airport Chart 10-9 (localiser use after touchdown during autoland Rwy 11R); CTS Chart 10-9B (A1 holding point RWY 19R); ICN De/Anti-Icing Procedure Pilot Brief Sheet (online / Appendix 1, image-only in the extract); VIE Appendix 1; CAAS approved minima (VIE, BER, LGW).",
+  "ref": "Combined Airport Briefing 20261101, various stations",
+  "file": "Combined Airport Briefing 20261101.txt",
+  "line": 16254
+ },
+ {
+  "phase": "other",
+  "topic": "XREF",
+  "lvo": false,
+  "text": "Jeppesen cross-references: ICAO Annex 6 (4.2.6, 4.5.1), Annex 15 Appendix 1 (AIP GEN 3.3.5), PANS-OPS Doc 8168 Vol I Section 1 Chapter 4, ESDU Performance Vol 2 Item 7702, ICAO Doc 9365 (Manual of All Weather Operations), EASA AMC/GM SPA.LVO.100/105/110 and CAT.OP.MPA.110, Japan AIP AD 1.2 and AD 2.7.",
+  "ref": "Jeppesen ATC pp.270-271, 810, 832; Meteorology JAPAN pages",
+  "file": "Jeppesen text manual.txt",
+  "line": 95070
+ }
+]

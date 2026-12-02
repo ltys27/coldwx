@@ -1,0 +1,122 @@
+[
+ {
+  "q": "You were anti-iced 25 minutes ago, moderate snow is still falling, and at the holding point the holdover time from the table has just run out. Can you go if the wing still looks good?",
+  "a": "No. FCOM1A 3.3.3 g ii is unconditional: do not take off when the holdover time is exceeded and icing conditions exist. The tables are guidelines that must be used with the pre-takeoff check (FCTM), and the FCOM tells you to make the personal inspection before the holdover time expires or just before takeoff; the Before Takeoff Contamination Check (from the cabin, within five minutes prior to takeoff, wing glossy, smooth and wet) can fail the fluid early but cannot extend an expired holdover. Go back for treatment: the surfaces must be de-iced again before a new coat of anti-icing fluid.",
+  "r": "FCOM1A 3.3.2 b–c and NOTE, 3.3.3 g; FCTM PR-NP-SP-10-10-1 Aircraft Deicing/Anti-icing on Ground; FCOM PRO-NOR-SUP-ADVWXR Upon Completion of the Spraying Operation",
+  "lvo": false
+ },
+ {
+  "q": "ATIS gives braking action POOR on the last third of your departure runway, which has 4 mm of slush. Crosswind is 12 kt. Can you depart?",
+  "a": "No. On a contaminated runway takeoff is not permitted when poor braking action is reported (FCOM1A 1.23.8 f), with no exception for which third. The other gates would have passed: no tailwind, crosswind not greater than 15 kt, all reversers, brakes and antiskid serviceable, depth not more than 13 mm, TOGA and no FLEX. The FCOM LIM table would still show 15 kt recommended crosswind for RWYCC 1, which is why the company prohibition, not the Airbus table, is the controlling answer. Note the landing rule is different: FCOM1A 1.31.11 allows a landing when the touchdown and mid zones are better than POOR.",
+  "r": "FCOM1A 1.23.8, 1.31.11 d ii; FCOM LIM-AG-OPS Max Recommended Crosswind",
+  "lvo": false
+ },
+ {
+  "q": "De-icing is done on stand after boarding is complete and the doors are closed. What do you need before you accept the aircraft, and what goes in the tech log?",
+  "a": "With passengers boarded and doors closed the Commander must obtain verification from qualified ground personnel, on completion, that no frost, ice or snow adheres to any critical surface (instead of the flight crew visual inspection). You need the Post De-icing/Anti-icing Check Certificate, or failing that the fluid type, fluid/water ratio and start time of final application passed verbally; the FCOM anti-icing code adds the result 'Aircraft critical parts are clean'. Certificate or not, CAAS requires all four items in the Technical Log. A Before Takeoff Contamination Check from the cabin is still required within five minutes prior to takeoff in icing conditions.",
+  "r": "FCOM1A 3.3.1 a–c, e, 3.3.2 a–b; FCOM PRO-NOR-SUP-ADVWXR Upon Completion of the Spraying Operation",
+  "lvo": false
+ },
+ {
+  "q": "How does engine ice shedding differ between the NC/TN aircraft and the TR aircraft, and what does FCOM1A say?",
+  "a": "FCOM, NC and TN registrations: in icing conditions with OAT 3 °C or below, 60 % N1 held for 30 s at intervals not longer than 30 min; first interval = 30 min minus previous taxi-in and maintenance ground running time; final run-up after line-up with takeoff thrust not later than 5 min afterwards; FZFG with visibility (not RVR) below 150 m means takeoff not authorized and a maintenance action. FCOM, TR registrations: 50 % N1 (1.05 EPR), no hold time, intervals not longer than 15 min; first interval = 15 min minus previous taxi-in; no FZFG visibility limit and no 5 min limit in that variant. FCOM1A 2.8.1.1 words it by engine type: CEO minimum 50 % N1 every 15 min, avoid 61 to 74 % N1; NEO 60 % N1 every 30 min between +3 °C and -9 °C or 120 min at -9 °C or below, which the FCOM does not contain. Both variants forbid single engine taxi out in these conditions.",
+  "r": "FCOM PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions (both variants); FCOM1A 2.8.1.1, 1.19 d",
+  "lvo": false
+ },
+ {
+  "q": "Departure runway reports TDZ 125 m, MID 175 m, END 150 m. From the line-up position you can count enough centreline lights to assess more than 150 m. Is the takeoff legal, and which RVR governs?",
+  "a": "Yes, provided LVP is in force, both pilots are LVO certified, the Commander is PF and the chart minimum is not higher than 150 m. The required RVR must be met at all relevant reporting points, but the TDZ value alone may be replaced by the flight crew's assessment from the takeoff position; mid-point and roll-out cannot be replaced and here are 175 m and 150 m, at or above the 150 m minimum. The governing RVR is the lowest of the RVRs. In China NOTE 1 says TDZ RVR is controlling (also replaceable by crew assessment) and 150 m needs runway end lights, centre line lights, multiple RVR reporting points, LVP and centre line light spacing of 15 m or less.",
+  "r": "OM-A 12.19.3 §1 a–c; 12.19.9 §1 a; 12.24.2 §2 a–d; 12.20.2.1; OpRef Ch 8 LVTO",
+  "lvo": true
+ },
+ {
+  "q": "Freezing fog, RVR 300 m on all three transmissometers, METAR visibility 100 m. You are in an NC aircraft with LVP in force. Are you going?",
+  "a": "No. RVR 300 m satisfies the LVTO minimum of 150 m, but the engine ice shedding procedure for the NC and TN aircraft uses visibility only, not RVR: with FZFG and visibility lower than 150 m (500 ft) at any time while the engines are running on the ground, takeoff is not authorized and a maintenance action is due. If already taxiing, return to the gate and keep doing the 60 % N1 run-ups at intervals not longer than 30 min. The TR variant of the procedure does not contain this restriction.",
+  "r": "FCOM PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions, Procedure CAUTIONs and Taxi Note; OM-A 12.19.3 §1 a",
+  "lvo": true
+ },
+ {
+  "q": "The runway is covered with 8 mm of wet snow, RWYCC 3/3/3, crosswind 20 kt steady. The FCOM table shows 25 kt for RWYCC 3. Which limit applies, and how would a gust change the sums?",
+  "a": "The FCOM LIM figure (25 kt for RWYCC 3, gust included) is a maximum recommended value based on computations. FCOM1A sets the company takeoff limit on a contaminated runway at 15 kt and lists crosswind greater than 15 kt as a no-go, so the takeoff is not permitted at 20 kt. Gusts are counted differently: FCOM1A takes the crosswind component of the mean of the steady wind and the gust (20G30 at 90° = 25 kt), the FCOM table is gust included. Also remember performance must be computed on the contaminant type and depth (wet snow 8 mm), not on the RWYCC.",
+  "r": "FCOM1A 1.23.8 c, 1.23.12; FCOM LIM-AG-OPS Max Recommended Crosswind; OM-A 12.18.3",
+  "lvo": false
+ },
+ {
+  "q": "Runway contaminated with compacted snow, aircraft freshly anti-iced. The FO proposes a derated takeoff to bring V1 down. What do the books say?",
+  "a": "They do not agree. FCOM1A 1.23.4 says TOGA thrust shall be used when the runway is contaminated and when there is anti-icing fluid on the wings, and FLEX is prohibited in both cases. The FCTM and FCOM LIM-ENG prohibit FLEX on contaminated runways but allow a derated takeoff (where the option is installed) regardless of runway condition, noting the lower minimum control speeds and V1, and forbid selecting TOGA during a derated takeoff except for abnormal or emergency procedures. FCOM1A is the company supplement, so TOGA is the answer to brief; say so and name the difference.",
+  "r": "FCOM1A 1.23.4 b–c, 1.23.8, 3.3.3 a; FCTM PR-NP-SP-10-10-1 Takeoff Performances; FCOM LIM-ENG Derated Takeoff",
+  "lvo": false
+ },
+ {
+  "q": "You taxi to a remote de-icing pad with engines running. What do you leave undone on the way, how do you configure for the spray, and what is the trap afterwards?",
+  "a": "On the way: ground spoilers not armed, trim, flaps and flight controls not moved, no flight controls check and AFTER START checklist delayed until fully de-iced. For the spray: CAB PRESS MODE SEL AUTO, both ENG BLEEDs OFF (on 9V-TNA disregard AIR ENG 1+2 BLEED FAULT), APU BLEED OFF, DITCHING ON, thrust levers idle, 'AIRCRAFT PREPARED FOR SPRAYING'; do not start engines during spraying. Afterwards: DITCHING OFF and outflow valve confirmed open (left ON it ends in CAB PR EXCESS CAB ALT), ENG BLEEDs ON at least 1 min later, APU BLEED at least 5 min later, then the delayed checklist and flight controls check. Just before takeoff from a remote bay only the Before Takeoff Contamination Check and a flight controls check are required.",
+  "r": "FCOM PRO-NOR-SUP-ADVWXR Ground Ops in Cold Weather After Start; Before Fluid Spraying; Upon Completion of the Spraying Operation; FCOM1A 3.3.1 d",
+  "lvo": false
+ },
+ {
+  "q": "Turnaround at +4 °C in drizzle after a long cruise. The engineer points out frost under the wings and a thin white film on top of the fuselage. Do you need de-icing?",
+  "a": "Judge it by location and thickness. A cold-soaked wing can be well below 0 °C with OAT above 0 °C, so humidity or rain can freeze on the upper wing: upper wing, leading edges, tail and control surfaces must be free of frost, ice and snow, and any ice there means de-icing, with the same symmetrical treatment on both wings even for a local frost application. Acceptable without treatment: thin hoarfrost on the upper fuselage (thin enough that lines and markings show through) and up to 3 mm of frost on the underside of the wing tank areas. The decision is the Captain's, based on an exterior inspection of all vital parts.",
+  "r": "FCOM PRO-NOR-SUP-ADVWXR Ground Ops in Cold Weather Exterior Walkaround; Before Fluid Spraying Note; FCTM PR-NP-SP-10-10-1 General, Exterior Inspection; FCOM LIM-ICE_RAIN Thin Hoarfrost",
+  "lvo": false
+ },
+ {
+  "q": "You are on a CAT IIIB approach, RVR 125 / 125 / 125 m, DH 25 ft. At 700 ft RA the FMA changes from CAT 3 DUAL to CAT 3 SINGLE. The first officer suggests resetting the DH to 50 ft and continuing as CAT IIIA. What do you do, and what if it had happened at 2 500 ft?",
+  "a": "Go around. CAT IIIB requires CAT 3 DUAL, and below 1 000 ft AAL an autoland status below that required is a go-around criterion; no downgrading and no system resets are allowed below 1 000 ft. Above 1 000 ft a downgrade is possible only if all four items are completed before 1 000 ft AAL: the decision, the non-normal checklist, RVR confirmed at or above the downgraded minima, and the minima reset. Here CAT IIIA needs 200 m TDZ and mid, so with 125 m even an early downgrade would not allow the approach to continue: hold or divert. After the go-around re-assess the aircraft against the Required Equipment List, weather and runway before another attempt.",
+  "r": "OM-A 12.19.9 §2 a, §7 a; OM-A 12.19.10 §1 g iii, §3; OM-A 12.19.3 §2; OpRef Ch 8 Notes 5–6; FCTM PR-NP-SOP-190-GUI Go-Around Strategy",
+  "lvo": true
+ },
+ {
+  "q": "CAT II approach, minimum RVR 300 m. Passing 800 ft AAL the tower reports TDZ RVR 250 m. Can you continue? Would the answer differ at 1 200 ft before the Final Approach Segment, or in China with mid-point RVR 250 m?",
+  "a": "After entering the Final Approach Segment or passing 1 000 ft above aerodrome elevation, a controlling RVR that falls below minima does not stop the approach: it may be continued to DH, and the landing then depends only on having the CAT II visual references (3 consecutive lights plus a lateral element) at 100 ft RA; otherwise go around. Before that point (1 200 ft, not yet in the FAS) the approach ban applies: do not continue below 1 000 ft or into the FAS. For CAT II the TDZ RVR is controlling and mid / rollout are advisory, except in China where TDZ and mid-point are both controlling and the lowest governs. Note FCOM 1A also words the outer marker rule as RVR 'above' the landing minima while the general rule is 'at or above'.",
+  "r": "OM-A 12.27.1 §1–3; FCOM 1A 1.30.4; OM-A 12.19.3 §2 Notes 3–5; OM-A 12.20.2.2; OM-A 12.19.10 §2",
+  "lvo": true
+ },
+ {
+  "q": "Destination is in LVP with RVR 250 m and light snow; the SNOWTAM gives RWYCC 3 / 3 / 3, wet snow. Can you fly a CAT IIIA autoland onto it?",
+  "a": "Nothing prohibits it outright: LVO is barred only in windshear or turbulence, or when braking action is reported POOR for any part of the runway (OpRef: POOR or LESS THAN POOR), and RWYCC 3 is Medium. But autoland on a contaminated runway has not been demonstrated for any A320 family variant, automatic rollout is approved on dry and wet runways only, and ROLLOUT performance cannot be assured, so the crew must be ready to disengage the autopilot and take over directional control. The Commander has to weigh that against the rule that no manual landing is permitted in actual CAT II/III conditions. Also required: landing performance for the contaminated runway with 15 % margin, no tailwind (not permitted on contaminated runways), crosswind within both the autoland limit and the RCAM value for RWYCC 3, CONF FULL, autobrake MED and REV MAX. A divert or delay is a legitimate command decision if directional control on rollout is in doubt.",
+  "r": "OM-A 12.19.3 §4, §7; OpRef Ch 8 Braking Action, Note 7; FCOM 1A 1.31.5, 1.31.11; FCOM LIM-AFS-20 Automatic Landing",
+  "lvo": true
+ },
+ {
+  "q": "ATIS: braking action MEDIUM / MEDIUM / POOR (RWYCC 3 / 3 / 1) on a 3 000 m runway. Can you land? What changes if LVP are in force?",
+  "a": "In normal visibility, yes, conditionally: when only the last third is POOR and the first two thirds are better than POOR, landing is permitted, but the crew shall ensure the landing and rollout can be completed before the last third (so about 2 000 m usable), and compute with the worse of the touchdown and mid zones (RWYCC 3). OM-A uses the lowest RWYCC within the required runway length; the FCTM says use the worst RWYCC unless a specific operator policy applies (OM-A is that policy) and in any case use the lowest RWYCC, here 1, for the maximum crosswind. Tailwind is not permitted and autobrake MED, CONF FULL and REV MAX apply. If LVP are in force the answer is no: low visibility operations are not permitted when braking action is reported POOR for any part of the runway.",
+  "r": "OM-A 12.18.4 §2–3; FCOM 1A 1.31.11 Operating Limitations; FCTM PR-NP-SOP-160 Different RWYCC on Different Thirds; OM-A 12.19.3 §4",
+  "lvo": false
+ },
+ {
+  "q": "Airport temperature is -20 °C. The FAF is 2 000 ft above the aerodrome and the non-precision MDA is 500 ft above it. What do you correct, by how much, what do you tell ATC, and can you fly it in FINAL APP?",
+  "a": "Add 280 ft at the FAF (2 000 ft at -20 °C) and 70 ft at the minima (500 ft at -20 °C), and correct step-down altitudes, the altitude / distance check and the missed approach altitude the same way. The OpRef says apply the corrections to all published minimum departure, en-route and approach altitudes including missed approach altitudes, advise ATC of the corrections, and set MDA / DA at the corrected value; the FCTM words it as 'should consider'. OM-A 12.10.4 points to the FCTM table, not the OpRef table, and neither states a temperature at which corrections start (the OpRef table begins at 0 °C). FINAL APP must not be used below the chart minimum OAT and may not be used when temperature corrections are required, because the final segment cannot be corrected in the MCDU: fly selected vertical guidance, with the corrected altitude versus distance check as the reference. On FLS aircraft the F-G/S beam is temperature compensated but altitudes before the beam and the minima still need correcting.",
+  "r": "OpRef Ch 10; FCTM PR-NP-SP-10-10-1 Altitude Correction, FPA Correction; OM-A 12.10.4; FCOM 1A 2.18.3; FCTM PR-NP-SOP-190-GUI Cold Weather Operations",
+  "lvo": false
+ },
+ {
+  "q": "You land on a runway reported as 3 mm slush after an approach flown in icing conditions. The first officer reaches for the flap lever in the after-landing flow. What is your call, and when do the flaps come up?",
+  "a": "Leave flaps and slats extended. FCOM 1A 2.21: if the approach was made in icing conditions or the runway was contaminated with slush or snow, do not retract until after engine shutdown and after the ground crew has confirmed they are clear of ice. FCOM 1A 1.31.11 uses a different trigger and release (taxiing through water or slush; visual inspection before retraction), and the FCTM explains that retraction can crush ice in the slat slots. Use the more restrictive: at the gate, after shutdown and before removing electrical power, have the mechanism confirmed free of contamination, then retract with YELLOW ELEC PUMP ON, BLUE ELEC PUMP AUTO and BLUE PUMP OVRD ON, monitoring on the ECAM, and switch the pumps off afterwards. The AUTO FLT REAC W/S DET FAULT alert with ADIRS off and surfaces extended may be disregarded.",
+  "r": "FCOM 1A 2.21 After Landing, 1.31.11 c iv; FCTM PR-NP-SP-10-10-1 Taxi-in; FCOM PRO-NOR-SUP-ADVWXR Operations on Contaminated Airports (Parking)",
+  "lvo": false
+ },
+ {
+  "q": "After landing in freezing fog at -2 °C you are told to expect a 40 minute wait for a gate. The first officer proposes shutting down engine 2 to save fuel. Talk through the taxi-in on an A320ceo and on a neo.",
+  "a": "No single-engine taxi: it is not permitted in icing conditions with OAT at +3 °C or below, because of ice accretion and the engine acceleration needed for shedding. Keep ENG ANTI ICE ON and watch taxi speed (ground idle is higher). A320ceo (9V-TR*): at the latest when taxi-in time reaches 15 min, or if vibrations increase, check surface and area behind, notify ATC, parking brake ON, 50 % N1 (1.05 EPR) with no hold time, back to idle; repeat at intervals not longer than 15 min. A320neo / A321neo: before 30 min, 60 % N1 for 30 s (or as long as possible up to 30 s), repeat within 30 min. If the aircraft moves, thrust levers to IDLE at once. At parking record in the logbook the taxi-in time in icing conditions, or the time since the last acceleration, for the next crew. Flaps stay extended if the approach was in icing conditions.",
+  "r": "FCTM PR-NP-SOP-275; FCOM PRO-NOR-SUP-ADVWXR Engine Operations on Ground in Icing Conditions; FCOM 1A 2.21",
+  "lvo": false
+ },
+ {
+  "q": "ATIS says runway WET, RWYCC 5, with heavy sleet showers passing. You planned autobrake LO and idle reverse. At 1 500 ft the preceding aircraft reports braking action MEDIUM TO POOR. What should already have been done, and what do you do now?",
+  "a": "At descent preparation, with active precipitation, a second computation with the worst probable level (2 - Medium to Poor) and an agreed minimum acceptable RWYCC should already exist, and idle reverse on a wet runway is only allowed if a Medium to Poor computation without reverse credit fits the LDA. The AIREP downgrades the primary level from 5 to 2 (a crew may downgrade on a Special AIREP but never upgrade), and the crosswind limit is downgraded with it. If the backup computation showed the runway is adequate at RWYCC 2: continue with autobrake MED (minimum on a slippery runway), CONF FULL and REV MAX, confirming AUTO BRK on the approach checks. If it did not, or it was never done: the approach shall not be continued below 1 000 ft above aerodrome elevation unless the calculated landing performance for the reported surface condition shows a safe landing, so go around and recompute. The factored distance with autobrake may exceed LDA only with RWYCC 5 or 6, which no longer applies.",
+  "r": "OM-A 12.18.4 §5, §8–9; FCTM PR-NP-SOP-160 Risk of Degraded Runway Conditions, Use of the RCAM, Use of Autobrake, Crosswind; FCTM PR-NP-SOP-250; FCOM 1A 1.31.6, 2.15",
+  "lvo": false
+ },
+ {
+  "q": "On a CAT IIIA approach an engine fails (a) at 3 000 ft, (b) at 600 ft, (c) at 30 ft. What are your options in each case on a 9V-TR* aircraft and on a 9V-NC* / 9V-TN* aircraft?",
+  "a": "(a) CAT II and CAT III approaches are permitted with one engine inoperative, and fail passive autoland is approved engine-out provided the engine-out procedures are completed before 1 000 ft: in CONF FULL only on 9V-TR* (A320ceo), in CONF 3 or FULL on 9V-NC* / 9V-TN*. All ECAM actions and any DH amendment must be finished by 1 000 ft or the approach is discontinued; confirm the FMA capability and the QRH Required Equipment table, and recheck wind (A320neo crosswind 15 kt for automatic rollout OEI). A/THR may be kept. (b) Below 1 000 ft AAL an engine failure is a go-around criterion. (c) Below DH it is recommended to continue; on rollout the remaining reverser is limited to idle on 9V-NC* and 9V-TN* (9V-TN*: crosswind not above 15 kt), and on 9V-TR* it may be used within the automatic rollout wind limits.",
+  "r": "OM-A 12.19.9 §2 b, 12.19.10 §1 g ii; FCOM LIM-AFS-20 Engine-Out, Maximum Wind Conditions, Automatic Landing; FCOM 1A 1.31.5; OpRef Ch 8 Notes 1–2, 4; FCTM PR-NP-SOP-190-GUI Go-Around Strategy",
+  "lvo": true
+ },
+ {
+  "q": "You are established on a CAT II approach in an A321neo, RVR 350 m. The ND shows a 14 kt crosswind; the tower reports a surface wind giving 12 kt across. Can you autoland? And for a 9V-TR* aircraft with 17 kt across, which limit applies?",
+  "a": "The limit is judged on the tower wind. The A321neo autoland limits are headwind 15 kt, crosswind 10 kt, tailwind 10 kt, so 12 kt reported by the tower is out: only a CAT I automatic approach without autoland may be flown. In actual CAT II conditions the company requires autoland and forbids a manual landing, so there is no approach available: hold for the wind or divert. (Had the ND shown 14 kt but the tower 9 kt, the autopilot could remain engaged.) For 9V-TR* the FCOM limitation and the OpRef give crosswind 20 kt, but the FCOM 1A table lists 'A320 Sharklet' at 15 kt and 'A320 Non Sharklet' at 20 kt; the documents disagree for a sharklet aircraft, so 17 kt should be treated as out of limits until the applicable row is confirmed.",
+  "r": "FCOM LIM-AFS-20 Maximum Wind Conditions and Note; FCOM 1A 1.31.5; OpRef Ch 8 Weather Limits, Note 7; OM-A 12.19.3 §5, §7",
+  "lvo": true
+ }
+]
