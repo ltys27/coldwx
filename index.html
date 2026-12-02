@@ -147,6 +147,9 @@ body.ac-on .acsel{border-color:var(--accent)}
 body.ac-on .acsel b{color:var(--accent)}
 .tag.ac{background:var(--ok-bg);color:var(--ok);margin-left:0;margin-right:5px}
 @media (max-width:560px){.lvosw .st{display:none}}
+.ckmode{display:flex;gap:4px;margin:10px 0 2px;padding:4px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.ckmode button{flex:1 1 0;font:inherit;font-size:.86rem;font-weight:600;padding:8px 6px;border-radius:7px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer}
+.ckmode button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .view{display:flex;flex-direction:column;gap:18px}
 .view[hidden]{display:none}
 .ck{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
@@ -201,7 +204,8 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
     <section class="ck">
       <div class="eyebrow">Checklist</div>
       <h2>Phase by phase, tick as you go</h2>
-      <p class="sub">Ticks are saved on this device. Reset all before the next sector. Cold weather rows and LVO rows follow the two boxes above: tick either one, or both.</p>
+      <p class="sub">Ticks are saved on this device. Reset all before the next sector. Cold weather rows and LVO rows follow the two boxes above: tick either one, or both. <b>Simplified</b> shows one short line per action step and leaves out the reference-only steps; <b>Full</b> shows every step with its detail. Ticks are shared between the two.</p>
+      <div class="ckmode" role="group" aria-label="Checklist detail"><button type="button" data-ck="full">Full</button><button type="button" data-ck="simple">Simplified</button></div>
       <div class="ckbar"><div class="prog"><i id="ckprog"></i></div><span id="cktotal" class="offline"></span><button type="button" id="ckreset">Reset all</button></div>
       <div class="phnav" id="ckphnav"></div>
       <div id="cklist"></div>
@@ -450,6 +454,10 @@ const CKKEY='coldwx-check-v2';
 let ck={}; try{ck=JSON.parse(localStorage.getItem(CKKEY)||'{}')||{};}catch(e){ck={};}
 function ckSave(){try{localStorage.setItem(CKKEY,JSON.stringify(ck));}catch(e){}}
 const cklist=document.getElementById('cklist');
+// Simplified checklist: one short line per action step (x.s); steps without a short line are reference material and are left out. Ticks are shared with the full list.
+const CKMODE='coldwx-ckmode';
+let ckSimple=false; try{ckSimple=localStorage.getItem(CKMODE)==='simple';}catch(e){}
+document.querySelectorAll('.ckmode button').forEach(b=>b.addEventListener('click',()=>{ ckSimple=b.dataset.ck==='simple'; try{localStorage.setItem(CKMODE,ckSimple?'simple':'full');}catch(e){} renderCk(); }));
 function ckTotals(){
   let total=0, done=0;
   cklist.querySelectorAll('.ph').forEach(h=>{ let n=0,d=0, e=h.nextElementSibling; while(e && e.tagName==='LABEL'){ n++; if(e.classList.contains('done')) d++; e=e.nextElementSibling; } h.querySelector('.cnt').textContent=d+' / '+n; h.hidden=!n; total+=n; done+=d; });
@@ -458,6 +466,7 @@ function ckTotals(){
 }
 function renderCk(){
   cklist.innerHTML=''; let phaseKeys=null;
+  document.querySelectorAll('.ckmode button').forEach(b=>b.setAttribute('aria-pressed', (b.dataset.ck==='simple')===ckSimple?'true':'false'));
   T.forEach((x,i)=>{
     if(x.ph){
       if(x.lvo && !lvoOn){ phaseKeys=null; return; }
@@ -467,13 +476,13 @@ function renderCk(){
       const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const keys=phaseKeys=[]; rb.addEventListener('click',()=>{keys.forEach(k=>delete ck[k]); ckSave(); renderCk();}); h.appendChild(rb);
       cklist.appendChild(h); return;
     }
-    if((x.lvo && !lvoOn) || (!x.lvo && !cwOn) || !acOk(x)) return;
+    if((x.lvo && !lvoOn) || (!x.lvo && !cwOn) || !acOk(x) || (ckSimple && !x.s)) return;
     const key=stepKey(x); if(phaseKeys) phaseKeys.push(key);
     const lab=document.createElement('label'); lab.className=ck[key]?'done':''; lab.htmlFor='ck-'+i; lab.id='row-t'+i; mark(lab,x);
     const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+i; inp.checked=!!ck[key];
     inp.addEventListener('change',()=>{ if(inp.checked) ck[key]=1; else delete ck[key]; ckSave(); lab.classList.toggle('done',inp.checked); ckTotals(); });
     const box=document.createElement('span');
-    const s=document.createElement('span'); s.className='step'; s.innerHTML=pre(x)+x.t+(x.id?' '+J(x.id,'open'):''); box.appendChild(s);
+    const s=document.createElement('span'); s.className='step'; s.innerHTML=pre(x)+(ckSimple?x.s:x.t)+(x.id?' '+J(x.id,'open'):''); box.appendChild(s);
     const r=document.createElement('span'); r.className='ref'; r.innerHTML=refHtml(x.r); box.appendChild(r);
     lab.appendChild(inp); lab.appendChild(box); cklist.appendChild(lab);
   });

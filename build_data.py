@@ -403,6 +403,8 @@ def build():
             s["acl"] = ac_label(s["ac"])
         if "t" in s:
             s["t"] = hl(s["t"])
+        if "s" in s:
+            s["s"] = hl(s["s"])   # short line for the simplified checklist
     # a cold-weather step must never link to an LVO-only node: opening it would switch the LVO overlay on
     lvo_ids = set()
     def walk_lvo(ns, inh):
