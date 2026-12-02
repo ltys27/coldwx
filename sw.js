@@ -1,6 +1,6 @@
 // Cold Weather / LVO Mind Map service worker: cache-first app shell so the app opens offline.
 // Bump CACHE whenever index.html or data.js change so installed copies refresh.
-const CACHE = 'coldwx-v1';
+const CACHE = 'coldwx-v2';
 const SHELL = ['./', './index.html', './data.js', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

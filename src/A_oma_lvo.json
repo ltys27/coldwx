@@ -1271,7 +1271,7 @@
  {
   "phase": "qualification",
   "topic": "Personal documents: CAT II/III certificate validity",
-  "lvo": true,
+  "lvo": false,
   "text": "Flight Crew must ensure that Passports, VISAs, Licenses and CAAS Regulatory checks are valid before commencement of a Flying Duty Period and for the duration of the COP. These include, but are not limited to, Aircraft Rating (AR), Instrument Rating (IR), Operator Proficiency Check (OPC), Operator Line Check (OLC), SEP, Medical Certificates, CAT II/III certificate, Recent Type Experience and Route Qualifications.",
   "ref": "OM-A 5.1.1 Required Personal Documents, paras 1-2, p.5-1, Issue 3 Rev 04, 01 OCT 2023",
   "file": "Operations Manual Vol A Issue 3 Revision 7.txt",

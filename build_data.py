@@ -325,6 +325,19 @@ def build():
             s["acl"] = ac_label(s["ac"])
         if "t" in s:
             s["t"] = hl(s["t"])
+    # a cold-weather step must never link to an LVO-only node: opening it would switch the LVO overlay on
+    lvo_ids = set()
+    def walk_lvo(ns, inh):
+        for n in ns:
+            l = inh or bool(n.get("lvo"))
+            if l and n.get("id"): lvo_ids.add(n["id"])
+            if n.get("c"): walk_lvo(n["c"], l)
+    for b in B:
+        if b.get("lvo"): lvo_ids.add("b" + b["k"])
+        walk_lvo(b["nodes"], bool(b.get("lvo")))
+    cross = [s["id"] for s in T if s.get("id") and not s.get("lvo") and s["id"] in lvo_ids]
+    if cross:
+        sys.exit("ERROR: non-LVO timeline steps link to LVO nodes: " + ", ".join(cross))
     def fix_links(txt):
         return re.sub(r"href='#key:(\w+)'", lambda m: "href='#" + keymap.get(m.group(1), m.group(1)) + "'", txt)
     CW = dict(hub)
