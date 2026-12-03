@@ -185,8 +185,8 @@
   "lvo": false
  },
  {
-  "t": "Fuel temperature: know the minimum for the fuel uplifted. JET A1 / JP8 / No. 3 JET -43 °C; JET A -36 °C (if TAT reaches -34 °C monitor fuel temperature on the FUEL SD page); JP5 -42 °C; RT and TS-1 -45 °C; on the TR aircraft only, JET B -46 °C and JP4 -54 °C. Mixed fuels: the table minima no longer apply.",
-  "r": "FCOM LIM-FUEL Fuel Temperature; Certified Fuel (table to be verified against the PDF)",
+  "t": "Fuel temperature: know the minimum for the fuel uplifted. JET A1 -43 °C; JET A -36 °C (if TAT reaches -34 °C monitor fuel temperature on the FUEL SD page). Maximum 54 °C on the TR aircraft, 55 °C on the neo. Mixed fuels: the table minima no longer apply.",
+  "r": "FCOM LIM-FUEL Fuel Temperature; Certified Fuel",
   "id": "E66",
   "lvo": false,
   "s": "Minimum fuel temperature known for the fuel uplifted"

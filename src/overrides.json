@@ -476,7 +476,9 @@
    "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO [Ident LIM-APU-20-00019832.0003001, LIM-APU P 2/4]; and 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV [Ident LIM-APU-20-00019832.0008001, LIM-APU P 3/4]. APU start/operation envelope graphs (including any minimum temperature) are figures not captured in the extract: verify against PDF. The Note text is identical in both versions."
   },
   "E67": {
-   "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV (first list, includes JET B and JP4); 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO (second list, no JET B / JP4)."
+   "note": "",
+   "topic": "Certified fuel: JET A1 and JET A on every aircraft",
+   "text": "CERTIFIED FUEL: JET A and JET A1 are on the certified fuel list of every aircraft (A320ceo, A320neo and A321neo)."
   },
   "E68": {
    "ref": "FCOM LIM-FUEL - Minimum Fuel Quantity for Takeoff, Ident LIM-FUEL-00019771.0001001 / 17 MAR 17, LIM-FUEL P 4/4, pdf-p.5138, 26 AUG 26",
@@ -1155,6 +1157,16 @@
    "topic": "Landing tailwind limit by runway condition: dry 15 kt, wet 15 kt, contaminated not allowed",
    "text": "LANDING TAILWIND LIMIT\nDry: 15 kt\nWet: 15 kt\nContaminated: Not allowed\nFCOM1A 1.31.3 prints \"Refer to FCOM-LIM-AG-OPS\" for dry and wet; the FCOM value is: Maximum tailwind for landing 15 kt (applicable to all aircraft). FCOM note: for landing with a tailwind greater than 10 kt, FLAPS FULL is recommended.",
    "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.3 Landing Tailwind Limit; FCOM (Scoot A320/A321, 26 AUG 26) LIM-AG-OPS Airport Operations and Wind Limitations, Tailwind Landing"
+  },
+  "E65": {
+   "topic": "Fuel temperature limits, JET A1 and JET A",
+   "text": "FUEL TEMPERATURE\nJET A1: minimum -43 °C\nJET A: minimum -36 °C (1)\nMaximum: 54 °C\n(1) For JET A only, if TAT reaches -34 °C, monitor the fuel temperature on the FUEL SD page, to ensure that it remains above -36 °C.\nNote: The various types of fuel can be mixed in all proportions. However, in the case of fuel mixture, the minimum fuel specification values provided in the table above are no longer applicable.",
+   "note": "Applicable to: 9V-TRO, 9V-TRP, 9V-TRS, 9V-TRT, 9V-TRU, 9V-TRV."
+  },
+  "E66": {
+   "topic": "Fuel temperature limits, JET A1 and JET A",
+   "text": "FUEL TEMPERATURE\nJET A1: minimum -43 °C\nJET A: minimum -36 °C (1)\nMaximum: 55 °C\n(1) For JET A only, if TAT reaches -34 °C, monitor the fuel temperature on the FUEL SD page, to ensure that it remains above -36 °C.\nNote: The various types of fuel can be mixed in all proportions. However, in the case of fuel mixture, the minimum fuel specification values provided in the table above are no longer applicable.",
+   "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO."
   }
  },
  "lvo_true": {
