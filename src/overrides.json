@@ -94,7 +94,19 @@
    "B63",
    "B64",
    "F134",
-   "E60"
+   "E60",
+   "G137",
+   "G139",
+   "G140",
+   "G184",
+   "G185",
+   "G186",
+   "G187",
+   "G235",
+   "G236",
+   "G244",
+   "A51",
+   "A52"
   ],
   "scope_review": {
    "generic policy / training / duty time, not cold weather": [
@@ -174,6 +186,22 @@
    ],
    "derated takeoff (not used by the operator)": [
     "E60"
+   ],
+   "B787 stations and B787-only minima (MEL, SYD, BER / Germany, LGW)": [
+    "G137",
+    "G139",
+    "G140",
+    "G184",
+    "G185",
+    "G186",
+    "G187",
+    "G235",
+    "G236",
+    "G244"
+   ],
+   "head-up display policy (HUD is B787 equipment per OM-D 4.9.3)": [
+    "A51",
+    "A52"
    ]
   }
  },
@@ -219,23 +247,32 @@
   "A107": {},
   "A108": {},
   "A110": {
-   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3), so the first (lower) figure of each pair applies to the A320: 200 m (RENL & CLL) and 150 m (RENL & CLL & multiple RVR reporting points). The second figure (250 m / 200 m) is for CAT D aircraft only (NOTE 3; B787 is CAT D). Source does not define 'Centre Line (CL)' as distinct from 'Centre Line Lights (CLL)', and labels RENL as 'Runway End Lights'."
+   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3), so the first (lower) figure of each pair applies to the A320: 200 m (RENL & CLL) and 150 m (RENL & CLL & multiple RVR reporting points). The second figure (250 m / 200 m) is for CAT D aircraft only (NOTE 3). Source does not define 'Centre Line (CL)' as distinct from 'Centre Line Lights (CLL)', and labels RENL as 'Runway End Lights'."
   },
   "A111": {
-   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3): NOTE 3 higher value does not apply to it, and under NOTE 4 it requires TDZ and Mid-point RVR reports. B787 is CAT D."
+   "note": "A320 is Approach Category C (OM-A 12.1.1 para 16, p.12-3): NOTE 3 higher value does not apply to it, and under NOTE 4 it requires TDZ and Mid-point RVR reports."
   },
   "A114": {},
   "A119": {},
-  "A120": {},
-  "A121": {},
+  "A120": {
+   "text": "JAR-OPS charts: The minimums in the appropriate column will apply, but not less than: 150 metres RVR (A320). Multiple RVRs are required except that TDZ RVR can be replaced by Flight Crew assessment."
+  },
+  "A121": {
+   "text": "Worldwide charts: The minimums in the appropriate column under AIR CARRIER will apply but not less than: 150 meters RVR (A320). The RVR in parentheses apply only if TDZ RVR is supplemented by RVR reports at mid-runway and/or roll-out end. TDZ RVR can be determined by the Flight Crew from the take-off position. NOTE: AIR CARRIER (FAR 121) is not applicable."
+  },
   "A122": {},
-  "A123": {},
+  "A123": {
+   "text": "Takeoff shall not commence unless the weather at the Departure Aerodrome is equal to, or better than, the Landing Minima at that aerodrome, unless a Takeoff or Return Alternate Aerodrome is filed. It must be within the distance specified below for each aircraft type and must be forecast to be above Alternate Minima from 1 hour before to 1 hour after ETA. Distance from Departure Aerodrome - A320ceo/neo, A321neo: 409 nm (flights NOT exceeding EDTO Threshold Time); 798 nm (flights exceeding EDTO Threshold Time)."
+  },
   "A126": {
-   "topic": "Alternate planning minima table (when not on the chart)"
+   "topic": "Alternate planning minima table (when not on the chart)",
+   "text": "Where this is not available in the relevant Navigation chart, the Alternate Planning Minima will be based on the following table. The Planning Minima is based on the best available approach procedure for the expected runway in use, taking into account forecast conditions and availability of approach aids and lighting systems. Additionally, consideration may be given to selecting an operationally preferred runway. TYPE OF APPROACH -> PLANNING MINIMA: CAT II/III -> CAT I (RVR or Vis); CAT I -> Non-precision (See Note); Non-precision -> Non-precision (See Note) plus 200 ft / 1000 m; Circling -> Circling. NOTE: Ceiling and RVR/Visibility.",
+   "note": ""
   },
   "A128": {
    "lvo": false,
-   "topic": "Captain as PF: situations where the Captain shall be PF"
+   "topic": "Captain as PF: situations where the Captain shall be PF",
+   "text": "The Captain shall be the PF in the following situations: i. Adverse weather conditions; ii. Contaminated/slippery runway; Slippery taxiway operations; iii. CAT II/III operations; iv. Whenever an Autoland is required to be accomplished; v. Circling approaches; vi. Visual and non-precision approaches without visual glide path guidance (PAPI, VASI); vii. Diversion to an unfamiliar aerodrome; viii. Anytime he deems it necessary to assume control of the aircraft. NOTE: 180 degree turn on the runway shall be accomplished by the Captain, where a turning node associated with the runway is not available."
   },
   "A131": {},
   "A132": {},
@@ -983,7 +1020,9 @@
    "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.1, Page 3-8 (page footer: Issue 8, Revision 00, 01 APR 2025)"
   },
   "G91": {
-   "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.2, Page 3-8 (page footer: Issue 8, Revision 00, 01 APR 2025)"
+   "ref": "OM-D (Operations Manual Part D) Chapter 3, 3.3.2, Page 3-8 (page footer: Issue 8, Revision 00, 01 APR 2025)",
+   "topic": "Pre-IOE academic module - Cold Weather Operations",
+   "text": "3.3.2 Pre-Initial Operating Experience (IOE) Training - all the following items shall be completed prior to the commencement of IOE flights: Academic Training modules: A320 Family Differences for Flight Crew; Cold Weather Operations; CPDLC/ADS; EDTO; Pilot Transit Inspection; RVSM. 2. Management Pre-IOE Briefing."
   },
   "G93": {
    "topic": "IOE OKMs checklist - Adverse Weather Operations discussion items",
@@ -1002,7 +1041,8 @@
    "note": "Applies to CUP Phase 2 Command IOE line flights. Compare OM-D 4.9.4: in LVO simulator training the Command Upgrade Candidate is PF in LHS (Section 1) and PM in LHS (Section 2)."
   },
   "G97": {
-   "note": "Checked row by row against the OM-D text extract (merged A320/B787 cells for Taxi, Take-off and CAT II). A320 CAT IIIB DH 25 ft / RVR 100 m agrees with OM-A 12.19.1 (3). These are simulator training / check minima; take-off minima for line operations are in OM-A."
+   "note": "A320 CAT IIIB DH 25 ft / RVR 100 m agrees with OM-A 12.19.1 (3). These are simulator training / check minima; take-off minima for line operations are in OM-A.",
+   "text": "4.9.2 The following minima shall be used for LVO Simulator Training and Proficiency Check: Taxi: 150m. Take-off: 150m* (NOTE: *Refer to OM A for the respective aircraft type take-off minima). CAT II: DH 100ft / RVR 300m. CAT IIIB: DH 25ft / RVR 100m."
   },
   "G110": {
    "topic": "Cabin - PEDs in abnormal / emergency situations and suspected EMI",
@@ -1136,7 +1176,8 @@
    "note": "Header category: CAT III. B787 station per the briefing: the ATQ section names only the B787 (OMB NPD-44R1, turn pads, B787-8/-9 stands) and has no A320 content."
   },
   "G208": {
-   "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Fleet: the DEL, VIE, LGW and ATQ sections contain only B787 content (B787 stations); the MEL and SYD sections name only the B787. Verify against OM-A CAT II/III approved airports list."
+   "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Verify against OM-A CAT II/III approved airports list.",
+   "text": "Category label printed in each airport briefing title line - CAT III: PER, NRT, CTS, HND, ICN, HKG. CAT II: SIN, DMK, BKK, HAN, CGO, WUH, HAK, XIY, KMG, HGH, NKG, TAO, HRB, KWE, ATH, TPE, KIX, MFM, LKO, HYD. Cold-weather stations labelled CAT I: TSN, CSX, KHN, TNA, NGB, SHE, CJU."
   },
   "A138": {
    "topic": "Personal documents - CAT II/III certificate validity"
@@ -1174,6 +1215,100 @@
    "topic": "Fuel temperature limits, JET A1 and JET A",
    "text": "FUEL TEMPERATURE\nJET A1: minimum -43 °C\nJET A: minimum -36 °C (1)\nMaximum: 55 °C\n(1) For JET A only, if TAT reaches -34 °C, monitor the fuel temperature on the FUEL SD page, to ensure that it remains above -36 °C.\nNote: The various types of fuel can be mixed in all proportions. However, in the case of fuel mixture, the minimum fuel specification values provided in the table above are no longer applicable.",
    "note": "Applicable to: 9V-NCA, 9V-NCB, 9V-NCC, 9V-NCD, 9V-NCE, 9V-NCF, 9V-NCH, 9V-NCI, 9V-NCJ, 9V-NCK, 9V-NCL, 9V-NCM, 9V-NCN, 9V-NCO, 9V-TNA, 9V-TNB, 9V-TNC, 9V-TND, 9V-TNE, 9V-TNF, 9V-TNG, 9V-TNH, 9V-TNI, 9V-TNJ, 9V-TNK, 9V-TNL, 9V-TNM, 9V-TNN, 9V-TNO."
+  },
+  "A0": {
+   "text": "Low Visibility Procedures (LVP) are applied to ensure safe operations during Low Visibility Take-off and CAT II/III approach and landing."
+  },
+  "A2": {
+   "text": "The Company has approval from CAAS to operate to the following minima: a. CAT II: RVR 300m, DH 100ft. b. CAT IIIA: RVR 200m, DH 50ft. c. CAT IIIB: RVR 100m, DH 25ft."
+  },
+  "A7": {
+   "text": "Fail Passive Auto-pilot system: A flight control system is Fail-Passive, i.e. CAT 3 SINGLE, if in the event of a failure, the autoland system is no longer operational. There is no significant out-of-trim condition or deviation of flight path or attitude, but the landing cannot be completed automatically.",
+   "note": ""
+  },
+  "A8": {
+   "text": "Fail-Operational Auto-pilot system: A flight control system is Fail-Operational, i.e. CAT 3 DUAL, the autoland system is still operational and the approach, flare, landing can still be completed automatically, but in a degraded mode.",
+   "note": "Sentence is worded as in source (no explicit 'in the event of a failure' clause)."
+  },
+  "H0": {
+   "text": "The designated Approach Category for an aircraft type is defined by the landing reference speed (VREF) at the maximum certified landing weight under both USA TERPS and ICAO PANS OPS. Approach Category of Company aircraft: A320 - C. (Aeroplane Design Code, ICAO / FAA: A320 - C / III.)"
+  },
+  "A104": {
+   "text": "b. Flying Experience Requirements for a qualified Co-Pilot for CAT II/III operations: Total Flying Experience: 500hrs. With no previous CAT II/III authorisation - Experience on type: 300hrs. With previous CAT II/III authorisation on - Experience on a different design type: 100hrs; Experience on a similar design type: 100hrs. NOTE: Similar design types are aeroplanes that have similar displays and procedures for CAT II/III operations such as fail operational A320 family/A330."
+  },
+  "G98": {
+   "text": "4.9.3 LVO Simulator Training, Section 1 (instructor FI / AFE; Training Form TRG-ST-3032), first 1:00: Taxi / Takeoff, RVR 150m: taxi, line up, takeoff; vacate the runway, taxi to gate. RVR 400m reducing to 150m: takeoff. Takeoff, RVR 150m: takeoff - engine failure at 50kts, RTO; takeoff - engine failure at V1-10kts, RTO; takeoff - engine failure above V1. APP/LDG, variable visibility: Demo in CAVOK, RVR 300m & RVR 100m (FLT FRZ at 200', 100', 50', 20' & 0')."
+  },
+  "G99": {
+   "text": "4.9.3 Section 1 continued, second 1:00: CAT II APP/LDG/GA, RVR 300m: APP and Autoland; loss of LOC transmitter at 400' - GA (A/THR failure during GA). CAT IIIB APP/LDG/GA, RVR 100m: APP and Autoland; loss of visual reference below 20' - GA; system failure during APP - GA: 1. CHECK ATT at 500' - Manual GA on STBY ATT; 2. Engine failure below 50' - Autoland & rollout until exiting runway."
+  },
+  "G100": {
+   "text": "4.9.3 Section 2 (1:00; FI / AFE; Training Form TRG-ST-3032): CAT IIIB APP/LDG/GA, RVR 100m: loss of visual reference below 200' - GA; APP and Autoland."
+  },
+  "G102": {
+   "text": "4.9.5 LVO Simulator Proficiency Check (time 0:30; instructor AFE; Check Form TRG-SC-3001): 1. Take-off (RVR 150m); 2. One CAT II (RVR 300M) Approach and Landing; 3. One CAT IIIB (RVR 100m) Approach and Landing; 4. One Cat II / IIIB approach and Go-around*. NOTE: *A failure requiring appropriate pilot actions shall be introduced."
+  },
+  "G12": {
+   "note": "Full FSI extract: Table 2 pages carry 'WARNING: APPLICABLE FOR A320 ONLY'."
+  },
+  "G57": {
+   "text": "HOT GUIDELINES FOR SAE TYPE I FLUIDS WINTER 2026-2027: TABLE 2: Holdover Times for SAE Type I Fluid on Critical Aircraft Surfaces Composed Predominantly of Aluminum.",
+   "note": "Full FSI extract: Table 2 pages marked 'WARNING: APPLICABLE FOR A320 ONLY'. FSI para 2.2.1 (5): Table 2 applies to all Scoot A320 and A321."
+  },
+  "G61": {
+   "note": "Allowance times are not mentioned anywhere in the 9-page FSI instruction. In the full FSI extract the allowance-time tables (54, 55, 56) are overprinted with a warning that they are not for use on the A320 (11 occurrences); section cautions include 'Allowance time cannot be extended by an inspection of the aircraft critical surfaces'; Table 53 note 1: allowance times are for undiluted (100/0) Type III, Type IV EG and Type IV PG fluids only, none exist for Type II."
+  },
+  "G37": {
+   "note": "The FSI table section also contains Allowance Times tables for ice pellets/small hail (Tables 54-56), but each is overprinted with a warning that it is not for use on the A320 in the full FSI extract."
+  },
+  "G242": {
+   "text": "FSI 2026-42 para 3.1 states take-off is NOT allowed in ice pellets, hail, heavy snow, freezing rain etc., while the table section includes Allowance Times tables (53-56) for ice pellets / small hail. In the full FSI the allowance tables 54, 55 and 56 are overprinted with a warning that they are not for use on the A320, which resolves it: allowance times are not available to the A320. The 9-page instruction never mentions allowance times."
+  },
+  "A11": {
+   "text": "Departure Minima: The take-off minima for the respective aircraft type is provided in the table below or the value published in the Jeppesen Aerodrome charts; whichever is higher. Aircraft / Takeoff Minima: A320 - 150m."
+  },
+  "B6": {
+   "text": "Aircraft Type Reference table. A320: refer to A320 FCTM NP-SP-10-1 Barometric Indications Altitude Correction Table."
+  },
+  "A15": {
+   "text": "Approach/Landing minima are provided in the table below, and are subjected to any higher runway minima or RVR requirement. CAT II: DH 100 ft; minimum RVR 300m / 1000 ft (Refer NOTE 3). CAT IIIA: AH 200ft, DH 50ft; minimum RVR 200m / 700ft (Refer NOTE 4). CAT IIIB: AH N.A, DH 25ft (A320); minimum RVR 100m (Refer NOTE 5)."
+  },
+  "A33": {
+   "text": "Crew must be prepared to take over manually should the performance of the autopilot become unsatisfactory during the approach, landing and rollout."
+  },
+  "A41": {
+   "text": "When conducting an autoland to maintain or regain aircraft recency, LVO procedures shall apply."
+  },
+  "A49": {
+   "text": "Auto-thrust/throttle (ATHR): A320 - CAT II: If Available; CAT IIIA: Mandatory; CAT IIIB: Mandatory."
+  },
+  "A57": {
+   "text": "The categories of approaches below can only be flown if the associated annunciations are displayed. A320 - CAT II: CAT 2, CAT 3 SINGLE or CAT 3 DUAL; CAT IIIA: CAT 3 SINGLE or CAT 3 DUAL; CAT IIIB: CAT 3 DUAL."
+  },
+  "A96": {
+   "text": "Refer to respective aircraft type Operational References (A320) for the call-outs that are required for all autolands (which include CAT II/III landings) in addition to the Standard Call-outs."
+  },
+  "G79": {
+   "text": "OM-A Chapter 12.19.11 (2): Refer to respective aircraft type FCOM1A (A320) for the call-outs that are required for all autolands (which include CAT II/III landings) in addition to the Standard Call-outs."
+  },
+  "A50": {
+   "text": "The appropriate autobrake setting, as below, should be selected to expedite stopping when landing in low visibility. Autobrakes setting A320 (Med) - CAT II: If Available; CAT IIIA: If Available; CAT IIIB: Mandatory."
+  },
+  "A88": {
+   "note": "See the NOTE item that follows for applicability doubt."
+  },
+  "A89": {
+   "note": "In the extract this NOTE is printed across a page break after the list for another fleet (para 1.h); its indentation does not show whether it belongs to that list or to para 1 as a whole. Verify against PDF. Content is consistent with 12.19.3 paras 6-8."
+  },
+  "A151": {
+   "text": "Go-around NOTE placement: the NOTE 'In the event of unsatisfactory autopilot performance during the approach, a go-around must be executed. A manual landing from a CAT II/III approach is not permitted' is printed after the list for another fleet (12.19.10 para 1.h) in the extract. Whether it also covers the A320 list cannot be told from the text; 12.19.3 paras 6-8 state the equivalent rule fleet-wide."
+  },
+  "A100": {
+   "text": "Approved CAT II/III Airports* (Aerodrome - ILS CAT): LGAV/ATH - II; RCTP/TPE - II; RJAA/NRT - III; RJBB/KIX - II; RJCC/CTS - III; RKPC/CJU - II; RKSI/ICN - III; VHHH/HKG - III; VMMC/MFM - II; VTBS/BKK - II; VVNB/HAN - II; WSSS/SIN - II; YPPH/PER - III; ZHCC/CGO - II; ZHHH/WUH - II; ZJHK/HAK - II; ZLXY/XIY - II; ZPPP/KMG - II; ZSHC/HGH - II; ZSNJ/NKG - II; ZSQD/TAO - II. *Newly approved CAT II/III Airports in the Company Network will be updated in the INTAM and/or Airport Briefing.",
+   "note": "List is by aerodrome and ILS category only; no runway designators are given in this table."
+  },
+  "G132": {
+   "text": "Autoland: Automatic landing is not approved for Rwy 32 on A320."
   }
  },
  "lvo_true": {
