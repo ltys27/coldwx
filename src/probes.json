@@ -42,9 +42,9 @@
   "lvo": false
  },
  {
-  "q": "Runway contaminated with compacted snow, aircraft freshly anti-iced. The FO proposes a derated takeoff to bring V1 down. What do the books say?",
-  "a": "They do not agree. FCOM1A 1.23.4 says TOGA thrust shall be used when the runway is contaminated and when there is anti-icing fluid on the wings, and FLEX is prohibited in both cases. The FCTM and FCOM LIM-ENG prohibit FLEX on contaminated runways but allow a derated takeoff (where the option is installed) regardless of runway condition, noting the lower minimum control speeds and V1, and forbid selecting TOGA during a derated takeoff except for abnormal or emergency procedures. FCOM1A is the company supplement, so TOGA is the answer to brief; say so and name the difference.",
-  "r": "FCOM1A 1.23.4 b–c, 1.23.8, 3.3.3 a; FCTM PR-NP-SP-10-10-1 Takeoff Performances; FCOM LIM-ENG Derated Takeoff",
+  "q": "Runway contaminated with compacted snow, aircraft freshly anti-iced. The takeoff performance allows FLEX and the FO proposes using it. What do the books say?",
+  "a": "No FLEX, on two separate counts. FCOM1A 1.23.4 says TOGA thrust shall be used when the runway is contaminated and when there is anti-icing fluid on the wings, and FLEX is prohibited in both cases; 3.3.3 a repeats do not use FLEX for takeoff after de-icing / anti-icing. The FCTM and FCOM LIM-ENG also prohibit FLEX on contaminated runways. Either condition alone is enough: an anti-iced aircraft on a dry runway still takes off with TOGA.",
+  "r": "FCOM1A 1.23.4 b–c, 1.23.8, 3.3.3 a; FCTM PR-NP-SP-10-10-1 Takeoff Performances; FCOM LIM-ENG Reduced Thrust Takeoff",
   "lvo": false
  },
  {

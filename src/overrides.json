@@ -93,7 +93,8 @@
    "C75",
    "B63",
    "B64",
-   "F134"
+   "F134",
+   "E60"
   ],
   "scope_review": {
    "generic policy / training / duty time, not cold weather": [
@@ -170,6 +171,9 @@
     "B63",
     "B64",
     "F134"
+   ],
+   "derated takeoff (not used by the operator)": [
+    "E60"
    ]
   }
  },
@@ -576,7 +580,9 @@
    "note": "Applicable to: ALL. FCTM gives no N1 value or time interval; these are in the FCOM procedure (XREF)."
   },
   "F16": {
-   "note": "Applicable to: ALL. Derated takeoff is an option ('When available')."
+   "note": "Applicable to: ALL.",
+   "topic": "Contaminated runway - FLEX prohibited",
+   "text": "TAKEOFF PERFORMANCES: The use of FLEX thrust for takeoff on contaminated runways is prohibited."
   },
   "F17": {
    "note": "Applicable to: ALL."
@@ -648,7 +654,8 @@
    "note": "Applicable to: ALL. FCTM gives no cold soak procedure or time/temperature thresholds; these would be in FCOM PRO-NOR-SUP-ADVWXR (not referenced explicitly here)."
   },
   "F41": {
-   "note": "Applicable to: ALL."
+   "note": "Applicable to: ALL.",
+   "text": "CONTENT OF A PERFORMANCE DATA CROSSCHECK: When SOPs request a crosscheck of performance data, the flight crew must verify all of the following values: Runway identification; Takeoff shift; V speeds (V1, VR, V2); Green Dot speed; Takeoff thrust (TOGA, FLEX); FLAPS; THS; PACKS; ANTI-ICE; EO ACCEL ALT."
   },
   "F42": {
    "ref": "FCTM PR-NP-SOP-70 Before Pushback or Start - TAKEOFF DATA (Ident PR-NP-SOP-70-00016299.0001001 / 13 NOV 24, Applicable to ALL). pdf-p.197, P 1/2, 25 NOV 24",
