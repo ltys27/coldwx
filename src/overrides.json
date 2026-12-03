@@ -1145,6 +1145,16 @@
   "D0": {
    "text": "SUPPLEMENTARY PROCEDURES MENU - ADVERSE WEATHER, cold weather entries: [SUP] AIRFRAME DEICING/ANTI-ICING PROCEDURE ON GROUND; [SUP] GROUND OPERATIONS IN COLD WEATHER CONDITIONS; [SUP] ENGINE OPERATIONS ON GROUND IN ICING CONDITIONS; [SUP] MINIMUM SPEED WITH ICE ACCRETION; [SUP] OPERATIONS ON CONTAMINATED AIRPORTS; [SUP] SECURING THE AIRCRAFT FOR COLD SOAK; [SUP] FOR DRAINING WATER PROCEDURE; [SUP] WATER SYSTEM DRAINING.",
    "note": "Applicable to: ALL. Cold weather entries of the menu only."
+  },
+  "C14": {
+   "topic": "Takeoff tailwind limit by runway condition: dry 15 kt, wet 15 kt, contaminated not allowed",
+   "text": "TAKEOFF TAILWIND LIMIT\nDry: 15 kt\nWet: 15 kt\nContaminated: Not allowed\nFCOM1A 1.23.11 prints \"Refer to FCOM-LIM-AG-OPS\" for dry and wet; the FCOM value is: Maximum tailwind for takeoff 15 kt (applicable to all aircraft).",
+   "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.23.11 Takeoff Tailwind Limit; FCOM (Scoot A320/A321, 26 AUG 26) LIM-AG-OPS Airport Operations and Wind Limitations, Tailwind Takeoff"
+  },
+  "C34": {
+   "topic": "Landing tailwind limit by runway condition: dry 15 kt, wet 15 kt, contaminated not allowed",
+   "text": "LANDING TAILWIND LIMIT\nDry: 15 kt\nWet: 15 kt\nContaminated: Not allowed\nFCOM1A 1.31.3 prints \"Refer to FCOM-LIM-AG-OPS\" for dry and wet; the FCOM value is: Maximum tailwind for landing 15 kt (applicable to all aircraft). FCOM note: for landing with a tailwind greater than 10 kt, FLAPS FULL is recommended.",
+   "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.3 Landing Tailwind Limit; FCOM (Scoot A320/A321, 26 AUG 26) LIM-AG-OPS Airport Operations and Wind Limitations, Tailwind Landing"
   }
  },
  "lvo_true": {
