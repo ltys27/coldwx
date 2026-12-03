@@ -1179,10 +1179,10 @@
   "s": "CONF FULL and autobrake MED"
  },
  {
-  "t": "Wind for a contaminated runway: tailwind not permitted. Manual landing crosswind limit is 30 kt dry and wet; contaminated → value from the RCAM for landing in the EFB, and downgrade the crosswind limit whenever you downgrade the braking performance level. Gusts: use the mean of steady and maximum wind (20 G 30 at 90° = 25 kt).",
+  "t": "Wind for a contaminated runway: tailwind not permitted. Manual landing crosswind limit is 30 kt dry and wet; contaminated → value from the RCAM for landing (gust included): RWYCC 4 29 kt, RWYCC 3 25 kt, RWYCC 2 20 kt, RWYCC 1 15 kt, RWYCC 0 no value. Downgrade the crosswind limit whenever you downgrade the braking performance level. Gusts: use the mean of steady and maximum wind (20 G 30 at 90° = 25 kt).",
   "r": "FCOM 1A 1.31.3, 1.31.4, 1.31.11; FCTM PR-NP-SOP-160 Crosswind",
   "id": "C35",
-  "s": "No tailwind; crosswind within the RCAM value"
+  "s": "No tailwind; crosswind within RWYCC 4 29 kt / 3 25 kt / 2 20 kt / 1 15 kt"
  },
  {
   "t": "ROPS RWY COND selector: select DRY or WET from the weather information; for a contaminated runway select WET. ROPS is designed for dry and wet runways only.",

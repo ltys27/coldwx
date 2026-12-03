@@ -373,7 +373,10 @@
   "C127": {},
   "C128": {},
   "C35": {
-   "note": "Verify vs PDF: in the text extract '30kts' sits between the Dry and Wet rows and the RCAM reference begins between the Wet and Contaminated rows. Dry is 30 kts and Contaminated is per the RCAM; whether Wet is 30 kts (the reading given here) or per the RCAM cannot be settled from the extract."
+   "note": "The 30 kt cell spans the Dry and Wet rows on the FCOM1A page. The matrix shows 38 kt for RWYCC 5 and 6; the FCOM1A company limit of 30 kt for dry and wet is the lower figure.",
+   "topic": "Landing crosswind limit (manual landing): dry 30 kt, wet 30 kt, contaminated by RWYCC 29 / 25 / 20 / 15 kt",
+   "text": "LANDING CROSSWIND LIMIT - MANUAL LANDING\nDry: 30 kt\nWet: 30 kt\nContaminated: FCOM1A 1.31.4 prints \"FCOM / PERFORMANCE (EFB) / LANDING / RUNWAY CONDITIONS / RUNWAY CONDITION ASSESSMENT MATRIX FOR LANDING\". That matrix gives the maximum crosswind for landing (gust included):\nRWYCC 5 - GOOD (damp; wet, slush, dry snow or wet snow up to 3 mm; frost): 38 kt\nRWYCC 4 - GOOD TO MEDIUM (compacted snow, OAT at or below -15 °C): 29 kt\nRWYCC 3 - MEDIUM (dry snow more than 3 mm up to 100 mm; wet snow more than 3 mm up to 30 mm; compacted snow, OAT above -15 °C; dry or wet snow over compacted snow; slippery wet): 25 kt\nRWYCC 2 - MEDIUM TO POOR (standing water or slush more than 3 mm up to 13 mm): 20 kt\nRWYCC 1 - POOR (ice, cold and dry): 15 kt\nRWYCC 0 - LESS THAN POOR (wet ice; water on top of compacted snow; dry or wet snow over ice): no value\nMatrix note: for Automatic Approach, Landing and Rollout limitations refer to FCOM LIM-AFS.\nIn gusty conditions, the crosswind value shall be the crosswind component of the mean of the steady wind speed and the maximum wind speed, e.g. 20 kts gusting 30 kts at 90° to the runway gives ½ (20 + 30) = 25 kts.",
+   "ref": "FCOM Vol 1A (OM-B) Ch 1, 1.31.4 Landing Crosswind Limit; Page 1-84; Issue 4, Revision 01, 01 FEB 2025; FCOM (Scoot A320/A321, 26 AUG 26) EFB-LDG-30 Runway Condition Assessment Matrix for Landing, P 5/6 - 6/6 (Applicable to ALL)"
   },
   "C66": {
    "topic": "Exterior walkaround (NEO, ENG 1 RH side) - nacelle anti-ice valve access ports",
