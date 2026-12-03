@@ -168,8 +168,23 @@ body.ac-on .acsel b{color:var(--accent)}
 .ckbar .prog i{display:block;height:100%;background:var(--ok);width:0}
 .ckbar button{font:inherit;font-size:.85rem;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
 .offline{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
-.qinfo{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:-10px}
+.qinfo{font-family:var(--mono);font-size:.72rem;color:var(--muted);padding:0 4px 3px;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
 .qinfo:empty{display:none}
+.qinfo button{font:inherit;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.qinfo button[data-on]{border-color:var(--accent);color:var(--accent);font-weight:600}
+.qinfo button[data-n="0"]{opacity:.55}
+.toprow{display:flex;gap:4px}
+.toprow .tabs{flex:1 1 0;min-width:0}
+#qbtn{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:42px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+#qbtn[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
+#qbtn:focus{outline:2px solid var(--accent);outline-offset:1px}
+.qrow{display:flex;gap:4px}
+.qrow[hidden]{display:none}
+.qrow input{flex:1 1 0;min-width:0;font:inherit;font-size:16px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.qrow input:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.qrow button{font:inherit;font-size:.85rem;padding:7px 11px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.nohit{color:var(--muted);font-size:.9rem;margin:14px 0}
+::highlight(hit){background-color:#ffd54a;color:#111}
 .phnav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .phnav a{font-family:var(--mono);font-size:.7rem;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--fg);text-decoration:none;background:var(--bg)}
 .phnav a[data-lvo]{border-color:var(--lvo);color:var(--lvo)}
@@ -189,11 +204,19 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
   </header>
 
   <div class="bar">
+    <div class="toprow">
     <div class="tabs" role="tablist">
       <button type="button" role="tab" data-view="map" aria-selected="true">Map</button>
       <button type="button" role="tab" data-view="timeline" aria-selected="false">Timeline</button>
       <button type="button" role="tab" data-view="checklist" aria-selected="false">Checklist</button>
     </div>
+    <button type="button" id="qbtn" aria-label="Search" aria-expanded="false" aria-controls="qrow" title="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+    </div>
+    <div class="qrow" id="qrow" hidden>
+      <input id="q" type="search" placeholder="Search every item (e.g. holdover, tailwind, RVR)" aria-label="Search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+      <button type="button" id="qclear">Clear</button>
+    </div>
+    <div class="qinfo" id="qinfo" role="status"></div>
     <div class="opts">
       <label class="lvosw cw" for="cw"><input type="checkbox" id="cw"><span><b>Cold Weather</b></span><span class="st" id="cwst"></span></label>
       <label class="lvosw lv" for="lvo"><input type="checkbox" id="lvo"><span><b>Low Visibility Ops</b></span><span class="st" id="lvost"></span></label>
@@ -218,6 +241,7 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
     <div class="eyebrow">Timeline</div><h2>What to do, at which phase of flight</h2><p class="sub">One line per step, in the order you meet it from the crew room to the parking stand. Every step cites its paragraph; tap a link to open the full node in the Map.</p>
     <div class="phnav" id="tlphnav"></div>
     <ol id="tlist"></ol>
+    <p class="nohit" id="tlnone" hidden>No timeline step matches the search.</p>
   </section>
   </div>
 
@@ -230,12 +254,10 @@ footer{color:var(--muted);font-size:.78rem;max-width:70ch}
   </section>
 
   <div class="tools">
-    <input id="q" type="search" placeholder="Filter leaves (e.g. holdover, +3, RVR, ditching)" aria-label="Filter">
     <button id="openAll" type="button">Expand all</button>
     <button id="closeAll" type="button">Collapse all</button>
   </div>
 
-  <div class="qinfo" id="qinfo" role="status"></div>
   <div id="branches"></div>
   </div>
 
@@ -303,7 +325,6 @@ T.forEach((x,i)=>{
   tlist.appendChild(li);
 });
 phaseNav(document.getElementById('tlphnav'),'t');
-document.querySelectorAll('#tlist li').forEach(e=>e.style.scrollMarginTop='120px');
 
 // ---- Map ----
 let autoId = 0;
@@ -357,27 +378,91 @@ function setAll(open){document.querySelectorAll('#branches details').forEach(d=>
 document.getElementById('openAll').addEventListener('click',()=>setAll(true));
 document.getElementById('closeAll').addEventListener('click',()=>setAll(false));
 
-const q = document.getElementById('q'), qinfo = document.getElementById('qinfo');
+// ---- Search: one box in the top bar, applied to the Map, the Timeline and the Checklist ----
+// Every word typed must be found. Map: in the item, its reference, or the headings above it. Timeline / Checklist: in the step, its short line, its reference or its phase name.
+const q = document.getElementById('q'), qinfo = document.getElementById('qinfo'), qrow = document.getElementById('qrow'), qbtn = document.getElementById('qbtn');
+const bar = document.querySelector('.bar');
+function setPad(){ document.documentElement.style.scrollPaddingTop = (bar.offsetHeight + 14) + 'px'; }
+window.addEventListener('resize', setPad);
+const plain = h => { const d=document.createElement('div'); d.innerHTML=h||''; return d.textContent; };
+(function(){ let ph=''; T.forEach(x=>{ if(x.ph){ ph=x.ph; return; } x.q=(ph+' '+plain(x.t)+' '+plain(x.s)+' '+(x.r||'')+(x.lvo?' lvo':'')+(x.acl?' '+x.acl:'')).toLowerCase(); }); })();
+let terms=[], mapHits=0, tlHits=0;
+const tMatch = x => terms.every(t=>x.q.includes(t));
+const liText = li => { if(li._q===undefined){ const d=li.querySelector(':scope > .leaf, :scope > details > summary'); const r=li.querySelector(':scope > .ref, :scope > details > .ref'); li._q=((d?d.textContent:'')+' '+(r?r.textContent:'')).toLowerCase(); } return li._q; };
+function mapWalk(ul, inherited, parentHit){
+  [...ul.children].forEach(li=>{
+    const path = inherited+' '+liText(li);
+    const hit = parentHit || terms.every(t=>path.includes(t));
+    if(hit){
+      li.classList.remove('hiddenli');
+      if(!parentHit){
+        if(!li.closest('.ac-hide') && (lvoOn || !li.closest('[data-lvo]')) && (cwOn || !li.closest('[data-cw]'))) mapHits++;
+        let e=li.parentElement; while(e && e!==branches){ if(e.tagName==='LI') e.classList.remove('hiddenli'); if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
+      }
+    }
+    const sub = li.querySelector(':scope > details > ul'); if(sub) mapWalk(sub, path, hit);
+  });
+}
 function runFilter(){
-  const v = q.value.trim().toLowerCase();
+  terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
   const lis = document.querySelectorAll('.tree li');
-  if(!v){lis.forEach(l=>l.classList.remove('hiddenli')); qinfo.textContent=''; return;}
-  lis.forEach(l=>l.classList.add('hiddenli'));
-  let hits=0;
-  lis.forEach(l=>{
-    const direct = l.querySelector(':scope > .leaf, :scope > details > summary');
-    const ref = l.querySelector(':scope > .ref, :scope > details > .ref');
-    const txt = ((direct?direct.textContent:'')+' '+(ref?ref.textContent:'')).toLowerCase();
-    if(txt.includes(v)){
-      if(!l.closest('.ac-hide') && (lvoOn || !l.closest('[data-lvo]')) && (cwOn || !l.closest('[data-cw]'))) hits++;
-      let e=l; while(e && e!==branches){ if(e.tagName==='LI') e.classList.remove('hiddenli'); if(e.tagName==='DETAILS') e.open=true; e=e.parentElement; }
-      l.querySelectorAll('li').forEach(x=>x.classList.remove('hiddenli'));
+  mapHits=0; tlHits=0;
+  if(!terms.length) lis.forEach(l=>l.classList.remove('hiddenli'));
+  else {
+    lis.forEach(l=>l.classList.add('hiddenli'));
+    B.forEach(b=>{ const d=document.getElementById('b'+b.k); mapWalk(d.querySelector('.tree'), (b.k+' '+plain(b.title)).toLowerCase(), false); });
+  }
+  // timeline: hide the steps that do not match, and a phase heading left with no step
+  let ph=null, n=0; const endPh=()=>{ if(ph) ph.classList.toggle('hiddenli', !!terms.length && !n); };
+  T.forEach((x,i)=>{
+    const li=document.getElementById('t'+i);
+    if(x.ph){ endPh(); ph=li; n=0; return; }
+    const m = !terms.length || tMatch(x);
+    li.classList.toggle('hiddenli', !m);
+    if(m && (x.lvo?lvoOn:cwOn) && acOk(x)){ n++; if(terms.length) tlHits++; }
+  });
+  endPh();
+  document.getElementById('tlnone').hidden = !(terms.length && !tlHits);
+  renderCk();
+}
+function curView(){ const b=document.querySelector('.tabs button[aria-selected="true"]'); return b?b.dataset.view:'map'; }
+function qInfo(){
+  qinfo.innerHTML='';
+  if(terms.length){
+    const ckHits = cklist.querySelectorAll('label').length, cur = curView();
+    [['map','Map',mapHits],['timeline','Timeline',tlHits],['checklist','Checklist',ckHits]].forEach(([v,name,c])=>{
+      const b=document.createElement('button'); b.type='button'; b.textContent=name+' '+c; b.dataset.n=c; if(v===cur) b.dataset.on='1';
+      b.addEventListener('click',()=>{ showView(v); history.replaceState(null,'','#'+v); window.scrollTo(0,0); });
+      qinfo.appendChild(b);
+    });
+    const part = lvoOn&&cwOn ? '' : (lvoOn ? 'LVO' : 'cold weather');
+    const notes=[]; if(part) notes.push('only the '+part+' content is searched; tick both boxes to search everything'); if(acReg) notes.push('9V-'+acReg+' only');
+    if(notes.length){ const sp=document.createElement('span'); sp.textContent=notes.join('; '); qinfo.appendChild(sp); }
+  }
+  setPad(); paint();
+}
+// mark the words found (browsers without the highlight API simply show the filtered list)
+function paint(){
+  if(!window.CSS || !CSS.highlights || !window.Highlight) return;
+  CSS.highlights.delete('hit'); if(!terms.length) return;
+  const ranges=[];
+  [branches, tlist, cklist].forEach(root=>{
+    const w=document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let nd;
+    while((nd=w.nextNode()) && ranges.length<5000){
+      const str=nd.nodeValue.toLowerCase(); if(str.length!==nd.nodeValue.length) continue;
+      terms.forEach(t=>{ let i=0; while((i=str.indexOf(t,i))>=0){ const r=new Range(); r.setStart(nd,i); r.setEnd(nd,i+t.length); ranges.push(r); i+=t.length; } });
     }
   });
-  const part = lvoOn&&cwOn ? '' : (lvoOn ? 'LVO' : 'cold weather');
-  qinfo.textContent = hits ? hits+(hits===1?' match':' matches')+(part?' (only the '+part+' content is searched; tick both boxes to search everything)':'') : 'No matches'+(part?' in the '+part+' content. Tick both boxes to search everything.':'');
+  const hl=new Highlight(); ranges.forEach(r=>hl.add(r)); CSS.highlights.set('hit', hl);
 }
-q.addEventListener('input',runFilter);
+let qTimer=null;
+q.addEventListener('input',()=>{ clearTimeout(qTimer); qTimer=setTimeout(runFilter,140); });
+q.addEventListener('keydown',ev=>{ if(ev.key==='Enter'){ ev.preventDefault(); clearTimeout(qTimer); runFilter(); q.blur(); } else if(ev.key==='Escape'){ clearSearch(); } });
+function openSearch(open){ qrow.hidden=!open; qbtn.setAttribute('aria-expanded', open?'true':'false'); setPad(); }
+function clearSearch(){ clearTimeout(qTimer); if(q.value || terms.length){ q.value=''; runFilter(); } }
+qbtn.addEventListener('click',()=>{ if(qrow.hidden){ openSearch(true); q.focus(); } else { clearSearch(); openSearch(false); } });
+document.getElementById('qclear').addEventListener('click',()=>{ clearSearch(); q.focus(); });
+document.addEventListener('keydown',ev=>{ if(ev.key==='/' && !/^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)){ ev.preventDefault(); openSearch(true); q.focus(); } });
 
 // ---- LVO switch ----
 const LVOKEY='coldwx-lvo';
@@ -393,7 +478,7 @@ function applyLvo(){
   document.body.classList.toggle('cw-off',!cwOn); cwBox.checked=cwOn;
   lvoSt.textContent = lvoOn ? (cwOn ? 'LVP / LVTO / CAT II-III shown' : 'LVO only') : 'hidden';
   cwSt.textContent = cwOn ? (lvoOn ? 'shown' : 'cold weather only') : 'hidden';
-  recount(); renderCk(); if(q.value.trim()) runFilter();
+  recount(); runFilter();
 }
 // one of the two boxes is always ticked: unticking the last one switches the other on
 lvoBox.addEventListener('change',()=>{ lvoOn=lvoBox.checked; if(!lvoOn && !cwOn){ cwOn=true; toast('Cold Weather switched back on: one of the two boxes stays ticked.'); } saveScope(); applyLvo(); });
@@ -409,13 +494,15 @@ const acOk = x => !acReg || !x.ac || x.ac.includes(acReg);
 function applyAc(){
   acSel.value=acReg; document.body.classList.toggle('ac-on',!!acReg);
   document.querySelectorAll('[data-ac]').forEach(el=>{ el.classList.toggle('ac-hide', !!acReg && !el.dataset.ac.split(' ').includes(acReg)); });
-  recount(); renderCk(); if(q.value.trim()) runFilter();
+  recount(); runFilter();
 }
 acSel.addEventListener('change',()=>{ acReg=acSel.value; try{localStorage.setItem(ACKEY,acReg);}catch(e){} applyAc(); });
 
 // in-page jumps: open every ancestor <details>, scroll, flash
 function jumpTo(id){
-  const el=document.getElementById(id); if(!el) return;
+  let el=document.getElementById(id);
+  if(terms.length && (!el || el.closest('.hiddenli'))){ clearSearch(); el=document.getElementById(id); if(el) toast('Search cleared to show this item.'); }
+  if(!el) return;
   // an LVO target switches the overlay on so the node is visible
   if(!lvoOn && el.closest('[data-lvo]')){ lvoOn=true; saveScope(); applyLvo(); toast('Low Visibility Ops switched on to show this item. Untick the box to go back to cold weather only.'); }
   else if(!cwOn && el.closest('[data-cw]')){ cwOn=true; saveScope(); applyLvo(); toast('Cold Weather switched on to show this item. Untick the box to go back to LVO only.'); }
@@ -447,6 +534,7 @@ function showView(v){
   VIEWS.forEach(x=>{document.getElementById('view-'+x).hidden=(x!==v);});
   document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected', b.dataset.view===v?'true':'false'));
   try{localStorage.setItem('coldwx-view',v);}catch(e){}
+  if(terms.length) qInfo();
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{showView(b.dataset.view); history.replaceState(null,'','#'+b.dataset.view); window.scrollTo(0,0);}));
 
@@ -471,13 +559,13 @@ function renderCk(){
   T.forEach((x,i)=>{
     if(x.ph){
       if(x.lvo && !lvoOn){ phaseKeys=null; return; }
-      const h=document.createElement('div'); h.className='ph'; h.id='c'+i; h.style.scrollMarginTop='120px';
+      const h=document.createElement('div'); h.className='ph'; h.id='c'+i;
       const t=document.createElement('span'); t.textContent=x.ph; h.appendChild(t);
       const cnt=document.createElement('span'); cnt.className='cnt'; h.appendChild(cnt);
       const rb=document.createElement('button'); rb.type='button'; rb.textContent='reset phase'; const keys=phaseKeys=[]; rb.addEventListener('click',()=>{keys.forEach(k=>delete ck[k]); ckSave(); renderCk();}); h.appendChild(rb);
       cklist.appendChild(h); return;
     }
-    if((x.lvo && !lvoOn) || (!x.lvo && !cwOn) || !acOk(x) || (ckSimple && !x.s)) return;
+    if((x.lvo && !lvoOn) || (!x.lvo && !cwOn) || !acOk(x) || (ckSimple && !x.s) || (terms.length && !tMatch(x))) return;
     const key=stepKey(x); if(phaseKeys) phaseKeys.push(key);
     const lab=document.createElement('label'); lab.className=ck[key]?'done':''; lab.htmlFor='ck-'+i; lab.id='row-t'+i; mark(lab,x);
     const inp=document.createElement('input'); inp.type='checkbox'; inp.id='ck-'+i; inp.checked=!!ck[key];
@@ -488,6 +576,8 @@ function renderCk(){
     lab.appendChild(inp); lab.appendChild(box); cklist.appendChild(lab);
   });
   ckTotals();
+  if(terms.length && !cklist.querySelector('label')){ const p=document.createElement('p'); p.className='nohit'; p.textContent='No checklist step matches the search.'; cklist.appendChild(p); }
+  qInfo();
   const nav=document.getElementById('ckphnav'); phaseNav(nav,'c'); nav.querySelectorAll('a').forEach(a=>{ const t=document.getElementById(a.getAttribute('href').slice(1)); if(!t || t.hidden) a.remove(); });
 }
 document.getElementById('ckreset').addEventListener('click',()=>{ck={}; ckSave(); renderCk();});
