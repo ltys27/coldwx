@@ -1309,6 +1309,12 @@
   },
   "G132": {
    "text": "Autoland: Automatic landing is not approved for Rwy 32 on A320."
+  },
+  "B131": {
+   "topic": "Cold temperature altitude corrections - when to apply, and to what",
+   "text": "WHEN TO APPLY\nNo manual gives one trigger temperature. What each one says:\nOperational References Ch 10: \"Apply corrections to all published minimum departure, en-route and approach altitudes, including missed approach altitudes, according to the table below. Advise ATC of the corrections.\" The table starts at airport temperature 0 °C, so 0 °C and below is where the company table gives a correction.\nFCTM PR-NP-SP-10-10-1: when the temperature is lower than ISA, the true altitude is lower than the indicated altitude; \"if appropriate\" the flight crew should apply corrections, and \"should consider\" correcting the target altitudes. Its table starts at -10 °C.\nFCOM1A 2.13 Descent Preparation: \"When operating in cold weather conditions, consider altitude correction.\"\nOM-A 12.25.11 (RNAV 1 procedures): barometric altitude corrections for cold temperature \"must be applied when appropriate\".\nApproach chart minimum temperature: below it, vertical managed guidance (FINAL APP) must not be used (FCOM1A 2.18.3).\nICAO PANS-OPS (Jeppesen ATC): minimum altitudes \"must be adjusted when the ambient temperature on the surface is much lower than that predicted by the standard atmosphere\"; for practical use, when the correction exceeds 20 per cent of the minimum obstacle clearance. The pilot is responsible for the corrections except when under radar vectoring.\nUSE: the airport temperature and the height above the airport (altimeter setting source).",
+   "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections (Page 10-1, Issue 3 Rev 04, 15 JAN 2026); FCTM PR-NP-SP-10-10-1 Barometer Indications; FCOM1A 2.13 and 2.18.3; OM-A 12.25.11 para 15 xi; Jeppesen ATC, Doc 8168 Altimeter Setting Procedure paras 4, 4.3.1, 4.3.6",
+   "note": "Summary of the passages cited. The 0 °C starting point is the first row of the Operational References table; no manual states it as a rule."
   }
  },
  "lvo_true": {

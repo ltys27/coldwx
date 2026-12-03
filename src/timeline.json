@@ -192,11 +192,11 @@
   "s": "Minimum fuel temperature known for the fuel uplifted"
  },
  {
-  "t": "Anticipate cold temperature altitude corrections: apply the table correction to all published minimum departure, en-route and approach altitudes including missed approach altitudes, set MDA/DA at the corrected value and advise ATC. Example: aerodrome 1 200 ft, -20 °C, FAF 3 000 ft (1 800 ft above the airport) = +252 ft, use 3 300 ft.",
+  "t": "Anticipate cold temperature altitude corrections for any airport forecast at 0 °C or below (first row of the company table; no manual states a trigger temperature): apply the table correction to all published minimum departure, en-route and approach altitudes including missed approach altitudes, set MDA/DA at the corrected value and advise ATC. Example: aerodrome 1 200 ft, -20 °C, FAF 3 000 ft (1 800 ft above the airport) = +252 ft, use 3 300 ft.",
   "r": "OpRef Ch 10 Cold Temperature Altitude Corrections",
   "id": "B131",
   "lvo": false,
-  "s": "Cold temperature altitude corrections anticipated"
+  "s": "Airport forecast 0 °C or below: cold temperature altitude corrections anticipated"
  },
  {
   "t": "Flight time limitations: the standard 18 min (12 min start/taxi out + 6 min taxi in) does not cover winter delays. Add the expected taxi and remote de-icing time when working out the latest chocks-off time, and communicate that time to IOCC.",
@@ -1212,10 +1212,10 @@
   "s": "RWY COND selector: WET for a contaminated runway"
  },
  {
-  "t": "Cold temperature altitude corrections: add the table corrections to all published minimum altitudes on the approach and missed approach (FAF, step-downs, minima, altitude / distance check) and advise ATC; set MDA / DA at the corrected value. Per 1 000 ft above the airport: 0 °C +60 ft, -10 °C +100 ft, -20 °C +140 ft, -30 °C +190 ft (about 4 x delta ISA x height / 1 000; conservative at high-elevation aerodromes). OpRef says 'apply'; FCTM says 'should consider'.",
-  "r": "OpRef Ch 10; FCTM PR-NP-SP-10-10-1 Altitude Correction; OM-A 12.10.4",
+  "t": "Cold temperature altitude corrections. When: no manual gives one trigger temperature. The company table gives a correction from airport temperature 0 °C and below (FCTM table from -10 °C); FCOM1A says consider it when operating in cold weather; ICAO says when the correction exceeds 20 % of the obstacle clearance. Then add the table corrections to all published minimum altitudes on the approach and missed approach (FAF, step-downs, minima, altitude / distance check) and advise ATC; set MDA / DA at the corrected value. Per 1 000 ft above the airport: 0 °C +60 ft, -10 °C +100 ft, -20 °C +140 ft, -30 °C +190 ft (about 4 x delta ISA x height / 1 000; conservative at high-elevation aerodromes). OpRef says 'apply'; FCTM says 'should consider'.",
+  "r": "OpRef Ch 10; FCTM PR-NP-SP-10-10-1 Altitude Correction; FCOM1A 2.13; OM-A 12.10.4; Jeppesen ATC (Doc 8168) 4.3",
   "id": "B131",
-  "s": "Cold temperature corrections applied to approach and missed approach altitudes; ATC advised"
+  "s": "Airport temperature 0 °C or below: corrections applied to approach and missed approach altitudes; ATC advised"
  },
  {
   "t": "Non-precision approach in the cold: managed vertical guidance (FINAL APP) must not be used when OAT is below the minimum temperature on the chart (or set by the operator), and may not be used when temperature corrections are required → plan selected vertical guidance. In selected FPA, set an FPA slightly different from the published one; the temperature-corrected altitude versus distance check remains the reference.",
