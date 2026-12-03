@@ -1409,7 +1409,7 @@
   "s": "1 000 ft gate: landing performance still valid for the reported runway condition"
  },
  {
-  "t": "ROW alert on final: RWY TOO SHORT on the PFD -> the flight crew must perform a go-around; the aural 'RUNWAY TOO SHORT' triggers below 200 ft AGL as a reminder. (The FCTM text for these aircraft also prints a first sentence 'considers to perform a go-around' against the same message name: check the FCTM page for which message that sentence belongs to.)",
+  "t": "ROW alert on final. Amber RWY TOO SHORT (below 400 ft, no aural): consider a go-around. Red RWY TOO SHORT (below 200 ft, with the repetitive aural 'RUNWAY TOO SHORT'): the flight crew must perform a go-around.",
   "r": "FCTM AS-ROWROP ROW Alerts During Final Approach; FCTM PR-NP-SOP-260",
   "id": "F79",
   "ac": [
@@ -1433,10 +1433,10 @@
    "TNN",
    "TNO"
   ],
-  "s": "RWY TOO SHORT: go-around"
+  "s": "RWY TOO SHORT amber: consider go-around; red: go-around"
  },
  {
-  "t": "ROW alert on final: IF WET: RWY TOO SHORT → go-around whenever the runway is not dry or is contaminated (may be disregarded only on a dry runway). RWY TOO SHORT → go-around. The aural 'RUNWAY TOO SHORT' triggers below 200 ft AGL as a reminder.",
+  "t": "ROW alert on final: amber IF WET: RWY TOO SHORT → go-around whenever the runway is not dry or is contaminated (may be disregarded only on a dry runway). Red RWY TOO SHORT → go-around. The aural 'RUNWAY TOO SHORT' triggers below 200 ft AGL as a reminder.",
   "r": "FCTM AS-ROWROP ROW Alerts During Final Approach; FCTM PR-NP-SOP-260",
   "id": "F80",
   "ac": [

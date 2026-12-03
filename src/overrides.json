@@ -106,7 +106,8 @@
    "G236",
    "G244",
    "A51",
-   "A52"
+   "A52",
+   "F143"
   ],
   "scope_review": {
    "generic policy / training / duty time, not cold weather": [
@@ -202,6 +203,9 @@
    "head-up display policy (HUD is B787 equipment per OM-D 4.9.3)": [
     "A51",
     "A52"
+   ],
+   "conflict resolved against the PDF (ROW amber / red messages)": [
+    "F143"
    ]
   }
  },
@@ -811,10 +815,15 @@
    "note": "Applicable to: 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). The variant for 9V-NCA, NCB, NCC, NCD (Criteria P15323) has no RUNWAY CONDITION SELECTION paragraph in the extract (it uses the 'IF WET: RWY TOO SHORT' message logic instead)."
   },
   "F79": {
-   "note": "Applicable to: 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). TEXT AMBIGUOUS IN EXTRACT: two consecutive sentences use the identical message 'RWY TOO SHORT' with different actions ('considers' vs 'must'); the PDF most likely distinguishes them by message colour/format lost in text extraction - verify against PDF."
+   "note": "Applicable to: 9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM (Criteria P15323, P20473). The FCTM prints the two messages in amber and in red; the colour words are added here because the message name is the same.",
+   "topic": "ROW alerts during final approach: amber RWY TOO SHORT consider go-around, red RWY TOO SHORT go-around",
+   "text": "ROW ALERTS DURING FINAL APPROACH\nAmber RWY TOO SHORT on the PFD: the flight crew considers to perform a go-around.\nRed RWY TOO SHORT on the PFD: the flight crew must perform a go-around. In addition to the message displayed on the PFD, the aural alert \"RUNWAY TOO SHORT\" triggers below 200 ft AGL to remind the flight crew of the need to perform a go-around.\nFCOM DSC-34-SURV-50-20: below 400 ft the message is displayed with no aural alert; below 200 ft it is displayed with the repetitive aural \"RUNWAY TOO SHORT\".\nAFM APP-ROPS: amber message - consider go around procedure; red message - apply go around procedure.",
+   "ref": "FCTM AS-ROWROP ROW/ROP - OPERATING TECHNIQUES - ROW ALERTS DURING FINAL APPROACH (Ident AS-ROWROP-10-00018596.0003001 / 02 MAY 24). pdf-p.137, P 1/6, 20 AUG 25; FCOM DSC-34-SURV-50-20 ROW Activation, pdf-p.2269; AFM APP-ROPS Abnormal Procedures"
   },
   "F80": {
-   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD (Criteria P15323)."
+   "note": "Applicable to: 9V-NCA, NCB, NCC, NCD (Criteria P15323). Colours as named in AFM APP-ROPS (amber IF WET: RWY TOO SHORT, red RWY TOO SHORT).",
+   "topic": "ROW alerts during final approach: amber IF WET: RWY TOO SHORT, red RWY TOO SHORT",
+   "text": "ROW ALERTS DURING FINAL APPROACH: If during final approach, the amber IF WET: RWY TOO SHORT message is displayed on the PFD, the flight crew must perform a go-around when the runway condition is either not dry or contaminated. If the runway condition is dry, the flight crew can disregard the message and continue the approach. If during final approach, the red RWY TOO SHORT message is displayed on the PFD, the flight crew must perform a go-around. In addition to the message displayed on the PFD, the aural alert \"RUNWAY TOO SHORT\" triggers below 200 ft AGL to remind the flight crew of the necessity to perform a go-around."
   },
   "F81": {
    "note": "Applicable to: 9V-NCA, NCB, NCC, NCD, NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM. Identical text in both OPERATING TECHNIQUES variants (9V-NCE, NCF, NCH, NCI, NCJ, NCK, NCL, NCM, NCN, NCO, TNG, TNH, TNI, TNJ, TNK, TNL, TNM, Criteria P15323, P20473; and 9V-NCA, NCB, NCC, NCD, Criteria P15323)."
@@ -1058,7 +1067,8 @@
    "note": "Checked row by row against the full FSI text extract (header and all 11 rows read cleanly). Day / Night columns are each split at -1°C (30°F): '-1°C and below' vs 'above -1°C'. The fourth note under the table (obscurations) is in the CONFLICT item on para 2.4.4."
   },
   "G65": {
-   "note": "Checked row by row against the full FSI text extract. FSI para 2.1.3: actual fluids used will be advised by engineers at the stations. The list is company-wide (not all are A320 destinations); stations not listed have no entry. ATH fluid is printed 'Cyrotech Polar Guard' (Type II); the HOT table list has Table 8 'Cryotech Polar Guard II'."
+   "note": "Checked row by row against the full FSI text extract. FSI para 2.1.3: actual fluids used will be advised by engineers at the stations. The list is company-wide (not all are A320 destinations); stations not listed have no entry.",
+   "text": "Appendix A (No. / Destination / Type / Manufacturer / Fluid): 1 NKG: I Newave FCY-1A; IV Newave FCY-9311. 2 XIY: I Aviation Xi'an High-Tech CleanWing I; II CleanWing II. 3 TSN: I Newave FCY-1 BIO+; II Newave FCY-2. 4 HGH: I Aviation Xi'an High-Tech KHF-1; II CleanWing II. 5 WUH: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 6 CSX: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 7 TAO: I CleanWing I; II CleanWing II. 8 KWE: I Aviation Xi'an High-Tech KHF-1; II CleanWing II. 9 KMG: I Newave FCY-1A; II Newave FCY-2; IV Newave FCY-9311. 10 CGO: I CleanWing I; II CleanWing II. 11 SHE: I CleanWing I; II CleanWing II; IV Newave FCY-9311. 12 CJU: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 13 ICN: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 14 NRT: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 15 KIX: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 16 CTS: I Kilfrost DF Plus; IV Kilfrost ABC-S Plus. 17 HND: I Clariant Safewing MP I LFD80; IV Clariant Safewing MP IV LAUNCH."
   },
   "G209": {
    "ref": "Jeppesen Airway Manual (text), Air Traffic Control, Flight Procedures (Doc 8168) - Altimeter Setting Procedure, para 4 NOTE, p.269 (22 MAY 20)"
@@ -1177,7 +1187,7 @@
   },
   "G208": {
    "note": "The briefing does not define what the header category means or to which fleet it applies; TAO text says only Rwy 16 and 17 are approved for Scoot CAT II. Verify against OM-A CAT II/III approved airports list.",
-   "text": "Category label printed in each airport briefing title line - CAT III: PER, NRT, CTS, HND, ICN, HKG. CAT II: SIN, DMK, BKK, HAN, CGO, WUH, HAK, XIY, KMG, HGH, NKG, TAO, HRB, KWE, ATH, TPE, KIX, MFM, LKO, HYD. Cold-weather stations labelled CAT I: TSN, CSX, KHN, TNA, NGB, SHE, CJU."
+   "text": "Category label printed in each airport briefing title line - CAT III: PER, NRT, CTS, HND, ICN, HKG. CAT II: SIN, DMK, BKK, HAN, CGO, WUH, HAK, XIY, KMG, HGH, NKG, TAO, HRB, KWE, TPE, KIX, MFM, LKO, HYD. Cold-weather stations labelled CAT I: TSN, CSX, KHN, TNA, NGB, SHE, CJU."
   },
   "A138": {
    "topic": "Personal documents - CAT II/III certificate validity"
@@ -1304,7 +1314,7 @@
    "text": "Go-around NOTE placement: the NOTE 'In the event of unsatisfactory autopilot performance during the approach, a go-around must be executed. A manual landing from a CAT II/III approach is not permitted' is printed after the list for another fleet (12.19.10 para 1.h) in the extract. Whether it also covers the A320 list cannot be told from the text; 12.19.3 paras 6-8 state the equivalent rule fleet-wide."
   },
   "A100": {
-   "text": "Approved CAT II/III Airports* (Aerodrome - ILS CAT): LGAV/ATH - II; RCTP/TPE - II; RJAA/NRT - III; RJBB/KIX - II; RJCC/CTS - III; RKPC/CJU - II; RKSI/ICN - III; VHHH/HKG - III; VMMC/MFM - II; VTBS/BKK - II; VVNB/HAN - II; WSSS/SIN - II; YPPH/PER - III; ZHCC/CGO - II; ZHHH/WUH - II; ZJHK/HAK - II; ZLXY/XIY - II; ZPPP/KMG - II; ZSHC/HGH - II; ZSNJ/NKG - II; ZSQD/TAO - II. *Newly approved CAT II/III Airports in the Company Network will be updated in the INTAM and/or Airport Briefing.",
+   "text": "Approved CAT II/III Airports* (Aerodrome - ILS CAT): RCTP/TPE - II; RJAA/NRT - III; RJBB/KIX - II; RJCC/CTS - III; RKPC/CJU - II; RKSI/ICN - III; VHHH/HKG - III; VMMC/MFM - II; VTBS/BKK - II; VVNB/HAN - II; WSSS/SIN - II; YPPH/PER - III; ZHCC/CGO - II; ZHHH/WUH - II; ZJHK/HAK - II; ZLXY/XIY - II; ZPPP/KMG - II; ZSHC/HGH - II; ZSNJ/NKG - II; ZSQD/TAO - II. *Newly approved CAT II/III Airports in the Company Network will be updated in the INTAM and/or Airport Briefing.",
    "note": "List is by aerodrome and ILS category only; no runway designators are given in this table."
   },
   "G132": {
@@ -1315,6 +1325,9 @@
    "text": "WHEN TO APPLY\nNo manual gives one trigger temperature. What each one says:\nOperational References Ch 10: \"Apply corrections to all published minimum departure, en-route and approach altitudes, including missed approach altitudes, according to the table below. Advise ATC of the corrections.\" The table starts at airport temperature 0 °C, so 0 °C and below is where the company table gives a correction.\nFCTM PR-NP-SP-10-10-1: when the temperature is lower than ISA, the true altitude is lower than the indicated altitude; \"if appropriate\" the flight crew should apply corrections, and \"should consider\" correcting the target altitudes. Its table starts at -10 °C.\nFCOM1A 2.13 Descent Preparation: \"When operating in cold weather conditions, consider altitude correction.\"\nOM-A 12.25.11 (RNAV 1 procedures): barometric altitude corrections for cold temperature \"must be applied when appropriate\".\nApproach chart minimum temperature: below it, vertical managed guidance (FINAL APP) must not be used (FCOM1A 2.18.3).\nICAO PANS-OPS (Jeppesen ATC): minimum altitudes \"must be adjusted when the ambient temperature on the surface is much lower than that predicted by the standard atmosphere\"; for practical use, when the correction exceeds 20 per cent of the minimum obstacle clearance. The pilot is responsible for the corrections except when under radar vectoring.\nUSE: the airport temperature and the height above the airport (altimeter setting source).",
    "ref": "A320 Operational References Ch 10 Cold Temperature Altitude Corrections (Page 10-1, Issue 3 Rev 04, 15 JAN 2026); FCTM PR-NP-SP-10-10-1 Barometer Indications; FCOM1A 2.13 and 2.18.3; OM-A 12.25.11 para 15 xi; Jeppesen ATC, Doc 8168 Altimeter Setting Procedure paras 4, 4.3.1, 4.3.6",
    "note": "Summary of the passages cited. The 0 °C starting point is the first row of the Operational References table; no manual states it as a rule."
+  },
+  "G256": {
+   "text": "Airport Briefing cross-references: 'FCOM Supplementary Procedures on Cold Weather operations' / Contaminated Runway (all cold stations); 'Refer HOT FSI' (KMG, KWE, CJU fluids tables); HAN Airport Chart 10-9 (localiser use after touchdown during autoland Rwy 11R); CTS Chart 10-9B (A1 holding point RWY 19R); ICN De/Anti-Icing Procedure Pilot Brief Sheet (online / Appendix 1, image-only in the extract)."
   }
  },
  "lvo_true": {
